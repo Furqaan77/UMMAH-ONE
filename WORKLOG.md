@@ -4,6 +4,17 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ---
 
+## 30 Nov 2026 (Windows PC)
+
+**Fourth publish (Bushra: "publish all till now")**
+- Checked all admin decisions since the last publish (20 Nov): 240 approvals, 1 rejection. Same rule as before: only approvals with written text, and approved tester notes, change the chatbot.
+- Added to `traveller-tips.md`, in neutral wording ("my editorial assessment" and a pasted "Visit Dubai+1" link removed):
+  - Dubai: Burj Khalifa & Dubai Mall, and Dubai Fountain & Burj Lake (approved texts, 23 Nov).
+  - Dammam (new section): Corniche and Half Moon Bay (approved texts, 26 Nov).
+  - Jeddah (new section): 1 approved tester note (history, pilgrims' gateway, Al-Balad UNESCO 2014).
+- Not added: the Dubai note "Visit Al Seef" (already in the tips), approvals with no text (guide stays as it is), and the 1 rejection.
+- Ingest: 828 chunks. Tests 105/105. Eval 99/99. "Is Half Moon Bay worth visiting?" finds the Dammam tip first.
+
 ## 27 Nov 2026 (Windows PC)
 
 **Jakarta, Algiers, Oran, Constantine added to the chatbot (Bushra: "use algeria and jakarta pdf as your database and in chatbot")**

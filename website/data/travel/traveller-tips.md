@@ -31,6 +31,8 @@ Tips written by travellers who visited these cities, in the "Help check the guid
 - Travellers also suggest Jebel Jais, water sports and Al Seef. Jebel Jais is in Ras Al Khaimah, outside Dubai (to verify).
 - Global Village is worth a visit if you are there in season.
 - Dubai is an international hub more than a centre of Emirati culture: you can find food from all over the world, and shopping is not limited to the things listed in this guide.
+- Burj Khalifa and Dubai Mall: worth it, especially on a first trip. Burj Khalifa is the world's tallest building at 828 metres, and Dubai Mall has shopping, restaurants and entertainment. Combine both with the Dubai Fountain. Downsides: big crowds in the evenings and on holidays, long walks inside the mall, and expensive observation-deck tickets. Take the Red Line to Burj Khalifa/Dubai Mall station and follow the air-conditioned walkway; the observation-deck entrance is on the mall's Lower Ground Floor.
+- Dubai Fountain and Burj Lake: a water and light show against the Burj Khalifa skyline, free to watch from the public areas around the lake, with optional paid lake rides. Go in the evening, after sunset; daytime shows are less impressive. Each show lasts only a few minutes, so allow 30–60 minutes including the wait. Viewing areas get very crowded, and it can be uncomfortable outside in the hottest months. Easy to combine with Dubai Mall and Burj Khalifa.
 
 ## Istanbul, Türkiye
 
@@ -44,3 +46,12 @@ Tips written by travellers who visited these cities, in the "Help check the guid
 ## Sharjah, UAE
 
 - A traveller said Sharjah is the most cultural emirate of the UAE. Several smaller organisations there also share the culture and products of other countries.
+
+## Dammam, Saudi Arabia
+
+- Dammam Corniche: worth a sunset walk if you are already in Dammam, but not a reason to plan a trip on its own.
+- Half Moon Bay: a little more enjoyable than the Corniche, especially for families who like swimming. It is mainly a local weekend spot rather than a major tourist attraction.
+
+## Jeddah, Saudi Arabia
+
+- A traveller described Jeddah, the "Bride of the Red Sea", as one of Saudi Arabia's most beautiful and culturally mixed cities: Saudi traditions, Islamic heritage, international cultures and seaside attractions together. For centuries it has been the gateway for pilgrims travelling to Makkah and a Red Sea trading port linking Asia, Africa and the Middle East. Its historic centre, Al-Balad, became a UNESCO World Heritage Site in 2014.
