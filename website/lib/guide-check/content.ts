@@ -5,8 +5,9 @@ import path from "node:path";
 import { removeHaramItems } from "../rag/haram";
 
 export type EaseItem = { name: string; score: number; band: string };
-/** intro: first paragraph of the city text. food: "### Food in X" list; foodNotes: its "Where to eat" / "Tip" lines. vibe: the Calm / Character / Energy lines. */
-export type CityGuide = { city: string; country: string; things: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[] };
+/** intro: first paragraph of the city text. food: "### Food in X" list; foodNotes: its "Where to eat" / "Tip" lines. vibe: the Calm / Character / Energy lines.
+ * universities / uniNote: from data/education/universities.md (Bushra's University Directory PDF, 2 Dec 2026). */
+export type CityGuide = { city: string; country: string; things: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[]; universities: string[]; uniNote: string };
 
 const DATA = () => path.join(process.cwd(), "data");
 const read = (rel: string) => readFileSync(path.join(DATA(), rel), "utf8").replace(/\r/g, "");
@@ -36,6 +37,7 @@ export function cityGuides(): CityGuide[] {
   const travel = sections(read("travel/ALL-81-CITIES.md"));
   const shop = sections(read("culture/shopping-craft-guide.md"));
   const wtb = sections(read("culture/what-to-buy.md"));
+  const unis = sections(read("education/universities.md"));
   const conv = read("travel/travel-convenience.md");
   const ease = sections(conv);
   // Country lists (Morocco, Malaysia) for the cities without their own section.
@@ -63,9 +65,12 @@ export function cityGuides(): CityGuide[] {
     const where = (wtb.get(city)?.lines ?? []).find((l) => l.startsWith("Where to buy:"));
     if (where) buy.push(where.trim());
 
+    const uniLines = (unis.get(city)?.lines ?? []).map((l) => l.trim()).filter(Boolean);
+    const universities = uniLines.filter((l) => l.startsWith("- ")).map((l) => l.slice(2).trim());
+    const uniNote = uniLines.filter((l) => !l.startsWith("- ") && !/^Universities in /.test(l)).join(" ");
     let e = parseEase(ease.get(city)?.lines ?? []);
     if (!e.length) e = (countryEase.get(country) ?? []).filter((it) => it.name.toLowerCase().includes(city.toLowerCase()));
-    cities.push({ city, country, things, intro, food, foodNotes, vibe, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
+    cities.push({ city, country, things, intro, food, foodNotes, vibe, universities, uniNote, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
   }
   cache = { at: Date.now(), cities };
   return cities;

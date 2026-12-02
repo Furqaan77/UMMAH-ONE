@@ -1,4 +1,4 @@
-import Chat, { type CityGroup } from "@/components/Chat";
+import Chat, { type CityGroup, type UniGroup } from "@/components/Chat";
 import { cityGuides } from "@/lib/guide-check/content";
 
 // Country order for the city list (Bushra, 25 Nov 2026). A country shows only once it has cities in the data
@@ -17,6 +17,13 @@ function cityGroups(): CityGroup[] {
   return [...groups].map(([country, cities]) => ({ country, cities })).sort((a, b) => rank(a.country) - rank(b.country));
 }
 
+/** Universities under their city (Bushra, 2 Dec 2026), in the same order as the city list. */
+function uniGroups(cities: CityGroup[]): UniGroup[] {
+  const byCity = new Map(cityGuides().map((g) => [g.city, g.universities]));
+  return cities.flatMap((g) => g.cities.map((city) => ({ city, country: g.country, universities: byCity.get(city) ?? [] }))).filter((u) => u.universities.length);
+}
+
 export default function Home() {
-  return <Chat cities={cityGroups()} />;
+  const cities = cityGroups();
+  return <Chat cities={cities} universities={uniGroups(cities)} />;
 }
