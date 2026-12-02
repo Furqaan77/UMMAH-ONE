@@ -7,8 +7,8 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 ## 2 Dec 2026 (Windows PC)
 
 **Universities for every city (Bushra: "take it in data base and make new drop of names universities and mention those universities under respective cities")**
-- Source: `sources/Ummah_One_University_Directory_81_Destinations.pdf`. New data file `website/data/education/universities.md`: one section per city with its universities (377 universities).
-- 77 cities have universities; Khiva, Langkawi and Koh Lanta have a short note instead (no major university). Bali in the PDF skipped (removed). Jakarta is not in the PDF, so it has no universities yet.
+- Source: `sources/Ummah_One_University_Directory_81_Destinations.pdf`. New data file `website/data/education/universities.md`: one section per city with its universities (385 universities).
+- 78 cities have universities; Khiva, Langkawi and Koh Lanta have a short note instead (no major university). Bali in the PDF skipped (removed). Jakarta is not in the PDF: Bushra asked for it, so Claude added 8 from web research (UI, BINUS, UNJ, Atma Jaya, Trisakti, UIN Syarif Hidayatullah, Al-Azhar Indonesia, Monash Indonesia); campuses outside the city are marked 'nearby'.
 - The PDF's editorial notes were rewritten for travellers ("lower priority" removed; "verify" marked "to verify"). The file tells users to check campus, programmes and accreditation on the university's own website.
 - Website: a new button **View all N universities** next to **View all 81 cities**. The list shows universities under their city, in the same country order; one list opens at a time. Clicking a university asks "Tell me about <university> in <city>".
 - "Tell me about <city>" now has a folded **Universities** heading (between Shopping and Vibe).

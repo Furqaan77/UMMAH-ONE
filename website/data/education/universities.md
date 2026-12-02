@@ -582,6 +582,18 @@ Universities in Yogyakarta:
 - Universitas Pembangunan Nasional Veteran Yogyakarta
 - Indonesian Institute of the Arts Yogyakarta
 
+## Jakarta, Indonesia
+
+Universities in Jakarta:
+- Universitas Indonesia (main campus nearby in Depok; Salemba campus in Central Jakarta)
+- BINUS University
+- Universitas Negeri Jakarta (State University of Jakarta)
+- Atma Jaya Catholic University of Indonesia
+- Trisakti University
+- UIN Syarif Hidayatullah Jakarta (State Islamic University; nearby Ciputat, South Tangerang)
+- Universitas Al-Azhar Indonesia
+- Monash University Indonesia (nearby BSD City, Tangerang)
+
 ## Kuala Lumpur, Malaysia
 
 Universities in Kuala Lumpur:
