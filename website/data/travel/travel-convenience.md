@@ -1721,7 +1721,7 @@ How easy it is to visit places in Zanzibar City (ease-of-visit score out of 10, 
 
 ## Morocco: how easy it is to visit the top places
 
-How easy it is to visit the top places in Morocco (Marrakesh, Essaouira, Tangier, Rabat, Casablanca, Fes, Chefchaouen, Meknes); ease-of-visit score out of 10, easiest first:
+How easy it is to visit the top places in Morocco (Marrakesh, Essaouira, Tangier, Rabat, Casablanca); ease-of-visit score out of 10, easiest first:
 
 1. Hassan II Mosque (Casablanca): 9.9/10, very easy. Major arrival city, international airport, modern infrastructure and straightforward visitor access.
 2. Jardin Majorelle (Marrakesh): 9.6/10, very easy. In Marrakech with smooth paths and easy taxi access.
@@ -1729,51 +1729,21 @@ How easy it is to visit the top places in Morocco (Marrakesh, Essaouira, Tangier
 4. Kasbah of the Udayas & Hassan Tower (Rabat): 9.1/10, very easy. Capital-city transport links are strong; some walking on historic paths.
 5. Jemaa el-Fnaa & Marrakesh Medina: 8.8/10, easy. Close to the airport, but dense pedestrian crowds and maze-like lanes can be tiring.
 6. Essaouira Medina & Ramparts: 8.5/10, easy. Compact coastal town; around a three-hour bus or road journey from Marrakech.
-7. Chefchaouen (The Blue Pearl): 8/10, easy. Beautiful but reached by a longer, winding mountain road from Tangier or Fez.
-8. Bahia Palace & Ben Youssef Madrasa (Marrakesh): 7.8/10, fairly easy. Central sites, though busy streets, queues and foot traffic add friction.
-9. Fes el-Bali (Fes Medina): 7.5/10, fairly easy. Car-free medieval lanes, uneven steps and steep sections make walking strenuous.
-10. Volubilis: 7.2/10, fairly easy. Open-air Roman site reached by a day trip from Meknes or Fez; uneven stones and sun exposure.
-11. Meknes & Bab Mansour: 7/10, fairly easy. Train access is good, but restoration and less visitor-optimised sections can affect visits.
-12. Ouarzazate & Taourirt Kasbah: 6.7/10, needs planning. Long road journey across the High Atlas via the Tizi n'Tichka pass.
-13. Chouara Tannery (Fes): 6.3/10, needs planning. Deep in the medina; access may involve steep stairs and narrow viewing areas.
-14. Ouzoud Waterfalls: 6/10, needs planning. Day trip from Marrakech followed by steep, sometimes slippery paths and steps.
-15. High Atlas Mountains & Mount Toubkal (Imlil): 5.2/10, hard or remote. Mountain roads, altitude and hiking make this physically demanding.
-16. Aït Benhaddou: 4.8/10, very hard. Remote road journey beyond the Atlas; uneven earthen terrain and steps.
-17. Todra Gorge: 4.3/10, very hard. Long inland journey on secondary roads, far from major airports.
-18. Dadès Valley & Gorge: 4/10, very hard. Long mountain-road drive with hairpin bends and motion-sickness potential.
-19. Drâa Valley: 3.5/10, very hard. Remote, lengthy desert-transition drive with fewer services between stops.
-20. Sahara Desert (Erg Chebbi / Merzouga): 2.5/10, very hard. Very long road journey followed by 4x4 or camel transfer over sand; plan as a multi-day trip.
+7. Bahia Palace & Ben Youssef Madrasa (Marrakesh): 7.8/10, fairly easy. Central sites, though busy streets, queues and foot traffic add friction.
+8. Ouzoud Waterfalls: 6/10, needs planning. Day trip from Marrakech followed by steep, sometimes slippery paths and steps.
 
 ## Malaysia: how easy it is to visit the top places
 
-How easy it is to visit the top places in Malaysia (Kuala Lumpur, Penang, Langkawi, Melaka, Ipoh, Sabah, Sarawak); ease-of-visit score out of 10, easiest first:
+How easy it is to visit the top places in Malaysia (Kuala Lumpur, Penang, Langkawi); ease-of-visit score out of 10, easiest first:
 
 1. Petronas Twin Towers & KLCC (Kuala Lumpur): 9.9/10, very easy. Central capital location with public transit, shopping and strong city infrastructure.
 2. Batu Caves (Selangor): 9.8/10, very easy. Short drive or commuter train from Kuala Lumpur; the temple steps are a physical caveat.
 3. George Town UNESCO Heritage Zone (Penang): 9.6/10, very easy. Quick flight or highway journey from KL; compact heritage district with walkable streets.
 4. Langkawi Sky Bridge & Cable Car (Langkawi): 9.5/10, very easy. Short domestic flight and easy island car rental; cable car access is managed.
-5. Jonker Street & Historic Melaka (Melaka): 9.4/10, very easy. Smooth highway journey from KL; compact heritage streets and night market.
-6. Genting Highlands & SkyWorlds (Pahang): 9.2/10, very easy. About an hour from KL by road; mountain access and resort infrastructure are established.
-7. Putrajaya Pink Mosque & Lake (Putrajaya): 9.1/10, very easy. Near the main highway and airport corridor; wide roads and easy parking.
-8. Merdeka Square & Sultan Abdul Samad Building (Kuala Lumpur): 9/10, very easy. Central historic square with flat walking paths and easy city access.
-9. Penang Hill & The Habitat (Penang): 8.9/10, easy. Short drive to the base station followed by a funicular ride; trails require walking.
-10. Ipoh Old Town & White Coffee Trail (Perak): 8.7/10, easy. Straightforward highway journey from KL; central food and heritage stops.
-11. Kek Look Tong & Sam Poh Tong Cave Temples (Ipoh): 8.6/10, easy. Short drive from Ipoh centre; cave gardens involve some walking.
-12. Perdana Botanical Gardens & KL Bird Park (Kuala Lumpur): 8.5/10, easy. Urban green space near central KL; paved paths and easy drop-off.
-13. Kilim Karst Geoforest Park (Langkawi): 8.4/10, easy. Road transfer to the jetty followed by a boat tour.
-14. Kuala Selangor Fireflies & Sky Mirror (Selangor): 8.2/10, easy. Road trip from KL; boat departure times, tides and weather affect access.
-15. Cameron Highlands Tea Plantations (Pahang): 8/10, easy. Paved but winding mountain drive; allow several hours from KL.
-16. Kellie’s Castle (Batu Gajah, Perak): 7.8/10, fairly easy. Short local drive from Ipoh; straightforward road access.
-17. Kota Kinabalu Waterfront & Tunku Abdul Rahman Islands (Sabah): 7.7/10, fairly easy. Domestic flight to Sabah, then boats from the city jetty.
-18. Kuching Waterfront & Cat Statues (Sarawak): 7.6/10, fairly easy. Domestic flight to Kuching; compact, walkable riverside centre.
-19. Semenggoh Wildlife Centre (Sarawak): 7.5/10, fairly easy. Short road transfer outside Kuching; visit times are tied to wildlife feeding schedules.
-20. Mount Kinabalu Park & Kundasang (Sabah): 7.2/10, fairly easy. Paved but longer mountain road transfer from Kota Kinabalu; climbing is not required for park visits.
-21. Desaru Coast & Beaches (Johor): 7/10, fairly easy. Highway access in southern Malaysia; journey length depends on starting point.
-22. Sepilok Orangutan Rehabilitation Centre (Sabah): 6.8/10, needs planning. Requires travel to Sandakan, then a short road transfer.
-23. Bako National Park (Sarawak): 6.4/10, needs planning. Road transfer to the jetty plus boat ride and walking trails.
-24. Perhentian Islands (Terengganu): 6/10, needs planning. Flight or long road transfer, followed by a speedboat; sea conditions matter.
-25. Redang Island (Terengganu): 5.8/10, hard or remote. Domestic transfer plus ferry; schedules and sea conditions affect the journey.
-26. Taman Negara National Park (Pahang): 5.4/10, hard or remote. Several hours by road to Kuala Tahan; rainforest trails and canopy walk involve walking.
-27. Tioman Island (Pahang): 5/10, hard or remote. Road transfer to Mersing followed by a lengthy ferry crossing.
-28. Kinabatangan River Wildlife Safari (Sabah): 4.5/10, very hard. Long road transfer into the interior, then lodge and riverboat logistics.
-29. Gunung Mulu National Park & Caves (Sarawak): 4/10, very hard. Regional flight to a remote park airstrip; guided cave visits and trails require planning.
+5. Genting Highlands & SkyWorlds (Pahang): 9.2/10, very easy. About an hour from KL by road; mountain access and resort infrastructure are established.
+6. Putrajaya Pink Mosque & Lake (Putrajaya): 9.1/10, very easy. Near the main highway and airport corridor; wide roads and easy parking.
+7. Merdeka Square & Sultan Abdul Samad Building (Kuala Lumpur): 9/10, very easy. Central historic square with flat walking paths and easy city access.
+8. Penang Hill & The Habitat (Penang): 8.9/10, easy. Short drive to the base station followed by a funicular ride; trails require walking.
+9. Perdana Botanical Gardens & KL Bird Park (Kuala Lumpur): 8.5/10, easy. Urban green space near central KL; paved paths and easy drop-off.
+10. Kilim Karst Geoforest Park (Langkawi): 8.4/10, easy. Road transfer to the jetty followed by a boat tour.
+11. Kuala Selangor Fireflies & Sky Mirror (Selangor): 8.2/10, easy. Road trip from KL; boat departure times, tides and weather affect access.

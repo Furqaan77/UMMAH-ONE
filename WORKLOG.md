@@ -6,6 +6,14 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 30 Nov 2026 (Windows PC)
 
+**Only our 81 cities in the chatbot data (Bushra: "only keep cities which are in our data base and not any extra in the chatbot")**
+- `travel-convenience.md` had country lists for Morocco and Malaysia with places outside our cities. Kept only places in our cities, plus short day trips the text says start from one of them (Ouzoud from Marrakesh; Batu Caves, Genting, Putrajaya, Kuala Selangor from Kuala Lumpur).
+- Removed, Morocco (12): Chefchaouen, Fes Medina, Chouara Tannery, Volubilis, Meknes, Ouarzazate, High Atlas/Imlil, Aït Benhaddou, Todra, Dadès, Drâa, Sahara.
+- Removed, Malaysia (18): Melaka, Ipoh (2), Cameron Highlands, Kellie's Castle, Sabah (5), Sarawak (4), Desaru, Perhentian, Redang, Taman Negara, Tioman.
+- Kept: day trips listed inside a covered city (e.g. Chefchaouen from Tangier, Meknes from Rabat), and Malaysian souvenirs named after a region (Ipoh white coffee, Sabah pearls).
+- The chatbot already answers only from our data; other cities get "I don't have that information yet".
+- Ingest: 825 chunks. Tests 105/105. Eval 99/99.
+
 **Fourth publish (Bushra: "publish all till now")**
 - Checked all admin decisions since the last publish (20 Nov): 240 approvals, 1 rejection. Same rule as before: only approvals with written text, and approved tester notes, change the chatbot.
 - Added to `traveller-tips.md`, in neutral wording ("my editorial assessment" and a pasted "Visit Dubai+1" link removed):
