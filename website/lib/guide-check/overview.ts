@@ -1,9 +1,9 @@
 // City overview reply (Bushra, 25 Nov 2026): "Tell me about Dubai" gets the city's own data, built in code
-// (not by the model), as folded sections: Places to visit, Food, Shopping, Vibe. Clicking a heading opens it.
+// (not by the model), as folded sections: Places to visit, Food, Shopping, Universities (2 Dec 2026), Vibe. Clicking a heading opens it.
 import { fold } from "../rag/blocked";
 import type { CityGuide } from "./content";
 
-export const OVERVIEW_HEADINGS = ["Places to visit", "Food", "Shopping", "Vibe"] as const;
+export const OVERVIEW_HEADINGS = ["Places to visit", "Food", "Shopping", "Universities", "Vibe"] as const;
 
 // Words that may surround a city name in a plain "tell me about X" question.
 const FILLER = /\b(please|pls|can|could|you|tell|me|more|about|what|whats|is|show|info|information|on|the|city|of|i|want|to|know|give|overview|guide)\b/g;
@@ -25,6 +25,7 @@ export function cityOverview(g: CityGuide): string {
   if (g.things.length) parts.push(`## Places to visit\n\n${list(g.things)}`);
   if (g.food.length) parts.push([`## Food\n\n${list(g.food)}`, ...(g.foodNotes ?? [])].join("\n\n"));
   if (g.buy.length) parts.push(`## Shopping\n\n${list(g.buy)}`);
+  if (g.universities?.length || g.uniNote) parts.push([`## Universities`, g.universities?.length ? list(g.universities) : "", g.uniNote ?? ""].filter(Boolean).join("\n\n"));
   if (g.vibe.length) parts.push(`## Vibe\n\n${list(g.vibe)}`);
   parts.push("Open a heading to see more. Check official travel advice before you go.");
   return parts.join("\n\n");

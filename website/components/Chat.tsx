@@ -91,8 +91,9 @@ function speechRec(): (new () => SpeechRec) | null {
 type Menu = { kind: "more"; id: string; up: boolean } | { kind: "lang" } | { kind: "chat" } | null;
 
 export type CityGroup = { country: string; cities: string[] };
+export type UniGroup = { city: string; country: string; universities: string[] };
 
-export default function Chat({ cities = [] }: { cities?: CityGroup[] }) {
+export default function Chat({ cities = [], universities = [] }: { cities?: CityGroup[]; universities?: UniGroup[] }) {
   const [chats, setChats] = useState<ChatT[]>([]);
   const [currentId, setCurrentId] = useState<string | null>(null);
   const [langSetting, setLangSetting] = useState<LangSetting>("auto");
@@ -101,8 +102,22 @@ export default function Chat({ cities = [] }: { cities?: CityGroup[] }) {
   const [image, setImage] = useState<string | null>(null);
   const [streaming, setStreaming] = useState(false);
   const [drawer, setDrawer] = useState(false);
-  const [citiesOpen, setCitiesOpen] = useState(false);
+  // One list open at a time: the cities or the universities (2 Dec 2026). The layout treats both the same.
+  const [listOpen, setListOpen] = useState<"cities" | "unis" | null>(null);
+  const citiesOpen = listOpen !== null;
   const cityCount = cities.reduce((n, g) => n + g.cities.length, 0);
+  const uniCount = universities.reduce((n, g) => n + g.universities.length, 0);
+  const toggleList = (which: "cities" | "unis") => {
+    const opening = listOpen !== which;
+    setListOpen(opening ? which : null);
+    // Phones: the list opens at the top of the chat, so bring it into view.
+    if (opening && window.matchMedia("(max-width: 999px)").matches) requestAnimationFrame(() => scrollRef.current?.scrollTo({ top: 0, behavior: "smooth" }));
+  };
+  const pick = (prompt: string) => {
+    send(prompt);
+    // Phones: close the list so the answer is in view. Wide screens keep it open.
+    if (window.matchMedia("(max-width: 999px)").matches) setListOpen(null);
+  };
   const [plusOpen, setPlusOpen] = useState(false);
   const [openSources, setOpenSources] = useState<Record<string, boolean>>({});
   const [copied, setCopied] = useState<string | null>(null);
@@ -544,15 +559,31 @@ export default function Chat({ cities = [] }: { cities?: CityGroup[] }) {
         <div className="thread">
           {cityCount > 0 && (
             <nav className={`cities ${citiesOpen ? "open" : ""}`} aria-label={t.viewCities(cityCount)}>
-              <button className="cities-btn" aria-expanded={citiesOpen} onClick={() => {
-                  const opening = !citiesOpen;
-                  setCitiesOpen(opening);
-                  // Phones: the list opens at the top of the chat, so bring it into view.
-                  if (opening && window.matchMedia("(max-width: 999px)").matches) requestAnimationFrame(() => scrollRef.current?.scrollTo({ top: 0, behavior: "smooth" }));
-                }}>
-                <I.Globe size={18} /> {citiesOpen ? t.hideCities : t.viewCities(cityCount)} <I.ChevronDown size={16} className="chev" />
-              </button>
-              {citiesOpen && (
+              <div className="cities-btns">
+                <button className={`cities-btn ${listOpen === "cities" ? "on" : ""}`} aria-expanded={listOpen === "cities"} onClick={() => toggleList("cities")}>
+                  <I.Globe size={18} /> {listOpen === "cities" ? t.hideCities : t.viewCities(cityCount)} <I.ChevronDown size={16} className="chev" />
+                </button>
+                {uniCount > 0 && (
+                  <button className={`cities-btn ${listOpen === "unis" ? "on" : ""}`} aria-expanded={listOpen === "unis"} onClick={() => toggleList("unis")}>
+                    <I.Cap size={18} /> {listOpen === "unis" ? t.hideUnis : t.viewUnis(uniCount)} <I.ChevronDown size={16} className="chev" />
+                  </button>
+                )}
+              </div>
+              {listOpen === "unis" && (
+                <div className="cities-list">
+                  {universities.map((g) => (
+                    <div key={g.city} className="cities-group">
+                      <div className="cities-country">{g.city}, {g.country}</div>
+                      {g.universities.map((u) => (
+                        <button key={u} className="cities-item" disabled={streaming} onClick={() => pick(t.uniPrompt(u, g.city))}>
+                          {u}
+                        </button>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+              )}
+              {listOpen === "cities" && (
                 <div className="cities-list">
                   {cities.map((g) => (
                     <div key={g.country} className="cities-group">
@@ -562,11 +593,7 @@ export default function Chat({ cities = [] }: { cities?: CityGroup[] }) {
                           key={c}
                           className="cities-item"
                           disabled={streaming}
-                          onClick={() => {
-                            send(t.cityPrompt(c, g.country));
-                            // Phones: close the list so the answer is in view. Wide screens keep it open.
-                            if (window.matchMedia("(max-width: 999px)").matches) setCitiesOpen(false);
-                          }}
+                          onClick={() => pick(t.cityPrompt(c, g.country))}
                         >
                           {c}
                         </button>

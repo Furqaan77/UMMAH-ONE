@@ -120,8 +120,9 @@ img { max-width: 100%; }
 /* "View all 81 cities" (24 Nov 2026): in the page on phones, a panel on the left on wide screens. */
 .cities { margin: 0 0 18px; }
 .cities-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow); font-weight: 600; font-size: 15px; color: var(--text); }
+.cities-btns { display: flex; flex-wrap: wrap; gap: 8px; }
 .cities-btn .chev { transition: transform .2s; }
-.cities.open .cities-btn .chev { transform: rotate(180deg); }
+.cities-btn.on .chev { transform: rotate(180deg); }
 .cities-list { margin-top: 10px; max-height: 55vh; overflow-y: auto; background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); padding: 6px 8px 10px; }
 .cities-country { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; padding: 12px 10px 4px; }
 .cities-item { display: block; width: 100%; text-align: start; padding: 8px 12px; border-radius: 999px; font-size: 15px; color: var(--text); }

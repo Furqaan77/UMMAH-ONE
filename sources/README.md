@@ -11,6 +11,7 @@ The original documents behind the chatbot data. Kept here so every machine has t
 | `Ummah_One_Expanded_Halal_Food_Companion.pdf` | Food for 81 places: 5 dishes, more to try, where to eat, a tip (26 Nov 2026) | Yes, as "### Food in <city>" in `website/data/travel/ALL-81-CITIES.md` (76 cities; Dubai keeps its 15 cuisines; Bali and Algeria not added; horse meat, kymyz, black risotto, buzara and venues flagged for alcohol taken out) |
 | `University Cities — 18 Cities, 10 Priorities.pdf` | The original University City Compass (scores out of 5) | Source of Part 2 |
 | `University-Cities-18-Cities-10-Priorities.md` | The same, with scores doubled to /10 | Draft |
+| `Ummah_One_University_Directory_81_Destinations.pdf` | Universities, colleges and specialist schools for each city (Dec 2026) | Yes, as `website/data/education/universities.md` (80 cities; Bali skipped; Jakarta not in the PDF) |
 | `University-Cities-Rated-out-of-10.pdf` | Rated on Bushra's 10 criteria (12 scores changed) | Yes, as `website/data/education/university-city-compass.md` |
 | `Ummah_One_Art_Culture_Guide_2026.pdf` | Bushra's Art & Culture guide (81 cities) | Yes, as `website/data/culture/art-and-culture.md` (music removed for Saudi Arabia, Qatar, Kuwait) |
 | `Art-and-Culture-81-Cities-DRAFT.pdf` | Claude's earlier research draft | Superseded by Bushra's guide |

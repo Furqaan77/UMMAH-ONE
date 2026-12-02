@@ -105,6 +105,11 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   assert.match(ov("Oran"), /## Food\n\n- Karantika/);
   assert.match(ov("Constantine"), /Sidi M'Cid[\s\S]*## Vibe/);
   assert.match(ov("Algiers"), /\*\*Where to eat:\*\* Dar Lahlou/);
+  // Universities under each city (University Directory PDF, 2 Dec 2026). Khiva has none: a note instead of a list.
+  assert.match(ov("Konya"), /## Universities\n\n- Selçuk University[\s\S]*## Vibe/);
+  assert.match(ov("Khiva"), /## Universities\n\nThere is no major university in Khiva itself/);
+  assert.equal(cityGuides().filter((g) => g.universities.length).length, 78);
+  assert.match(ov("Jakarta"), /## Universities\n\n- Universitas Indonesia/);
   // Arabic, or a question about one part, still goes to the model.
   assert.equal((await events(await POST(post({ messages: [{ role: "user", content: "Tell me about Dubai" }], lang: "ar" })))).some((e) => e.type === "fold"), false);
   assert.equal((await events(await POST(post({ messages: [{ role: "user", content: "Where can I ski in Dubai?" }], lang: "en" })))).some((e) => e.type === "fold"), false);
