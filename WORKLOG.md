@@ -17,6 +17,7 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 **Fix: website links shown as raw text (Bushra's screenshot, Koç University)**
 - The model wrote a Markdown link, "**Website**: [ku.edu.tr](http://ku.edu.tr)", which the answer renderer did not handle.
 - `components/Answer.tsx` now links both forms: "website: domain" and "[label](domain)". Still https only and plain domains only; anything else (e.g. javascript:) stays as text.
+- Bushra could not open the links. All 361 addresses were tested: 298 open as given; 22 only open with "www." (fixed in `universities.md`); about 40 fail from this PC (403 bot blocks or no reply, often fine in a normal browser): to verify.
 
 ---
 
