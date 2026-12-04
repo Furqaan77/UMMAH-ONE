@@ -14,6 +14,10 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 - Code: `lib/guide-check/content.ts` (new `uniSites`), `overview.ts`, `components/Answer.tsx` (safe links), `globals.css`. Test added; 105/105 pass. Index rebuilt.
 - Open: the 12 "to verify" websites.
 
+**Fix: website links shown as raw text (Bushra's screenshot, Koç University)**
+- The model wrote a Markdown link, "**Website**: [ku.edu.tr](http://ku.edu.tr)", which the answer renderer did not handle.
+- `components/Answer.tsx` now links both forms: "website: domain" and "[label](domain)". Still https only and plain domains only; anything else (e.g. javascript:) stays as text.
+
 ---
 
 ## 2 Dec 2026 (Windows PC)

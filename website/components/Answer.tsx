@@ -3,25 +3,31 @@ import { Fragment, type ReactNode } from "react";
 // Tiny, safe renderer: paragraphs, "- " bullets, "1. " lists, **bold**. No HTML injection.
 // fold: "## " sections become closed headings that open on click (city overview, 25 Nov 2026).
 
-// A university website (4 Dec 2026): "website: aud.edu" becomes a link that opens in a new tab.
+// University websites (4 Dec 2026) become links that open in a new tab, in two forms:
+// "website: aud.edu" (our data) and "[ku.edu.tr](http://ku.edu.tr)" (the model sometimes writes Markdown links).
 // Only a plain domain with an optional path is linked, always as https; anything else stays text.
-const SITE = /(website: )([a-z0-9][a-z0-9.-]*\.[a-z]{2,}(?:\/[\w/-]*)?)/gi;
+const DOMAIN = String.raw`[a-z0-9][a-z0-9.-]*\.[a-z]{2,}(?:\/[\w/-]*)?`;
+const SITE = new RegExp(String.raw`\[([^\]\n]{1,120})\]\((?:https?:\/\/)?(${DOMAIN})\/?\)|(website:\s*)(${DOMAIN})`, "gi");
 
 function links(text: string, key: number) {
   const out: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(SITE)) {
-    const at = m.index! + m[1].length;
-    out.push(text.slice(last, at));
-    out.push(<a key={at} href={`https://${m[2]}`} target="_blank" rel="noopener noreferrer">{m[2]}</a>);
-    last = at + m[2].length;
+    const md = m[2] !== undefined;
+    const start = md ? m.index! : m.index! + m[3].length;
+    const domain = md ? m[2] : m[4];
+    const label = md ? m[1] : m[4];
+    out.push(text.slice(last, start));
+    out.push(<a key={start} href={`https://${domain}`} target="_blank" rel="noopener noreferrer">{label}</a>);
+    last = m.index! + m[0].length;
   }
   out.push(text.slice(last));
   return <Fragment key={key}>{out}</Fragment>;
 }
 
 function inline(text: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  // "**Website**: ku.edu.tr" → "Website: ku.edu.tr", so the bare-domain form still links.
+  const parts = text.replace(/\*\*(websites?)\*\*:/gi, "$1:").split(/(\*\*[^*]+\*\*)/g);
   return parts.map((p, i) =>
     p.startsWith("**") && p.endsWith("**") && p.length > 4 ? <strong key={i}>{p.slice(2, -2)}</strong> : links(p, i),
   );
