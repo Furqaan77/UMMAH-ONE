@@ -1,12 +1,29 @@
-import { Fragment } from "react";
+import { Fragment, type ReactNode } from "react";
 
 // Tiny, safe renderer: paragraphs, "- " bullets, "1. " lists, **bold**. No HTML injection.
 // fold: "## " sections become closed headings that open on click (city overview, 25 Nov 2026).
 
+// A university website (4 Dec 2026): "website: aud.edu" becomes a link that opens in a new tab.
+// Only a plain domain with an optional path is linked, always as https; anything else stays text.
+const SITE = /(website: )([a-z0-9][a-z0-9.-]*\.[a-z]{2,}(?:\/[\w/-]*)?)/gi;
+
+function links(text: string, key: number) {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(SITE)) {
+    const at = m.index! + m[1].length;
+    out.push(text.slice(last, at));
+    out.push(<a key={at} href={`https://${m[2]}`} target="_blank" rel="noopener noreferrer">{m[2]}</a>);
+    last = at + m[2].length;
+  }
+  out.push(text.slice(last));
+  return <Fragment key={key}>{out}</Fragment>;
+}
+
 function inline(text: string) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
   return parts.map((p, i) =>
-    p.startsWith("**") && p.endsWith("**") && p.length > 4 ? <strong key={i}>{p.slice(2, -2)}</strong> : <Fragment key={i}>{p}</Fragment>,
+    p.startsWith("**") && p.endsWith("**") && p.length > 4 ? <strong key={i}>{p.slice(2, -2)}</strong> : links(p, i),
   );
 }
 

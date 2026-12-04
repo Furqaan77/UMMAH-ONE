@@ -4,6 +4,18 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ---
 
+## 4 Dec 2026 (Windows PC)
+
+**University websites (Bushra: "add these website link to all the respective universities")**
+- Source: `sources/Ummah_One_University_Official_Websites.pdf`. Each university in `website/data/education/universities.md` now ends with "— website: domain".
+- 377 of the 385 matched the PDF exactly by name. 12 have no reliable address in the PDF: marked "website: to verify".
+- Jakarta's 8 are not in the PDF: Claude checked each official site online (ui.ac.id, binus.ac.id, unj.ac.id, atmajaya.ac.id, trisakti.ac.id, uinjkt.ac.id, uai.ac.id, monash.edu/indonesia).
+- Chatbot: the city overview's Universities section shows each website as a link (opens in a new tab, https only, plain domains only). The universities drop-down still shows names only.
+- Code: `lib/guide-check/content.ts` (new `uniSites`), `overview.ts`, `components/Answer.tsx` (safe links), `globals.css`. Test added; 105/105 pass. Index rebuilt.
+- Open: the 12 "to verify" websites.
+
+---
+
 ## 2 Dec 2026 (Windows PC)
 
 **Universities for every city (Bushra: "take it in data base and make new drop of names universities and mention those universities under respective cities")**
