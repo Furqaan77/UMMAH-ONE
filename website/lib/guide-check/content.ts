@@ -6,8 +6,9 @@ import { removeHaramItems } from "../rag/haram";
 
 export type EaseItem = { name: string; score: number; band: string };
 /** intro: first paragraph of the city text. food: "### Food in X" list; foodNotes: its "Where to eat" / "Tip" lines. vibe: the Calm / Character / Energy lines.
- * universities / uniNote: from data/education/universities.md (Bushra's University Directory PDF, 2 Dec 2026). */
-export type CityGuide = { city: string; country: string; things: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[]; universities: string[]; uniNote: string };
+ * universities / uniNote: from data/education/universities.md (Bushra's University Directory PDF, 2 Dec 2026).
+ * uniSites: each university's website, same order (University Website Directory PDF, 4 Dec 2026); "" when it is still to verify. */
+export type CityGuide = { city: string; country: string; things: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[]; universities: string[]; uniSites: string[]; uniNote: string };
 
 const DATA = () => path.join(process.cwd(), "data");
 const read = (rel: string) => readFileSync(path.join(DATA(), rel), "utf8").replace(/\r/g, "");
@@ -66,11 +67,13 @@ export function cityGuides(): CityGuide[] {
     if (where) buy.push(where.trim());
 
     const uniLines = (unis.get(city)?.lines ?? []).map((l) => l.trim()).filter(Boolean);
-    const universities = uniLines.filter((l) => l.startsWith("- ")).map((l) => l.slice(2).trim());
+    const uniItems = uniLines.filter((l) => l.startsWith("- ")).map((l) => l.slice(2).trim().split(" — website: "));
+    const universities = uniItems.map(([name]) => name);
+    const uniSites = uniItems.map(([, site]) => (site && site !== "to verify" ? site : ""));
     const uniNote = uniLines.filter((l) => !l.startsWith("- ") && !/^Universities in /.test(l)).join(" ");
     let e = parseEase(ease.get(city)?.lines ?? []);
     if (!e.length) e = (countryEase.get(country) ?? []).filter((it) => it.name.toLowerCase().includes(city.toLowerCase()));
-    cities.push({ city, country, things, intro, food, foodNotes, vibe, universities, uniNote, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
+    cities.push({ city, country, things, intro, food, foodNotes, vibe, universities, uniSites, uniNote, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
   }
   cache = { at: Date.now(), cities };
   return cities;

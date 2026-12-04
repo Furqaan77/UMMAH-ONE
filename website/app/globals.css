@@ -211,6 +211,8 @@ html[dir="rtl"] .sources { padding: 14px 38px 14px 18px; }
 .answer li + li { margin-top: 6px; }
 .answer h3 { font-size: 20px; margin: 4px 0 10px; }
 .answer strong { font-weight: 700; }
+.answer a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+.answer a { color: var(--accent, inherit); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
 .answer.error { color: var(--danger); }
 .caret { display: inline-block; width: 9px; height: 1.1em; vertical-align: -3px; background: var(--text); border-radius: 3px; animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }

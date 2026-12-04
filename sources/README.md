@@ -12,6 +12,7 @@ The original documents behind the chatbot data. Kept here so every machine has t
 | `University Cities — 18 Cities, 10 Priorities.pdf` | The original University City Compass (scores out of 5) | Source of Part 2 |
 | `University-Cities-18-Cities-10-Priorities.md` | The same, with scores doubled to /10 | Draft |
 | `Ummah_One_University_Directory_81_Destinations.pdf` | Universities, colleges and specialist schools for each city (Dec 2026) | Yes, as `website/data/education/universities.md` (80 cities; Bali skipped; Jakarta not in the PDF) |
+| `Ummah_One_University_Official_Websites.pdf` | Official website for each university in the directory (Dec 2026) | Yes, as "website:" on each line of `website/data/education/universities.md` (12 marked "to verify"; Jakarta's 8 checked online) |
 | `University-Cities-Rated-out-of-10.pdf` | Rated on Bushra's 10 criteria (12 scores changed) | Yes, as `website/data/education/university-city-compass.md` |
 | `Ummah_One_Art_Culture_Guide_2026.pdf` | Bushra's Art & Culture guide (81 cities) | Yes, as `website/data/culture/art-and-culture.md` (music removed for Saudi Arabia, Qatar, Kuwait) |
 | `Art-and-Culture-81-Cities-DRAFT.pdf` | Claude's earlier research draft | Superseded by Bushra's guide |
