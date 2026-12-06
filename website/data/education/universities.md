@@ -43,7 +43,7 @@ Universities in Sharjah:
 - Al Qasimia University — website: alqu.edu.ae
 - Global Studies University — website: gsu.ac.ae
 - Sharjah Performing Arts Academy — website: spaa.ae
-- Sharjah Maritime Academy (Khorfakkan) — website: to verify
+- Sharjah Maritime Academy (Khorfakkan) — website: www.sma.ac.ae
 
 ## AlUla, Saudi Arabia
 
@@ -295,7 +295,7 @@ Universities in Kotor:
 ## Budva, Montenegro
 
 Universities in Budva:
-- Adriatic University - Faculty of Business and Tourism (specialist) — website: to verify
+- Adriatic University - Faculty of Business and Tourism (specialist) — website: www.fbt-budva.com
 
 ## Podgorica, Montenegro
 
@@ -370,7 +370,7 @@ Universities in Rabat:
 - National Institute of Posts and Telecommunications (INPT) — website: inpt.ac.ma
 - National Institute of Statistics and Applied Economics (INSEA) — website: insea.ac.ma
 - Mohammadia School of Engineers — website: emi.ac.ma
-- National School of Architecture, Rabat — website: to verify
+- National School of Architecture, Rabat — website: www.enarabat.ac.ma
 
 ## Casablanca, Morocco
 
@@ -424,7 +424,7 @@ Universities in Tunis:
 - University of Tunis — website: utunis.rnu.tn
 - University of Carthage — website: ucar.rnu.tn
 - University of Manouba — website: uma.rnu.tn
-- Ez-Zitouna University — website: to verify
+- Ez-Zitouna University — website: uz.rnu.tn
 - South Mediterranean University — website: smu.tn
 - ESPRIT School of Engineering — website: esprit.tn
 - Mediterranean School of Business (part of South Mediterranean University) — website: smu.tn
@@ -465,7 +465,7 @@ Universities in Constantine:
 - University of Constantine 1 Frères Mentouri — website: www.umc.edu.dz
 - University of Constantine 2 Abdelhamid Mehri — website: univ-constantine2.dz
 - University of Constantine 3 Salah Boubnider — website: univ-constantine3.dz
-- Emir Abdelkader University of Islamic Sciences — website: to verify
+- Emir Abdelkader University of Islamic Sciences — website: univ-emir-constantine.edu.dz
 
 ## Samarkand, Uzbekistan
 
@@ -480,7 +480,7 @@ Universities in Samarkand:
 Universities in Bukhara:
 - Bukhara State University — website: buxdu.uz
 - Bukhara State Medical Institute named after Abu Ali ibn Sino — website: bsmi.uz
-- Bukhara State Technical University — website: to verify
+- Bukhara State Technical University — website: bstu.uz
 
 ## Tashkent, Uzbekistan
 
@@ -570,7 +570,7 @@ Universities in Kazan:
 - Kazan State Medical University — website: kazangmu.ru
 - Kazan State Power Engineering University — website: kgeu.ru
 - Kazan State University of Architecture and Engineering — website: kgasu.ru
-- Russian Islamic Institute (specialist) — website: to verify
+- Russian Islamic Institute (specialist) — website: kazanriu.ru
 - Innopolis University (nearby Innopolis, not Kazan) — website: innopolis.university
 
 ## Yogyakarta, Indonesia

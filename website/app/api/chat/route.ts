@@ -11,6 +11,14 @@ import { NO_MUSIC_RULE, asksMusic, blockedReply, noMusicCountries, noMusicReply 
 import { findBlocked } from "@/lib/rag/blocked";
 import { arabicHints } from "@/lib/rag/arabic";
 
+// A question about food or where to eat (English and Arabic).
+const FOOD_WORDS = /\b(food|foods|eat|eating|restaurants?|cuisine|dish|dishes|meals?|breakfast|lunch|dinner|desserts?|sweets|street food|cafes?|halal)\b|طعام|أكل|اكل|مطعم|مطاعم|أطباق|حلال/i;
+
+const HALAL_REMINDER = {
+  en: "Please confirm the menu and halal status with the restaurant before you order.",
+  ar: "يُرجى التأكد من قائمة الطعام ومن أنه حلال مع المطعم قبل الطلب.",
+};
+
 export const runtime = "nodejs";
 
 type Msg = { role: "user" | "assistant"; content: string; image?: string };
@@ -42,7 +50,6 @@ RULES
 - Do not give visa rules, prices, maps, day-by-day itineraries, or prayer times. Exception: living, property and business notes (e.g. a residence permit through buying property) may be shared exactly as written in the CONTEXT, always with its advice to check official sources.
 - No sectarian or political content.
 - Halal only: never recommend or describe food or drink with pork or alcohol, or places whose main offer is alcohol (bars, pubs, beach clubs). If the user asks for them, say kindly that Ummah One only recommends halal options. You may repeat a pork or alcohol warning only if it is written in the CONTEXT; never add one yourself.
-- When you recommend food, dishes or restaurants, end with one short line: "Please confirm the menu and halal status with the restaurant before you order."
 - Websites: write a university's website exactly as in the CONTEXT, as "website: domain" (no Markdown link).
 - Keep dish names and ingredients exactly as in the context. When replying in Arabic, keep the original dish name in Latin letters in brackets.
 - For travel questions, remind the user to check official travel advice.
@@ -79,6 +86,7 @@ export async function POST(req: Request) {
   let labelsAvailable = true;
   let blocked: string[] = [];
   let askedCountries: string[] = [];
+  let foodQuestion = false; // the halal reminder is added in code, only for food questions
   let namedPlace = false;
   let namedRegion = false;
   // Team labels load alongside the search; if they fail, the model is told they are unavailable (not "unrated").
@@ -94,6 +102,7 @@ export async function POST(req: Request) {
     hits = r.chunks;
     blocked = r.blocked;
     askedCountries = r.countries;
+    foodQuestion = FOOD_WORDS.test(last.content);
     namedPlace = r.places.length > 0;
     namedRegion = r.places.some((p) => p.kind === "region");
     // A follow-up that names no place ("is there music there?") is about the place in the latest earlier
@@ -195,7 +204,9 @@ export async function POST(req: Request) {
         // hold it back until "</think>" and drop the thinking part.
         let pending = "";
         let passed = false;
+        let answer = "";
         const push = (chunk: string) => {
+          answer += chunk;
           if (passed) return void send({ type: "text", text: chunk });
           pending += chunk;
           const head = pending.trimStart();
@@ -229,6 +240,10 @@ export async function POST(req: Request) {
         }
         // Stream ended without a closing tag: send it only if it was not thinking.
         if (!passed && pending && !pending.includes("<think>")) send({ type: "text", text: pending.trim() });
+        // Halal reminder (review meeting, Dec 2026): only under answers to food questions, never on
+        // universities or places. Added here, not by the model, so it cannot appear in the wrong answer.
+        if (foodQuestion && answer.trim() && !/halal status|don't have that information|لا تتوفر/i.test(answer))
+          send({ type: "text", text: "\n\n" + (replyLang === "ar" ? HALAL_REMINDER.ar : HALAL_REMINDER.en) });
       } catch (err) {
         console.error("[chat]", err);
         const offline =
