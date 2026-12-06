@@ -113,10 +113,11 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   // University websites (Website Directory PDF, 4 Dec 2026): every university has a site or "to verify".
   assert.match(ov("Dubai"), /- American University in Dubai — website: aud\.edu\n/);
   assert.match(ov("Jakarta"), /BINUS University — website: binus\.ac\.id/);
-  assert.match(ov("Tunis"), /Ez-Zitouna University — website: to verify/);
+  assert.match(ov("Tunis"), /Ez-Zitouna University — website: uz\.rnu\.tn/);
+  assert.match(ov("Hurghada"), /Hurghada University \(developing public university\) — website: to verify/);
   const all = cityGuides().flatMap((g) => g.universities.map((u, i) => [u, g.uniSites[i]]));
   assert.equal(all.length, 387);
-  assert.equal(all.filter(([, s]) => s).length, 375);
+  assert.equal(all.filter(([, s]) => s).length, 382);
   // Review meetings (Dec 2026): halal note under every Food section; Doha additions; two Dubai universities.
   assert.match(ov("Dubai"), /\*\*Halal note:\*\* We list halal options/);
   assert.match(ov("Doha"), /Crystal Walk on Gewan Island[\s\S]*Lusail International Circuit/);
