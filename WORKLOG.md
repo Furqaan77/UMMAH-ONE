@@ -11,6 +11,9 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 - Still "to verify" (no official site found, or the site does not answer from this PC): Hurghada University; ISET Djerba (isetjb.rnu.tn, from a directory only); ISSAT Sousse; Government Medical College Kozhikode (two domains listed online, neither answers); Government College of Education, Lakshadweep.
 - 382 of 387 universities now have a website. Tests 105/105. Index rebuilt.
 
+**Fix: halal line under a university answer (Bushra's screenshot, Yıldız Technical University)**
+- The model added "Please confirm the menu and halal status…" to non-food answers. The rule was removed from the model prompt; the chat route now adds the line in code, only when the question is about food (English or Arabic food words), and not if the answer already mentions halal status or has no information.
+
 ---
 
 ## 6 Dec 2026 (Windows PC)
