@@ -18,6 +18,11 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 - Not done (waiting): vibe labels ("Too Much Tourism", "Busy & Loud"): Bushra to decide. Pictures for Gewan Island: the chatbot shows no images yet. Team-decision items (university partners, wellness travel, group review, business/property info).
 - Tests 105/105, eval 99/99. Index rebuilt.
 
+**Qatar: living and business (meeting 2; Bushra: "incorporate the qatar suggestion from meeting 2")**
+- New data file `website/data/business/living-and-business.md` (category "business"), Doha section: Qatar Development Bank support for start-ups; up to 100% foreign ownership in the QFC and free zones (not banking or insurance; approval needed); freehold property for non-Qataris in set areas (The Pearl, parts of Lusail); property worth QAR 730,000+ can lead to a residence permit, 90 days a year in Qatar. Checked online; tells users to check official sources.
+- Search: property, residency, invest, company, start-up words now point to the business file. Chat rule: living/property/business notes may be shared as written in the CONTEXT (exception to "no visa rules").
+- Eval: 2 new business questions; 101/101. Tests 105/105.
+
 ---
 
 ## 4 Dec 2026 (Windows PC)
