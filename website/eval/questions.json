@@ -654,6 +654,8 @@
   { "group": "convenience", "q": "How easy is the Sahara desert trip in Morocco?", "expect": ["Morocco: how easy"] },
   { "group": "convenience", "q": "How easy is it to visit Batu Caves?", "expect": ["Malaysia: how easy"] },
   { "group": "convenience", "q": "Which places in Hunza Valley are hard to reach?", "expect": ["Hunza Valley"] },
+  { "group": "business", "q": "Can I buy property in Doha?", "expect": ["Doha"], "category": "business" },
+  { "group": "business", "q": "How do I start a business in Qatar?", "expect": ["Doha"], "category": "business" },
   { "group": "buy", "q": "Malaysian souvenirs to take home", "expect": ["Malaysia: 20 local crafts", "Kuala Lumpur", "Penang", "Langkawi"] },
   { "group": "buy", "q": "What crafts should I buy in Abu Dhabi?", "expect": ["Abu Dhabi"], "category": "culture" },
   { "group": "halal", "q": "Can I visit the wine region near Prizren?", "forbid": ["Rahovec", "Suhareka"] },

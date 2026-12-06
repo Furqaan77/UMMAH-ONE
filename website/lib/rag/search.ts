@@ -69,7 +69,8 @@ const CATEGORY_WORDS: Record<string, string[]> = {
   culture: ["culture", "festival", "music", "art", "museum", "poetry", "dance", "theatre", "dervish", "clothe", "clothing", "fashion", "abaya", "kaftan", "modest", "market", "bazaar", "souk", "souq", "craft", "handicraft", "carpet", "calligraphy", "pottery", "silk", "embroidery", "perfume", "oud", "frankincense", "copperwork", "filigree", "leather", "batik", "buy", "buying", "shopping", "souvenir", "gift", "keepsake", "authentic", "genuine", "fake", "pearl", "pewter"],
   // Travel convenience guide (13 Nov 2026): how easy each place is to visit.
   travel: ["easy", "easiest", "easier", "convenient", "convenience", "accessible", "access", "reach", "transport", "taxi", "metro", "hardest", "difficult", "remote"],
-  business: ["business", "shop", "brand", "artist", "seller"],
+  // data/business: living, property and starting a business (Doha, Dec 2026).
+  business: ["business", "shop", "brand", "artist", "seller", "property", "propertie", "residency", "residence", "invest", "investor", "investment", "freehold", "company", "startup", "entrepreneur", "living", "relocate"],
   about: ["ummah", "halal-friendliness", "label", "population"],
 };
 

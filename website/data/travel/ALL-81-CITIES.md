@@ -517,34 +517,38 @@ Being on the Gulf, seafood is the star: hamour, safi, and shrimp, often served w
 
 **Energy:** Busy & Loud 6/10 · Too Much Tourism 5/10
 
-Doha is polished, purposeful and quietly grand. A gleaming West Bay skyline rises across the water from the curve of the Corniche, while the old heart of the city—Souq Waqif, with its mud-rendered walls and lantern-lit lanes—keeps one foot firmly in the Gulf's trading past. World-class museums sit beside dhows and falcon shops, and the whole city feels calm, orderly and very safe.
+Doha is polished, purposeful and quietly grand. A gleaming West Bay skyline rises across the water from the curve of the Corniche, while the old heart of the city—Souq Waqif, with its mud-rendered walls and lantern-lit lanes—keeps one foot firmly in the Gulf's trading past. World-class museums sit beside dhows and falcon shops, and the whole city feels calm, orderly and very safe. It blends modern city life with a strong Islamic feel.
 
 Life here moves at an easy, air-conditioned pace for much of the year, and the evenings come alive once the heat breaks. Doha is not cheap—hotels and dining out sit close to Dubai prices—but the metro is excellent value and many museums are free or modestly priced. From October to April the weather is gorgeous; summer is fiercely hot and humid.
 
 The food scene is a delight, and everything is halal. Try Qatari machboos, harees and sweet luqaimat, sip cardamom-spiced karak tea, and explore a huge spread of Lebanese, Iranian, Indian and Yemeni kitchens.
 
-### 20 Things to Do in Doha
+### Places to Visit in Doha
 
 1. Stroll the Corniche at sunset and watch the West Bay towers light up across the water.
 2. Explore the Museum of Islamic Art, I. M. Pei's masterpiece, and its treasures spanning fourteen centuries.
 3. Relax in MIA Park beside the museum and see Richard Serra's towering sculpture "7" on the waterfront.
-4. Wander the lanes of Souq Waqif for spices, oud perfume, textiles and traditional crafts.
+4. Wander the lanes of Souq Waqif, the old market restored in its traditional style in 2006–2008, for spices, oud perfume, textiles and traditional crafts.
 5. Step into the Falcon Souq and the nearby Falcon Hospital to see Qatar's beloved birds up close.
 6. Visit the National Museum of Qatar, Jean Nouvel's dramatic building inspired by the desert rose.
 7. Pray at or admire the Imam Muhammad ibn Abdul Wahhab Masjid, Qatar's state masjid with its sea of sandstone domes.
-8. Look up at the spiral minaret of the Abdulla Bin Zaid Al Mahmoud Islamic Cultural Center, formerly known as Fanar.
+8. Visit the Abdulla Bin Zaid Al Mahmoud Islamic Cultural Center (Fanar), with its spiral minaret, near Souq Waqif and the Museum of Islamic Art. Visitors can learn about Islam and Qatari culture, see the masjid, join tours and classes in several languages, and enjoy Arabic coffee.
 9. Spend an evening at Katara Cultural Village, with its tiled Katara Masjid and beach.
 10. Wander the marinas and Venetian-style Qanat Quartier of The Pearl-Qatar.
 11. Explore Msheireb Downtown and learn the city's story at the Msheireb Museums' restored heritage houses.
 12. Take a traditional dhow cruise from the Corniche out into Doha Bay.
 13. Visit Mathaf: Arab Museum of Modern Art in Education City.
-14. Browse the striking Qatar National Library, one of the region's most beautiful public spaces.
+14. Browse the striking Qatar National Library, opened in 2018 with over a million books: one of the largest libraries in the region and one of its most beautiful public spaces.
 15. Learn about sport and the 2022 World Cup at the 3-2-1 Qatar Olympic and Sports Museum.
-16. Join a desert safari to Khor Al Adaid, where the dunes meet the Inland Sea.
+16. Spend a day at Sealine, south of Doha, for the beach, sunset, dunes and desert barbecues. Then go on to Khor Al Adaid (the Inland Sea), about 80 km south of Doha near the Saudi border, where the dunes meet the sea. You need a 4x4, or join an organised desert safari with a guide; many people camp here. It is on UNESCO's World Heritage Tentative List.
 17. Take a day trip to Al Zubarah, Qatar's UNESCO-listed pearling town and fort.
 18. Kayak through the mangroves of Purple Island near Al Khor.
 19. Walk Lusail Boulevard and the colourful Old Doha Port at Mina District.
 20. Try Qatari dishes such as machboos, harees, balaleet and luqaimat, finished with a cup of karak.
+21. Walk the Crystal Walk on Gewan Island, next to The Pearl: a 450 m outdoor promenade cooled to about 21–23°C, even in the summer heat.
+22. Watch camel racing at Al Shahaniya Camel Racetrack. Races run in the cooler months (roughly October to March), with Fridays the busiest; check the race schedule before you go.
+23. See the Formula 1 Qatar Grand Prix or MotoGP at Lusail International Circuit, raced at night under floodlights.
+24. Time your trip for a festival: the Qatar International Food Festival (usually in the cool months; January in 2026) or the Local Dates Festival at Souq Waqif (late July to August).
 
 ### Food in Doha
 

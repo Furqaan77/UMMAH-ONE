@@ -212,7 +212,8 @@ html[dir="rtl"] .sources { padding: 14px 38px 14px 18px; }
 .answer h3 { font-size: 20px; margin: 4px 0 10px; }
 .answer strong { font-weight: 700; }
 .answer a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
-.answer a { color: var(--accent, inherit); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+.terms-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+.terms-note a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
 .answer.error { color: var(--danger); }
 .caret { display: inline-block; width: 9px; height: 1.1em; vertical-align: -3px; background: var(--text); border-radius: 3px; animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
@@ -237,6 +238,8 @@ html[dir="rtl"] .sources { padding: 14px 38px 14px 18px; }
 .place-badge { justify-self: start; padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
 .place-box { background: var(--surface); border-radius: 22px; padding: 16px 18px; display: grid; gap: 12px; box-shadow: var(--shadow); }
 .place-q { font-weight: 700; font-size: 16px; }
+.place-key { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13.5px; color: var(--muted, #555); }
+.place-key li.on { color: var(--text); }
 .place-visited { display: flex; align-items: center; gap: 10px; cursor: pointer; }
 .place-visited input, .sheet-consent input { width: 20px; height: 20px; accent-color: #444; flex: none; }
 .place-labels { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -446,3 +449,11 @@ html[dir="rtl"] .drawer { transform: translateX(100%); }
 .check-link { display: inline-block; margin-top: 16px; padding: 10px 18px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; font-size: 15px; text-decoration: none; }
 a.drawer-new { text-decoration: none; color: inherit; }
 .gc-choices .chip { padding: 8px 12px; font-size: 14px; }
+
+/* Terms & disclaimer page (Dec 2026) */
+.terms-page { max-width: 720px; margin: 0 auto; padding: 28px 20px 60px; line-height: 1.6; }
+.terms-page h1 { font-size: 28px; margin: 18px 0 4px; }
+.terms-page h2 { font-size: 18px; margin: 22px 0 6px; }
+.terms-page p { margin: 0 0 10px; }
+.terms-date { color: var(--muted); font-size: 14px; }
+.terms-back { color: var(--accent-ink); text-decoration: none; font-weight: 700; }

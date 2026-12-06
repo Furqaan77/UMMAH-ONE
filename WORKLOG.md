@@ -4,6 +4,27 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ---
 
+## 6 Dec 2026 (Windows PC)
+
+**Review meeting suggestions applied (Bushra: "incorporate all these in the chatbot"; team-decision items wait for her plan)**
+- Source: two meeting recordings (a law teacher's review of the app; a Qatar resident's review of Doha). Summary PDF: `Desktop/Ummah One/Meeting_Suggestions_Dec_2026.pdf` (not in the repo).
+- Halal disclaimer: every city overview's Food section ends with a "Halal note" (confirm the menu and halal status with each restaurant). The chat rules tell the model to add the same line when it recommends food.
+- Terms & disclaimer page: new `/terms` (simple English: information only, info can change, halal, universities, chatbot answers, ratings, other websites, responsibility). Linked on the home screen and in the side menu. Draft by Claude: to be checked by a lawyer before public launch. English only for now.
+- Rating word meanings: the "How did X feel to you?" box shows what each label means (website and phone app). The comment box now asks "Why did you choose this? What would make it better?"
+- Dubai universities added: De Montfort University Dubai (www.dmu.ac.uk/dubai) and University of Europe for Applied Sciences Dubai (www.ue-germany.com/locations/dubai). Both checked online.
+- Doha: heading is now "Places to Visit in Doha" (24 items). Added Gewan Island Crystal Walk, camel racing at Al Shahaniya, Lusail Circuit, festivals (food festival, Local Dates Festival). More detail on Souq Waqif (restored 2006–2008), Fanar (visitor tours and classes), National Library (2018, over a million books), Sealine and Khor Al Adaid. Vibe sentence: "modern city life with a strong Islamic feel". Qatar Foundation history (1995) under Doha universities. All checked online; the mango festival could not be confirmed, so it is left out.
+- National Museum of Qatar: the reviewer thought Zaha Hadid; our data already says Jean Nouvel (correct), no change.
+- Fix: a leftover CSS rule from 4 Dec made links pale; removed. The model is told to write websites as "website: domain".
+- Not done (waiting): vibe labels ("Too Much Tourism", "Busy & Loud"): Bushra to decide. Pictures for Gewan Island: the chatbot shows no images yet. Team-decision items (university partners, wellness travel, group review, business/property info).
+- Tests 105/105, eval 99/99. Index rebuilt.
+
+**Qatar: living and business (meeting 2; Bushra: "incorporate the qatar suggestion from meeting 2")**
+- New data file `website/data/business/living-and-business.md` (category "business"), Doha section: Qatar Development Bank support for start-ups; up to 100% foreign ownership in the QFC and free zones (not banking or insurance; approval needed); freehold property for non-Qataris in set areas (The Pearl, parts of Lusail); property worth QAR 730,000+ can lead to a residence permit, 90 days a year in Qatar. Checked online; tells users to check official sources.
+- Search: property, residency, invest, company, start-up words now point to the business file. Chat rule: living/property/business notes may be shared as written in the CONTEXT (exception to "no visa rules").
+- Eval: 2 new business questions; 101/101. Tests 105/105.
+
+---
+
 ## 4 Dec 2026 (Windows PC)
 
 **University websites (Bushra: "add these website link to all the respective universities")**
@@ -13,6 +34,11 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 - Chatbot: the city overview's Universities section shows each website as a link (opens in a new tab, https only, plain domains only). The universities drop-down still shows names only.
 - Code: `lib/guide-check/content.ts` (new `uniSites`), `overview.ts`, `components/Answer.tsx` (safe links), `globals.css`. Test added; 105/105 pass. Index rebuilt.
 - Open: the 12 "to verify" websites.
+
+**Fix: website links shown as raw text (Bushra's screenshot, Koç University)**
+- The model wrote a Markdown link, "**Website**: [ku.edu.tr](http://ku.edu.tr)", which the answer renderer did not handle.
+- `components/Answer.tsx` now links both forms: "website: domain" and "[label](domain)". Still https only and plain domains only; anything else (e.g. javascript:) stays as text.
+- Bushra could not open the links. All 361 addresses were tested: 298 open as given; 22 only open with "www." (fixed in `universities.md`); about 40 fail from this PC (403 bot blocks or no reply, often fine in a normal browser): to verify.
 
 ---
 

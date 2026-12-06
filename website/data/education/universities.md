@@ -5,7 +5,7 @@ Universities, colleges and specialist schools in or near each of our cities, fro
 ## Dubai, UAE
 
 Universities in Dubai:
-- University of Birmingham Dubai — website: birmingham.ac.uk/dubai
+- University of Birmingham Dubai — website: www.birmingham.ac.uk/dubai
 - Heriot-Watt University Dubai — website: hw.ac.uk/dubai
 - University of Wollongong in Dubai — website: uowdubai.ac.ae
 - American University in Dubai — website: aud.edu
@@ -16,6 +16,8 @@ Universities in Dubai:
 - BITS Pilani Dubai Campus — website: bits-pilani.ac.in/dubai
 - Mohammed Bin Rashid University of Medicine and Health Sciences — website: mbru.ac.ae
 - Hult International Business School Dubai — website: hult.edu
+- De Montfort University Dubai (Dubai Internet City) — website: www.dmu.ac.uk/dubai
+- University of Europe for Applied Sciences Dubai (Dubai World Trade Centre) — website: www.ue-germany.com/locations/dubai
 
 ## Abu Dhabi, UAE
 
@@ -24,13 +26,13 @@ Universities in Abu Dhabi:
 - United Arab Emirates University (Al Ain) — website: uaeu.ac.ae
 - Abu Dhabi University — website: adu.ac.ae
 - New York University Abu Dhabi — website: nyuad.nyu.edu
-- Mohamed bin Zayed University of Artificial Intelligence — website: mbzuai.ac.ae
+- Mohamed bin Zayed University of Artificial Intelligence — website: www.mbzuai.ac.ae
 - Sorbonne University Abu Dhabi — website: sorbonne.ae
 - INSEAD Abu Dhabi — website: insead.edu
 - IIT Delhi - Abu Dhabi — website: abudhabi.iitd.ac.in
 - Zayed University — website: zu.ac.ae
 - Al Ain University — website: aau.ac.ae
-- Liwa University — website: lu.ac.ae
+- Liwa University — website: www.lu.ac.ae
 - Abu Dhabi Hospitality Academy - Les Roches (specialist) — website: lesroches.edu
 
 ## Sharjah, UAE
@@ -53,7 +55,7 @@ Universities in AlUla:
 Universities in Jeddah:
 - King Abdulaziz University — website: kau.edu.sa
 - University of Jeddah — website: uj.edu.sa
-- Effat University — website: effatuniversity.edu.sa
+- Effat University — website: www.effatuniversity.edu.sa
 - Dar Al-Hekma University — website: dah.edu.sa
 - University of Business and Technology — website: ubt.edu.sa
 - Batterjee Medical College — website: bmc.edu.sa
@@ -92,7 +94,7 @@ Universities in Dammam:
 ## Doha, Qatar
 
 Universities in Doha:
-- Qatar University — website: qu.edu.qa
+- Qatar University — website: www.qu.edu.qa
 - Hamad Bin Khalifa University — website: hbku.edu.qa
 - Carnegie Mellon University in Qatar — website: qatar.cmu.edu
 - Georgetown University in Qatar — website: qatar.georgetown.edu
@@ -104,10 +106,12 @@ Universities in Doha:
 - Doha Institute for Graduate Studies — website: dohainstitute.edu.qa
 - Lusail University (nearby Lusail) — website: lu.edu.qa
 
+Many of these are in Education City, run by Qatar Foundation. Sheikh Hamad bin Khalifa Al Thani and Sheikha Moza bint Nasser founded Qatar Foundation in 1995 to bring leading international universities to Qatar.
+
 ## Muscat, Oman
 
 Universities in Muscat:
-- Sultan Qaboos University — website: squ.edu.om
+- Sultan Qaboos University — website: www.squ.edu.om
 - German University of Technology in Oman — website: gutech.edu.om
 - Middle East College — website: mec.edu.om
 - Muscat University — website: muscatuniversity.edu.om
@@ -128,8 +132,8 @@ Universities in Manama:
 - Ahlia University — website: ahlia.edu.bh
 - Applied Science University — website: asu.edu.bh
 - Royal College of Surgeons in Ireland - Medical University of Bahrain (Muharraq) — website: rcsi.com/bahrain
-- University of Bahrain (Sakhir) — website: uob.edu.bh
-- Bahrain Polytechnic (Isa Town) — website: polytechnic.bh
+- University of Bahrain (Sakhir) — website: www.uob.edu.bh
+- Bahrain Polytechnic (Isa Town) — website: www.polytechnic.bh
 
 ## Kuwait City, Kuwait
 
@@ -148,7 +152,7 @@ Universities in Amman:
 - Princess Sumaya University for Technology — website: psut.edu.jo
 - German Jordanian University (main campus near Madaba) — website: gju.edu.jo
 - Applied Science Private University — website: asu.edu.jo
-- Al-Ahliyya Amman University — website: ammanu.edu.jo
+- Al-Ahliyya Amman University — website: www.ammanu.edu.jo
 - University of Petra — website: uop.edu.jo
 - Middle East University — website: meu.edu.jo
 - Al-Zaytoonah University of Jordan — website: zuj.edu.jo
@@ -170,7 +174,7 @@ Universities in Baku:
 - Azerbaijan Medical University — website: amu.edu.az
 - Khazar University — website: khazar.org
 - Baku Higher Oil School — website: bhos.edu.az
-- French-Azerbaijani University (UFAZ) — website: ufaz.az
+- French-Azerbaijani University (UFAZ) — website: www.ufaz.az
 
 ## Ganja, Azerbaijan
 
@@ -360,7 +364,7 @@ Universities in Tangier:
 ## Rabat, Morocco
 
 Universities in Rabat:
-- Mohammed V University — website: um5.ac.ma
+- Mohammed V University — website: www.um5.ac.ma
 - International University of Rabat — website: uir.ac.ma
 - Mohammed VI University of Health Sciences - Rabat facilities (to verify: campus status) — website: um6ss.ma
 - National Institute of Posts and Telecommunications (INPT) — website: inpt.ac.ma
@@ -376,7 +380,7 @@ Universities in Casablanca:
 - Université Internationale de Casablanca — website: uic.ac.ma
 - Mundiapolis University — website: mundiapolis.ma
 - ESCA School of Management — website: esca.ma
-- EHTP - Hassania School of Public Works — website: ehtp.ac.ma
+- EHTP - Hassania School of Public Works — website: www.ehtp.ac.ma
 - ENSEM - National Higher School of Electricity and Mechanics — website: ensem.ac.ma
 
 ## Cairo, Egypt
@@ -387,7 +391,7 @@ Universities in Cairo:
 - Ain Shams University — website: asu.edu.eg
 - Al-Azhar University — website: azhar.edu.eg
 - German University in Cairo — website: guc.edu.eg
-- British University in Egypt — website: bue.edu.eg
+- British University in Egypt — website: www.bue.edu.eg
 - Nile University — website: nu.edu.eg
 - Egypt University of Informatics — website: eui.edu.eg
 - Future University in Egypt — website: fue.edu.eg
@@ -439,8 +443,8 @@ Universities in Sousse:
 ## Algiers, Algeria
 
 Universities in Algiers:
-- University of Science and Technology Houari Boumediene (USTHB) — website: usthb.dz
-- University of Algiers 1 — website: univ-alger.dz
+- University of Science and Technology Houari Boumediene (USTHB) — website: www.usthb.dz
+- University of Algiers 1 — website: www.univ-alger.dz
 - University of Algiers 2 — website: univ-alger2.dz
 - University of Algiers 3 — website: univ-alger3.dz
 - National Polytechnic School of Algiers — website: enp.edu.dz
@@ -452,13 +456,13 @@ Universities in Algiers:
 Universities in Oran:
 - University of Oran 1 Ahmed Ben Bella — website: univ-oran1.dz
 - University of Oran 2 Mohamed Ben Ahmed — website: univ-oran2.dz
-- University of Science and Technology of Oran Mohamed Boudiaf (USTO-MB) — website: univ-usto.dz
+- University of Science and Technology of Oran Mohamed Boudiaf (USTO-MB) — website: www.univ-usto.dz
 - National Polytechnic School of Oran Maurice Audin — website: enp-oran.dz
 
 ## Constantine, Algeria
 
 Universities in Constantine:
-- University of Constantine 1 Frères Mentouri — website: umc.edu.dz
+- University of Constantine 1 Frères Mentouri — website: www.umc.edu.dz
 - University of Constantine 2 Abdelhamid Mehri — website: univ-constantine2.dz
 - University of Constantine 3 Salah Boubnider — website: univ-constantine3.dz
 - Emir Abdelkader University of Islamic Sciences — website: to verify
@@ -540,7 +544,7 @@ Universities in Shymkent:
 Universities in Bishkek:
 - American University of Central Asia — website: auca.kg
 - Kyrgyz-Turkish Manas University — website: manas.edu.kg
-- Kyrgyz National University — website: knu.kg
+- Kyrgyz National University — website: www.knu.kg
 - Kyrgyz State Technical University — website: kstu.kg
 - Kyrgyz-Russian Slavic University — website: krsu.edu.kg
 - I.K. Akhunbaev Kyrgyz State Medical Academy — website: kgma.kg
@@ -561,7 +565,7 @@ Universities in Dushanbe:
 
 Universities in Kazan:
 - Kazan Federal University — website: kpfu.ru
-- Kazan National Research Technological University — website: kstu.ru
+- Kazan National Research Technological University — website: www.kstu.ru
 - Kazan National Research Technical University named after A.N. Tupolev — website: kai.ru
 - Kazan State Medical University — website: kazangmu.ru
 - Kazan State Power Engineering University — website: kgeu.ru
@@ -619,7 +623,7 @@ Universities in Kuala Lumpur:
 ## Penang, Malaysia
 
 Universities in Penang:
-- Universiti Sains Malaysia — website: usm.my
+- Universiti Sains Malaysia — website: www.usm.my
 - Wawasan Open University — website: wou.edu.my
 - UOW Malaysia KDU Penang — website: uow.edu.my
 - RCSI & UCD Malaysia Campus — website: rcsiucd.edu.my
@@ -680,10 +684,10 @@ Universities in Lakshadweep:
 
 Universities in Hyderabad:
 - Indian Institute of Technology Hyderabad (Sangareddy district) — website: iith.ac.in
-- International Institute of Information Technology Hyderabad — website: iiit.ac.in
+- International Institute of Information Technology Hyderabad — website: www.iiit.ac.in
 - Indian School of Business — website: isb.edu
 - University of Hyderabad — website: uohyd.ac.in
-- Osmania University — website: osmania.ac.in
+- Osmania University — website: www.osmania.ac.in
 - BITS Pilani - Hyderabad campus — website: bits-pilani.ac.in/hyderabad
 - Jawaharlal Nehru Technological University Hyderabad — website: jntuh.ac.in
 - Maulana Azad National Urdu University — website: manuu.edu.in
