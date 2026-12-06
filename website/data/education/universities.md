@@ -16,6 +16,8 @@ Universities in Dubai:
 - BITS Pilani Dubai Campus — website: bits-pilani.ac.in/dubai
 - Mohammed Bin Rashid University of Medicine and Health Sciences — website: mbru.ac.ae
 - Hult International Business School Dubai — website: hult.edu
+- De Montfort University Dubai (Dubai Internet City) — website: www.dmu.ac.uk/dubai
+- University of Europe for Applied Sciences Dubai (Dubai World Trade Centre) — website: www.ue-germany.com/locations/dubai
 
 ## Abu Dhabi, UAE
 
@@ -103,6 +105,8 @@ Universities in Doha:
 - University of Doha for Science and Technology — website: udst.edu.qa
 - Doha Institute for Graduate Studies — website: dohainstitute.edu.qa
 - Lusail University (nearby Lusail) — website: lu.edu.qa
+
+Many of these are in Education City, run by Qatar Foundation. Sheikh Hamad bin Khalifa Al Thani and Sheikha Moza bint Nasser founded Qatar Foundation in 1995 to bring leading international universities to Qatar.
 
 ## Muscat, Oman
 

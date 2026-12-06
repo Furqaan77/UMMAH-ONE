@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { LABELS, LABEL_NAMES, MAX_COMMENT, isLabel, type EnjoymentLabel } from "@/lib/ratings/labels";
+import { LABELS, LABEL_MEANINGS, LABEL_NAMES, MAX_COMMENT, isLabel, type EnjoymentLabel } from "@/lib/ratings/labels";
 import type { Lang, Strings } from "@/lib/i18n";
 
 const DEVICE_KEY = "uo.device";
@@ -104,6 +104,15 @@ export default function PlaceRating({ city, label, lang, t, flash }: { city: str
               </button>
             ))}
           </div>
+          {visited && (
+            <ul className="place-key">
+              {LABELS.map((l) => (
+                <li key={l} className={choice === l ? "on" : ""}>
+                  <b>{names[l]}:</b> {LABEL_MEANINGS[lang][l]}
+                </li>
+              ))}
+            </ul>
+          )}
           {visited && choice && (
             <>
               <textarea

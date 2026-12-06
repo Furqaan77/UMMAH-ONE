@@ -115,8 +115,13 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   assert.match(ov("Jakarta"), /BINUS University — website: binus\.ac\.id/);
   assert.match(ov("Tunis"), /Ez-Zitouna University — website: to verify/);
   const all = cityGuides().flatMap((g) => g.universities.map((u, i) => [u, g.uniSites[i]]));
-  assert.equal(all.length, 385);
-  assert.equal(all.filter(([, s]) => s).length, 373);
+  assert.equal(all.length, 387);
+  assert.equal(all.filter(([, s]) => s).length, 375);
+  // Review meetings (Dec 2026): halal note under every Food section; Doha additions; two Dubai universities.
+  assert.match(ov("Dubai"), /\*\*Halal note:\*\* We list halal options/);
+  assert.match(ov("Doha"), /Crystal Walk on Gewan Island[\s\S]*Lusail International Circuit/);
+  assert.match(ov("Doha"), /founded Qatar Foundation in 1995/);
+  assert.match(ov("Dubai"), /De Montfort University Dubai \(Dubai Internet City\) — website: www\.dmu\.ac\.uk\/dubai/);
   assert.ok(all.every(([u]) => !u.includes("website:")));
   // Arabic, or a question about one part, still goes to the model.
   assert.equal((await events(await POST(post({ messages: [{ role: "user", content: "Tell me about Dubai" }], lang: "ar" })))).some((e) => e.type === "fold"), false);

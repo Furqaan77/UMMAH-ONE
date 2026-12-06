@@ -24,6 +24,21 @@ export const LABEL_NAMES: Record<"en" | "ar", Record<EnjoymentLabel, string>> = 
   en: { very_boring: "Very boring", boring: "Boring", enjoyable: "Enjoyable", most_enjoyable: "Most enjoyable" },
   ar: { very_boring: "مملّة جدًا", boring: "مملّة", enjoyable: "ممتعة", most_enjoyable: "الأكثر متعة" },
 };
+// What each label means (same text as the website's lib/ratings/labels.ts, Dec 2026).
+export const LABEL_MEANINGS: Record<"en" | "ar", Record<EnjoymentLabel, string>> = {
+  en: {
+    very_boring: "Not worth the trip. I would not recommend it.",
+    boring: "It was okay, but I would not go again.",
+    enjoyable: "A good trip. I would recommend it.",
+    most_enjoyable: "One of my best trips. A must-visit.",
+  },
+  ar: {
+    very_boring: "لا تستحق الرحلة. لا أنصح بها.",
+    boring: "كانت مقبولة، لكنني لن أعود إليها.",
+    enjoyable: "رحلة جيدة. أنصح بها.",
+    most_enjoyable: "من أفضل رحلاتي. تستحق الزيارة بالتأكيد.",
+  },
+};
 export function isLabel(x: unknown): x is EnjoymentLabel {
   return typeof x === "string" && (LABELS as readonly string[]).includes(x);
 }

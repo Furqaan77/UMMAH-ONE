@@ -3,6 +3,9 @@
 import { fold } from "../rag/blocked";
 import type { CityGuide } from "./content";
 
+// Under every Food section (review meeting, Dec 2026): we recommend, we don't certify.
+export const HALAL_NOTE = "**Halal note:** We list halal options as checked when we published them. Please confirm the menu and halal status with each restaurant before you order.";
+
 export const OVERVIEW_HEADINGS = ["Places to visit", "Food", "Shopping", "Universities", "Vibe"] as const;
 
 // Words that may surround a city name in a plain "tell me about X" question.
@@ -23,7 +26,7 @@ export function cityOverview(g: CityGuide): string {
   const parts: string[] = [];
   if (g.intro) parts.push(g.intro);
   if (g.things.length) parts.push(`## Places to visit\n\n${list(g.things)}`);
-  if (g.food.length) parts.push([`## Food\n\n${list(g.food)}`, ...(g.foodNotes ?? [])].join("\n\n"));
+  if (g.food.length) parts.push([`## Food\n\n${list(g.food)}`, ...(g.foodNotes ?? []), HALAL_NOTE].join("\n\n"));
   if (g.buy.length) parts.push(`## Shopping\n\n${list(g.buy)}`);
   // Each university with its website (4 Dec 2026): the answer renderer turns "website: x" into a link.
   const unis = (g.universities ?? []).map((u, i) => `${u} — website: ${g.uniSites?.[i] || "to verify"}`);

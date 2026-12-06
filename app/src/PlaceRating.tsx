@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { C } from "./theme";
 import { API_URL } from "./config";
-import { LABELS, LABEL_NAMES, LIMITS, isLabel, type EnjoymentLabel } from "./limits";
+import { LABELS, LABEL_MEANINGS, LABEL_NAMES, LIMITS, isLabel, type EnjoymentLabel } from "./limits";
 import type { Lang, Strings } from "./i18n";
 
 const DEVICE_KEY = "uo.device";
@@ -117,6 +117,12 @@ export default function PlaceRating({ city, label, lang, t, flash, rtl }: { city
               </Pressable>
             ))}
           </View>
+          {visited &&
+            LABELS.map((l) => (
+              <Text key={l} style={[s.muted, { textAlign: align }, choice === l && { color: C.text }]}>
+                <Text style={{ fontWeight: "700" }}>{names[l]}:</Text> {LABEL_MEANINGS[lang][l]}
+              </Text>
+            ))}
           {visited && choice ? (
             <>
               <TextInput style={[s.comment, { textAlign: align }]} value={comment} onChangeText={setComment} placeholder={t.rateComment} placeholderTextColor={C.placeholder} multiline maxLength={LIMITS.commentChars} />

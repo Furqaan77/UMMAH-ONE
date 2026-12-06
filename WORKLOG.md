@@ -4,6 +4,22 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ---
 
+## 6 Dec 2026 (Windows PC)
+
+**Review meeting suggestions applied (Bushra: "incorporate all these in the chatbot"; team-decision items wait for her plan)**
+- Source: two meeting recordings (a law teacher's review of the app; a Qatar resident's review of Doha). Summary PDF: `Desktop/Ummah One/Meeting_Suggestions_Dec_2026.pdf` (not in the repo).
+- Halal disclaimer: every city overview's Food section ends with a "Halal note" (confirm the menu and halal status with each restaurant). The chat rules tell the model to add the same line when it recommends food.
+- Terms & disclaimer page: new `/terms` (simple English: information only, info can change, halal, universities, chatbot answers, ratings, other websites, responsibility). Linked on the home screen and in the side menu. Draft by Claude: to be checked by a lawyer before public launch. English only for now.
+- Rating word meanings: the "How did X feel to you?" box shows what each label means (website and phone app). The comment box now asks "Why did you choose this? What would make it better?"
+- Dubai universities added: De Montfort University Dubai (www.dmu.ac.uk/dubai) and University of Europe for Applied Sciences Dubai (www.ue-germany.com/locations/dubai). Both checked online.
+- Doha: heading is now "Places to Visit in Doha" (24 items). Added Gewan Island Crystal Walk, camel racing at Al Shahaniya, Lusail Circuit, festivals (food festival, Local Dates Festival). More detail on Souq Waqif (restored 2006–2008), Fanar (visitor tours and classes), National Library (2018, over a million books), Sealine and Khor Al Adaid. Vibe sentence: "modern city life with a strong Islamic feel". Qatar Foundation history (1995) under Doha universities. All checked online; the mango festival could not be confirmed, so it is left out.
+- National Museum of Qatar: the reviewer thought Zaha Hadid; our data already says Jean Nouvel (correct), no change.
+- Fix: a leftover CSS rule from 4 Dec made links pale; removed. The model is told to write websites as "website: domain".
+- Not done (waiting): vibe labels ("Too Much Tourism", "Busy & Loud"): Bushra to decide. Pictures for Gewan Island: the chatbot shows no images yet. Team-decision items (university partners, wellness travel, group review, business/property info).
+- Tests 105/105, eval 99/99. Index rebuilt.
+
+---
+
 ## 4 Dec 2026 (Windows PC)
 
 **University websites (Bushra: "add these website link to all the respective universities")**

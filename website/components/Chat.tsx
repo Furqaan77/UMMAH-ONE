@@ -628,6 +628,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
                 ))}
               </div>
               <Link className="check-link" href="/check">{t.checkGuide}</Link>
+              <p className="terms-note">{t.termsNote} <Link href="/terms">{t.terms}</Link></p>
             </div>
           )}
 
@@ -831,6 +832,9 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
         </button>
         <Link className="drawer-new" href="/check">
           <I.Pencil size={20} /> {t.checkGuideShort}
+        </Link>
+        <Link className="drawer-new" href="/terms">
+          <I.Globe size={20} /> {t.terms}
         </Link>
         <div className="drawer-label">{t.history}</div>
         <div className="drawer-list">
