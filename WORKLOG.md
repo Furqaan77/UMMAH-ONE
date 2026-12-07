@@ -6,6 +6,15 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 7 Dec 2026 (Windows PC)
 
+**Fix: read aloud silent on phones (Bushra: "why am I not able to hear in mobile read aloud")**
+- The phone app has no read aloud; this is the website in a phone browser. Changes in `components/Chat.tsx`:
+  - Long answers are read in short pieces (`lib/speech-pieces.ts`, about 180 characters): phone browsers stop or skip one long utterance.
+  - `cancel()` only when something is playing (on Android, cancel right before speak can drop the speech), and `resume()` before speaking (iPhone).
+  - A matching English or Arabic voice is picked; if the phone has no Arabic voice, a message says so.
+  - Voice mode: an empty utterance starts during the tap, so the iPhone allows the answer to be read later.
+  - If reading fails, a message asks to check the silent switch and volume.
+- Not tested on a real phone yet. Tests 107/107.
+
 **Published approved review texts for Doha and Bodrum (Bushra: "publish whatever is approved till now", then "push the rest"; Jeddah waits until she re-checks it)**
 - All admin decisions since the 30 Nov publish checked: 65 approved texts. The 2 Dubai texts were already published. Doha (9 tips) and Bodrum (33 tips) added to `website/data/travel/traveller-tips.md` in short, neutral English. "I would…", pasted link names ("BodrumGuru+2") and "Final Ummah One rating" lines removed. The 7 Jeddah tips are held back until Bushra approves Jeddah again.
 - Halal: warnings say "not halal" instead of "alcohol"/"gelatin", because the ingest filter drops any list item naming those words. Mandarin cologne is not recommended (only "check the ingredients").

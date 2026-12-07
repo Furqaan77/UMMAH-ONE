@@ -10,6 +10,7 @@ import FeedbackSheet, { type FeedbackInput } from "./FeedbackSheet";
 import type { EnjoymentLabel } from "@/lib/ratings/labels";
 import { T, detectLang, type Lang, type LangSetting } from "@/lib/i18n";
 import { CHAT_ERRORS, LIMITS, withLatestPhotos } from "@/lib/limits-config";
+import { speechPieces } from "@/lib/speech-pieces";
 
 type Source = { id: string; title: string; source: string };
 type Style = "longer" | "shorter";
@@ -72,7 +73,6 @@ async function resizeImage(file: File, max = 1024): Promise<string> {
 function plain(md: string): string {
   return md.replace(/[#*_`>]+/g, "").replace(/\[(\d+)\]/g, "").replace(/\s+/g, " ").trim();
 }
-
 type SpeechRec = {
   lang: string;
   interimResults: boolean;
@@ -235,17 +235,37 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
       flash(t.voiceUnsupported);
       return;
     }
-    synth.cancel();
     if (speaking === id) {
+      synth.cancel();
       setSpeaking(null);
       return;
     }
-    const u = new SpeechSynthesisUtterance(plain(text));
-    u.lang = detectLang(text) === "ar" ? "ar-SA" : "en-US";
-    u.onend = () => setSpeaking((s) => (s === id ? null : s));
-    u.onerror = () => setSpeaking((s) => (s === id ? null : s));
+    // Mobile browsers (Dec 2026): cancel() right before speak() can drop the new speech on Android,
+    // so cancel only when something is playing; resume() frees a stuck queue on iPhone.
+    if (synth.speaking || synth.pending) synth.cancel();
+    synth.resume();
+    const ar = detectLang(text) === "ar";
+    const voices = synth.getVoices();
+    const voice = voices.find((v) => v.lang.toLowerCase().startsWith(ar ? "ar" : "en"));
+    if (ar && voices.length && !voice) flash(t.noArabicVoice);
+    const done = () => setSpeaking((s) => (s === id ? null : s));
+    // Long answers are read in short pieces: phone browsers stop or skip one long utterance.
+    const pieces = speechPieces(plain(text));
+    pieces.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = ar ? "ar-SA" : "en-US";
+      if (voice) u.voice = voice;
+      if (i === pieces.length - 1) u.onend = done;
+      u.onerror = (e) => {
+        if (e.error !== "interrupted" && e.error !== "canceled") {
+          synth.cancel();
+          flash(t.readError);
+        }
+        done();
+      };
+      synth.speak(u);
+    });
     setSpeaking(id);
-    synth.speak(u);
   }
 
   // ---------- chat ----------
@@ -450,6 +470,9 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     }
     window.speechSynthesis?.cancel();
     setSpeaking(null);
+    // iPhone only allows speech that starts from a tap. Voice mode reads the answer later, so start an
+    // empty utterance now, during the tap, to allow it.
+    if (kind === "voice" && typeof SpeechSynthesisUtterance !== "undefined") window.speechSynthesis?.speak(new SpeechSynthesisUtterance(""));
     const rec = new Ctor();
     rec.lang = uiLang === "ar" ? "ar-SA" : "en-US";
     rec.interimResults = true;
