@@ -6,6 +6,18 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 7 Dec 2026 (Windows PC)
 
+**Reviewer suggestions for Jeddah and Bodrum (Bushra: "apply the reviewer suggestion as well"; "push 2 and 3")**
+- Source: approved texts in the admin review page (6–7 Dec). The new traveller tips from those texts (Jeddah, Doha, Bodrum) are on a local branch only; Bushra asked to push just these changes.
+- Ease list merges: Al-Balad & Souq Al Alawi (Jeddah); Bodrum Castle & Museum of Underwater Archaeology; Gümüşlük waterfront & Rabbit Island view (Rabbit Island line removed). Renamed: Bodrum Amphitheatre → Ancient Theatre of Halicarnassus; Bodrum windmills → Bodrum windmills & viewpoint. Spelling: Gümünlük → Gümüşlük, Yalnkavak → Yalıkavak.
+- Bodrum guide item 10 "Wade across to Rabbit Island" → "Admire Rabbit Island … from Gümüşlük's waterfront. Follow the local rules that protect the ancient remains" (landing reported as not allowed).
+- Bodrum shopping: Turkish towels (mostly made in Denizli and Buldan, not Bodrum), leather sandals (best local souvenir), silver (prefer local artisans, 925 mark).
+- Reviewer scores (Bushra chose to replace the ease scores; Claude pointed out first that the file's scores mean "how easy to reach" and the reviewer's mean "worth visiting"):
+  - Jeddah: King Fahd Fountain 9.4 → 8.7, Al Shallal 8.5 → 8.0.
+  - Bodrum: Castle & Museum 8.6 → 9.3, Marina 8.4 → 8.7 (both from the reviewer's other texts), Mausoleum 8.3 → 7.8, Ancient Theatre 8.1 → 8.2, Gümüşlük 7.9 → 9.0, Yalıkavak 7.7 → 8.8, Türkbükü 7.5 → 8.6, Bitez 7.2 → 8.2, Gümbet 7.1 → 7.5, Pedasa 7.1 → 7.3, Torba 6.9 → 7.6, windmills 6.8 → 8.5, Dibeklihan 6.7 → 8.3, Akyarlar 6.6 → 8.3, Aspat 6.6 → 8.4, Karaada 6.5 → 8.5, Orak Island 6.4 → 9.3. Myndos Gate unchanged.
+  - Band words recomputed, lists re-sorted, note under both headings: "Some scores … updated by an Ummah One reviewer in December 2026 (estimates, to verify)". Known effect: Orak Island now reads "very easy" though it is a 6–7 hour boat trip.
+- Jeddah's ease list has both "Floating Mosque" and "Al Rahma Mosque" (usually the same mosque). Left as is; to check.
+- Hyderabad: 49 items were approved on 30 Nov (12:56–12:58 IST) by someone logged in to the admin page; the log has no name. Bushra says she did not do it.
+
 **University websites "to verify" (Bushra: yes, search for them)**
 - Found and checked (site loads and shows the right institution): Sharjah Maritime Academy www.sma.ac.ae; Adriatic University Faculty of Business and Tourism, Budva www.fbt-budva.com; National School of Architecture, Rabat www.enarabat.ac.ma; Ez-Zitouna University uz.rnu.tn; Emir Abdelkader University univ-emir-constantine.edu.dz; Bukhara State Technical University bstu.uz; Russian Islamic Institute kazanriu.ru.
 - Still "to verify" (no official site found, or the site does not answer from this PC): Hurghada University; ISET Djerba (isetjb.rnu.tn, from a directory only); ISSAT Sousse; Government Medical College Kozhikode (two domains listed online, neither answers); Government College of Education, Lakshadweep.

@@ -1190,7 +1190,7 @@ The food is Aegean through and through: olive oil-soaked vegetables, wild herbs,
 7. Take a gulet day trip to the turquoise coves around Orak Island.
 8. Swim in the warm spring inside the cave on Karaada (Black Island).
 9. Watch the sunset over fish restaurants in the village of Gümüşlük.
-10. Wade across to Rabbit Island at Gümüşlük, near the ruins of ancient Myndos.
+10. Admire Rabbit Island (Tavşan Adası) and the sunken ancient stone causeway of Myndos from Gümüşlük's waterfront. Follow the local rules that protect the ancient remains, and enjoy the sunset views.
 11. Browse the boutiques and superyachts at Yalıkavak Marina.
 12. Spend a lazy day on the wooden piers of Göltürkbükü.
 13. Windsurf or paddleboard in the steady breeze at Bitez.
