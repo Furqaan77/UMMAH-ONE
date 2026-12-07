@@ -10,7 +10,7 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 - The phone app has no read aloud; this is the website in a phone browser. Changes in `components/Chat.tsx`:
   - Long answers are read in short pieces (`lib/speech-pieces.ts`, about 180 characters): phone browsers stop or skip one long utterance.
   - `cancel()` only when something is playing (on Android, cancel right before speak can drop the speech), and `resume()` before speaking (iPhone).
-  - A matching English or Arabic voice is picked; if the phone has no Arabic voice, a message says so.
+  - The phone keeps its own default voice (iPhone lists novelty voices such as "Bells" as English); if the phone has no Arabic voice, a message says so.
   - Voice mode: an empty utterance starts during the tap, so the iPhone allows the answer to be read later.
   - If reading fails, a message asks to check the silent switch and volume.
 - Not tested on a real phone yet. Tests 107/107.

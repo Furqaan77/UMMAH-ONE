@@ -245,16 +245,16 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     if (synth.speaking || synth.pending) synth.cancel();
     synth.resume();
     const ar = detectLang(text) === "ar";
+    // The phone picks its own default voice for u.lang (iPhone lists novelty voices such as "Bells" as English,
+    // so we never choose one ourselves). The voice list is only used to warn when no Arabic voice exists.
     const voices = synth.getVoices();
-    const voice = voices.find((v) => v.lang.toLowerCase().startsWith(ar ? "ar" : "en"));
-    if (ar && voices.length && !voice) flash(t.noArabicVoice);
+    if (ar && voices.length && !voices.some((v) => v.lang.toLowerCase().startsWith("ar"))) flash(t.noArabicVoice);
     const done = () => setSpeaking((s) => (s === id ? null : s));
     // Long answers are read in short pieces: phone browsers stop or skip one long utterance.
     const pieces = speechPieces(plain(text));
     pieces.forEach((p, i) => {
       const u = new SpeechSynthesisUtterance(p);
       u.lang = ar ? "ar-SA" : "en-US";
-      if (voice) u.voice = voice;
       if (i === pieces.length - 1) u.onend = done;
       u.onerror = (e) => {
         if (e.error !== "interrupted" && e.error !== "canceled") {
