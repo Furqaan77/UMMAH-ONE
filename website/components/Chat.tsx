@@ -229,6 +229,17 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   );
 
   // ---------- reading aloud ----------
+  // iPhone loads its voice list a moment after the page opens: keep it up to date.
+  const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
+  useEffect(() => {
+    const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+    if (!synth) return;
+    const load = () => (voicesRef.current = synth.getVoices());
+    load();
+    synth.addEventListener?.("voiceschanged", load);
+    return () => synth.removeEventListener?.("voiceschanged", load);
+  }, []);
+
   function speak(id: string, text: string) {
     const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
     if (!synth) {
@@ -245,16 +256,20 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     if (synth.speaking || synth.pending) synth.cancel();
     synth.resume();
     const ar = detectLang(text) === "ar";
-    // The phone picks its own default voice for u.lang (iPhone lists novelty voices such as "Bells" as English,
-    // so we never choose one ourselves). The voice list is only used to warn when no Arabic voice exists.
-    const voices = synth.getVoices();
-    if (ar && voices.length && !voices.some((v) => v.lang.toLowerCase().startsWith("ar"))) flash(t.noArabicVoice);
+    // English: the phone picks its own default voice (iPhone lists novelty voices such as "Bells" as English).
+    // Arabic: iPhone often ignores u.lang and keeps the English voice, which skips Arabic letters (silence),
+    // so an Arabic voice is set explicitly (Bushra's iPhone, 7 Dec 2026).
+    const voices = voicesRef.current.length ? voicesRef.current : synth.getVoices();
+    const arVoices = voices.filter((v) => v.lang.toLowerCase().replace("_", "-").startsWith("ar"));
+    const arVoice = arVoices.find((v) => v.localService && v.default) ?? arVoices.find((v) => v.localService) ?? arVoices[0];
+    if (ar && voices.length && !arVoice) flash(t.noArabicVoice);
     const done = () => setSpeaking((s) => (s === id ? null : s));
     // Long answers are read in short pieces: phone browsers stop or skip one long utterance.
     const pieces = speechPieces(plain(text));
     pieces.forEach((p, i) => {
       const u = new SpeechSynthesisUtterance(p);
-      u.lang = ar ? "ar-SA" : "en-US";
+      u.lang = ar ? arVoice?.lang ?? "ar-SA" : "en-US";
+      if (ar && arVoice) u.voice = arVoice;
       if (i === pieces.length - 1) u.onend = done;
       u.onerror = (e) => {
         if (e.error !== "interrupted" && e.error !== "canceled") {
