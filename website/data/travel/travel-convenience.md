@@ -107,26 +107,27 @@ How easy it is to visit places in AlUla (ease-of-visit score out of 10, easiest 
 
 How easy it is to visit places in Jeddah (ease-of-visit score out of 10, easiest first):
 
+Some scores in this list were updated by an Ummah One reviewer in December 2026 (estimates, to verify).
+
 1. Red Sea Mall: 9.6/10, very easy. Major mall with easy road access and indoor facilities.
 2. Jeddah Corniche: 9.5/10, very easy. Long, paved waterfront with easy taxi access; distances are substantial.
-3. King Fahd Fountain viewpoint: 9.4/10, very easy. Accessible waterfront viewing areas; visibility varies.
-4. Al-Balad Historic District: 9.3/10, very easy. Central heritage quarter; narrow lanes and uneven surfaces.
-5. Floating Mosque: 9.2/10, very easy. Roadside Corniche landmark; simple taxi visit.
-6. Jeddah Waterfront Sculpture Park: 9.2/10, very easy. Open promenade with flat walking paths.
-7. Al Rahma Mosque: 9.1/10, very easy. Accessible by car along the waterfront; visitor access rules apply.
-8. Jeddah Park: 9.1/10, very easy. Modern mall and easy indoor visit.
-9. Jeddah Yacht Club & Marina: 9/10, very easy. Modern waterfront district; taxi access is easy.
-10. Historic Naseef House: 9/10, very easy. Inside Al-Balad; walking on old-town paving required.
-11. Fakieh Aquarium: 8.9/10, easy. Corniche-side venue with straightforward road access.
-12. Souq Al Alawi: 8.9/10, easy. Central market lanes; crowded and uneven in places.
-13. Hayy Jameel: 8.8/10, easy. Cultural venue in north Jeddah; easiest by taxi.
-14. TeamLab Borderless Jeddah: 8.7/10, easy. Check current operating status and ticketing; road access is straightforward.
-15. Jeddah Regional Museum: 8.5/10, easy. Check opening status; easiest by car/taxi.
-16. Al Shallal Theme Park: 8.5/10, easy. Road-accessible family attraction; substantial walking.
-17. Al Tayebat International City: 8.2/10, easy. Taxi-accessible museum complex; verify opening schedule.
-18. Obhur waterfront: 7.8/10, fairly easy. Northern coastal district; car or taxi is needed.
-19. Silver Sands Beach: 7.3/10, fairly easy. Private beach access and booking rules can apply.
-20. Durrat Al-Arus: 6.2/10, needs planning. Resort area well outside central Jeddah; car transfer needed.
+3. Al-Balad Historic District & Souq Al Alawi: 9.3/10, very easy. Central heritage quarter; the souq is inside it. Narrow, crowded lanes and uneven surfaces.
+4. Floating Mosque: 9.2/10, very easy. Roadside Corniche landmark; simple taxi visit.
+5. Jeddah Waterfront Sculpture Park: 9.2/10, very easy. Open promenade with flat walking paths.
+6. Al Rahma Mosque: 9.1/10, very easy. Accessible by car along the waterfront; visitor access rules apply.
+7. Jeddah Park: 9.1/10, very easy. Modern mall and easy indoor visit.
+8. Jeddah Yacht Club & Marina: 9/10, very easy. Modern waterfront district; taxi access is easy.
+9. Historic Naseef House: 9/10, very easy. Inside Al-Balad; walking on old-town paving required.
+10. Fakieh Aquarium: 8.9/10, easy. Corniche-side venue with straightforward road access.
+11. Hayy Jameel: 8.8/10, easy. Cultural venue in north Jeddah; easiest by taxi.
+12. King Fahd Fountain viewpoint: 8.7/10, easy. Accessible waterfront viewing areas; visibility varies.
+13. TeamLab Borderless Jeddah: 8.7/10, easy. Check current operating status and ticketing; road access is straightforward.
+14. Jeddah Regional Museum: 8.5/10, easy. Check opening status; easiest by car/taxi.
+15. Al Tayebat International City: 8.2/10, easy. Taxi-accessible museum complex; verify opening schedule.
+16. Al Shallal Theme Park: 8/10, easy. Road-accessible family attraction; substantial walking.
+17. Obhur waterfront: 7.8/10, fairly easy. Northern coastal district; car or taxi is needed.
+18. Silver Sands Beach: 7.3/10, fairly easy. Private beach access and booking rules can apply.
+19. Durrat Al-Arus: 6.2/10, needs planning. Resort area well outside central Jeddah; car transfer needed.
 
 ## Riyadh, Saudi Arabia
 
@@ -527,26 +528,26 @@ How easy it is to visit places in Antalya (ease-of-visit score out of 10, easies
 
 How easy it is to visit places in Bodrum (ease-of-visit score out of 10, easiest first):
 
-1. Museum of Underwater Archaeology: 8.7/10, easy.
-2. Bodrum Castle: 8.6/10, easy.
-3. Bodrum Marina: 8.4/10, easy.
-4. Mausoleum at Halicarnassus: 8.3/10, easy.
-5. Myndos Gate: 8.2/10, easy.
-6. Bodrum Amphitheatre: 8.1/10, easy.
-7. Gümünlük waterfront: 7.9/10, fairly easy.
-8. Yalnkavak Marina: 7.7/10, fairly easy.
-9. Türkbükü: 7.5/10, fairly easy.
-10. Bitez Beach: 7.2/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-11. Gümbet Beach: 7.1/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-12. Pedasa Ancient City: 7.1/10, fairly easy.
-13. Torba village: 6.9/10, needs planning.
-14. Bodrum windmills: 6.8/10, needs planning.
-15. Dibeklihan Culture & Art Village: 6.7/10, needs planning.
-16. Akyarlar Beach: 6.6/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-17. Aspat Bay: 6.6/10, needs planning.
-18. Karaada boat trip: 6.5/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-19. Orak Island boat trip: 6.4/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-20. Rabbit Island: 6.2/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
+Some scores in this list were updated by an Ummah One reviewer in December 2026 (estimates, to verify).
+
+1. Bodrum Castle & Museum of Underwater Archaeology: 9.3/10, very easy. The museum is inside the castle; steep stairs and uneven paths.
+2. Orak Island boat trip: 9.3/10, very easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
+3. Gümüşlük waterfront & Rabbit Island view: 9/10, very easy. Rabbit Island is seen from the waterfront; landing on it is reported as not allowed (to verify).
+4. Yalıkavak Marina: 8.8/10, easy.
+5. Bodrum Marina: 8.7/10, easy.
+6. Türkbükü: 8.6/10, easy.
+7. Bodrum windmills & viewpoint: 8.5/10, easy. Uphill walk; windy, with little shade.
+8. Karaada boat trip: 8.5/10, easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
+9. Aspat Bay: 8.4/10, easy.
+10. Dibeklihan Culture & Art Village: 8.3/10, easy.
+11. Akyarlar Beach: 8.3/10, easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
+12. Myndos Gate: 8.2/10, easy.
+13. Ancient Theatre of Halicarnassus: 8.2/10, easy. Also called Bodrum Amphitheatre; little shade.
+14. Bitez Beach: 8.2/10, easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
+15. Mausoleum at Halicarnassus: 7.8/10, fairly easy.
+16. Torba village: 7.6/10, fairly easy.
+17. Gümbet Beach: 7.5/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
+18. Pedasa Ancient City: 7.3/10, fairly easy.
 
 ## Pamukkale, Türkiye
 

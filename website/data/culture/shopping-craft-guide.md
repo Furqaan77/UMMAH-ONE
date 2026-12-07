@@ -303,11 +303,11 @@ Where it comes from: Antalya's Provincial Directorate of Culture and Tourism doc
 What to buy in Bodrum (shopping and craft ideas):
 - Milas carpets (regional; made in nearby Milas, not necessarily Bodrum)
 - Bodrum mandarin products
-- Turkish towels
-- Leather sandals
+- Turkish towels (sold across Türkiye; mostly made in Denizli and Buldan, not Bodrum)
+- Leather sandals (handmade by local artisans: one of the best Bodrum souvenirs)
 - Olive oil and soaps
 - Ceramics
-- Silver jewellery
+- Silver jewellery (prefer pieces by Bodrum artisans; look for the 925 mark)
 - Textiles
 
 Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here.
