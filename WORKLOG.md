@@ -13,7 +13,7 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
   - English: the phone keeps its own default voice (iPhone lists novelty voices such as "Bells" as English). Arabic: an Arabic voice is set explicitly, because Bushra's iPhone read English but stayed silent in Arabic (iPhone kept the English voice). The voice list is reloaded when the phone finishes loading it. If the phone has no Arabic voice, a message says so.
   - Voice mode: an empty utterance starts during the tap, so the iPhone allows the answer to be read later.
   - If reading fails, a message asks to check the silent switch and volume.
-- Not tested on a real phone yet. Tests 107/107.
+- Checked on Bushra's iPhone: English and Arabic both read aloud. Not checked on Android yet. Tests 107/107.
 
 **Published approved review texts for Doha and Bodrum (Bushra: "publish whatever is approved till now", then "push the rest"; Jeddah waits until she re-checks it)**
 - All admin decisions since the 30 Nov publish checked: 65 approved texts. The 2 Dubai texts were already published. Doha (9 tips) and Bodrum (33 tips) added to `website/data/travel/traveller-tips.md` in short, neutral English. "I would…", pasted link names ("BodrumGuru+2") and "Final Ummah One rating" lines removed. The 7 Jeddah tips are held back until Bushra approves Jeddah again.
