@@ -10,6 +10,7 @@ import FeedbackSheet, { type FeedbackInput } from "./FeedbackSheet";
 import type { EnjoymentLabel } from "@/lib/ratings/labels";
 import { T, detectLang, type Lang, type LangSetting } from "@/lib/i18n";
 import { CHAT_ERRORS, LIMITS, withLatestPhotos } from "@/lib/limits-config";
+import { speechPieces } from "@/lib/speech-pieces";
 
 type Source = { id: string; title: string; source: string };
 type Style = "longer" | "shorter";
@@ -72,7 +73,6 @@ async function resizeImage(file: File, max = 1024): Promise<string> {
 function plain(md: string): string {
   return md.replace(/[#*_`>]+/g, "").replace(/\[(\d+)\]/g, "").replace(/\s+/g, " ").trim();
 }
-
 type SpeechRec = {
   lang: string;
   interimResults: boolean;
@@ -229,23 +229,58 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   );
 
   // ---------- reading aloud ----------
+  // iPhone loads its voice list a moment after the page opens: keep it up to date.
+  const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
+  useEffect(() => {
+    const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+    if (!synth) return;
+    const load = () => (voicesRef.current = synth.getVoices());
+    load();
+    synth.addEventListener?.("voiceschanged", load);
+    return () => synth.removeEventListener?.("voiceschanged", load);
+  }, []);
+
   function speak(id: string, text: string) {
     const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
     if (!synth) {
       flash(t.voiceUnsupported);
       return;
     }
-    synth.cancel();
     if (speaking === id) {
+      synth.cancel();
       setSpeaking(null);
       return;
     }
-    const u = new SpeechSynthesisUtterance(plain(text));
-    u.lang = detectLang(text) === "ar" ? "ar-SA" : "en-US";
-    u.onend = () => setSpeaking((s) => (s === id ? null : s));
-    u.onerror = () => setSpeaking((s) => (s === id ? null : s));
+    // Mobile browsers (Dec 2026): cancel() right before speak() can drop the new speech on Android,
+    // so cancel only when something is playing; resume() frees a stuck queue on iPhone.
+    if (synth.speaking || synth.pending) synth.cancel();
+    synth.resume();
+    const ar = detectLang(text) === "ar";
+    // English: the phone picks its own default voice (iPhone lists novelty voices such as "Bells" as English).
+    // Arabic: iPhone often ignores u.lang and keeps the English voice, which skips Arabic letters (silence),
+    // so an Arabic voice is set explicitly (Bushra's iPhone, 7 Dec 2026).
+    const voices = voicesRef.current.length ? voicesRef.current : synth.getVoices();
+    const arVoices = voices.filter((v) => v.lang.toLowerCase().replace("_", "-").startsWith("ar"));
+    const arVoice = arVoices.find((v) => v.localService && v.default) ?? arVoices.find((v) => v.localService) ?? arVoices[0];
+    if (ar && voices.length && !arVoice) flash(t.noArabicVoice);
+    const done = () => setSpeaking((s) => (s === id ? null : s));
+    // Long answers are read in short pieces: phone browsers stop or skip one long utterance.
+    const pieces = speechPieces(plain(text));
+    pieces.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p);
+      u.lang = ar ? arVoice?.lang ?? "ar-SA" : "en-US";
+      if (ar && arVoice) u.voice = arVoice;
+      if (i === pieces.length - 1) u.onend = done;
+      u.onerror = (e) => {
+        if (e.error !== "interrupted" && e.error !== "canceled") {
+          synth.cancel();
+          flash(t.readError);
+        }
+        done();
+      };
+      synth.speak(u);
+    });
     setSpeaking(id);
-    synth.speak(u);
   }
 
   // ---------- chat ----------
@@ -450,6 +485,9 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     }
     window.speechSynthesis?.cancel();
     setSpeaking(null);
+    // iPhone only allows speech that starts from a tap. Voice mode reads the answer later, so start an
+    // empty utterance now, during the tap, to allow it.
+    if (kind === "voice" && typeof SpeechSynthesisUtterance !== "undefined") window.speechSynthesis?.speak(new SpeechSynthesisUtterance(""));
     const rec = new Ctor();
     rec.lang = uiLang === "ar" ? "ar-SA" : "en-US";
     rec.interimResults = true;
