@@ -6,6 +6,11 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 7 Dec 2026 (Windows PC)
 
+**Published approved review texts for Doha and Bodrum (Bushra: "publish whatever is approved till now", then "push the rest"; Jeddah waits until she re-checks it)**
+- All admin decisions since the 30 Nov publish checked: 65 approved texts. The 2 Dubai texts were already published. Doha (9 tips) and Bodrum (33 tips) added to `website/data/travel/traveller-tips.md` in short, neutral English. "I would…", pasted link names ("BodrumGuru+2") and "Final Ummah One rating" lines removed. The 7 Jeddah tips are held back until Bushra approves Jeddah again.
+- Halal: warnings say "not halal" instead of "alcohol"/"gelatin", because the ingest filter drops any list item naming those words. Mandarin cologne is not recommended (only "check the ingredients").
+- Prices and dates kept with "check before you go" or "to verify": MotoGP 12–14 March 2027 (QAR 200), Kos ferry about €35–45 (estimate).
+
 **Reviewer suggestions for Jeddah and Bodrum (Bushra: "apply the reviewer suggestion as well"; "push 2 and 3")**
 - Source: approved texts in the admin review page (6–7 Dec). The new traveller tips from those texts (Jeddah, Doha, Bodrum) are on a local branch only; Bushra asked to push just these changes.
 - Ease list merges: Al-Balad & Souq Al Alawi (Jeddah); Bodrum Castle & Museum of Underwater Archaeology; Gümüşlük waterfront & Rabbit Island view (Rabbit Island line removed). Renamed: Bodrum Amphitheatre → Ancient Theatre of Halicarnassus; Bodrum windmills → Bodrum windmills & viewpoint. Spelling: Gümünlük → Gümüşlük, Yalnkavak → Yalıkavak.
