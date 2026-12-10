@@ -10,7 +10,7 @@
 
 **Character:** Traditional 9/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 10/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 9/10
+**Energy:** Lively 9/10 · Popular with Tourists 9/10
 
 Dubai is dazzling—ultra-modern, high-tech, polished, and full of ambition. Glass towers rise straight out of the desert, highways hum through the night, and the whole city seems built for the future. Yet the old Dubai still breathes along the Creek, where wooden abras cross the water and spice sellers call out from shaded lanes. Food is one of Dubai's greatest pleasures. You can eat your way around the world—Lebanese, Indian, Pakistani, Japanese, Italian, Thai, and beyond—and nearly all of it is halal.
 
@@ -77,7 +77,7 @@ Masjids are everywhere, the adhan drifts over the skyline five times a day, and 
 
 **Character:** Traditional 5/10 · Historic & Vintage 4/10 · Cultural 9/10 · Modern 9/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 6/10
+**Energy:** Lively 6/10 · Popular with Tourists 6/10
 
 Abu Dhabi is Dubai's calmer, more stately older sibling—the capital, and it carries itself like one. Wide boulevards, manicured parks, and a long, breezy Corniche give the city a spacious, unhurried feel. Here, culture leads: world-class museums on Saadiyat Island, presidential palaces open to visitors, and the luminous white domes of the Sheikh Zayed Grand Masjid, one of the most beautiful masjids on earth.
 
@@ -131,7 +131,7 @@ The food scene mixes Emirati tradition with the whole Arab and South Asian world
 
 **Character:** Traditional 7/10 · Historic & Vintage 7/10 · Cultural 9/10 · Modern 6/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 3/10
+**Energy:** Lively 6/10 · Popular with Tourists 3/10
 
 Sharjah is the UAE's cultural heart—quieter, more traditional, and proudly rooted in its Islamic and Arab heritage. A UNESCO World Book Capital and Islamic Culture Capital, it has more museums than any other emirate, beautifully restored old quarters, and a strong sense of family life.
 
@@ -185,7 +185,7 @@ Food here is simple and satisfying: shawarma and grilled meats from Syrian and L
 
 **Character:** Traditional 7/10 · Historic & Vintage 10/10 · Cultural 8/10 · Modern 5/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 5/10
+**Energy:** Lively 2/10 · Popular with Tourists 5/10
 
 **Heritage (old cities, palaces, monuments):** Hegra
 
@@ -241,7 +241,7 @@ Food leans on the oasis: sweet AlUla dates, citrus, and slow-cooked Saudi dishes
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 7/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 5/10
+**Energy:** Lively 8/10 · Popular with Tourists 5/10
 
 Jeddah is Saudi Arabia's most open-hearted city—a Red Sea port where pilgrims, traders, and travellers have mingled for centuries. For many Muslims, it is the gateway to Makkah, and that sense of welcome runs deep. Its old quarter, Al-Balad, is a UNESCO-listed maze of coral-stone houses with carved wooden balconies.
 
@@ -295,7 +295,7 @@ The food is a highlight. Hejazi breakfasts of foul and warm tamees bread, flaky 
 
 **Character:** Traditional 6/10 · Historic & Vintage 6/10 · Cultural 8/10 · Modern 9/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 4/10
+**Energy:** Lively 9/10 · Popular with Tourists 4/10
 
 Riyadh is a capital in motion—vast, confident, and changing at astonishing speed. Futuristic towers rise above old Najdi mud-brick forts, new boulevards and entertainment districts open every year, and the city feels like it is racing towards its own future while holding tight to its desert roots.
 
@@ -349,7 +349,7 @@ Food is rooted in Najdi tradition: generous platters of kabsa, comforting jarees
 
 **Character:** Traditional 8/10 · Historic & Vintage 6/10 · Cultural 6/10 · Modern 4/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 3/10
+**Energy:** Lively 3/10 · Popular with Tourists 3/10
 
 Abha is Saudi Arabia's mountain escape—cool, green, and wrapped in mist for much of the year. Perched more than 2,000 metres up in the Asir highlands, it surprises almost everyone who expects only desert: terraced fields, juniper forests, and stone villages painted in bright geometric colours.
 
@@ -403,7 +403,7 @@ The food is hearty highland fare. Look for areeka, a rich dough dish soaked in g
 
 **Character:** Traditional 9/10 · Historic & Vintage 9/10 · Cultural 7/10 · Modern 4/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 2/10
+**Energy:** Lively 3/10 · Popular with Tourists 2/10
 
 **Heritage (old cities, palaces, monuments):** oasis
 
@@ -459,7 +459,7 @@ Food centres on the oasis harvest: Khalas dates, Hasawi red rice, and generous r
 
 **Character:** Traditional 5/10 · Historic & Vintage 3/10 · Cultural 5/10 · Modern 7/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 2/10
+**Energy:** Lively 6/10 · Popular with Tourists 2/10
 
 Dammam is the easygoing hub of Saudi Arabia's Eastern Province—a breezy Gulf city that grew up alongside the oil industry and still feels practical, modern, and family-focused. Together with neighbouring Al Khobar and Dhahran, it forms one sprawling metro area of corniches, malls, and seaside parks.
 
@@ -515,7 +515,7 @@ Being on the Gulf, seafood is the star: hamour, safi, and shrimp, often served w
 
 **Character:** Traditional 5/10 · Historic & Vintage 4/10 · Cultural 9/10 · Modern 9/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 5/10
+**Energy:** Lively 6/10 · Popular with Tourists 5/10
 
 Doha is polished, purposeful and quietly grand. A gleaming West Bay skyline rises across the water from the curve of the Corniche, while the old heart of the city—Souq Waqif, with its mud-rendered walls and lantern-lit lanes—keeps one foot firmly in the Gulf's trading past. World-class museums sit beside dhows and falcon shops, and the whole city feels calm, orderly and very safe. It blends modern city life with a strong Islamic feel.
 
@@ -573,7 +573,7 @@ The food scene is a delight, and everything is halal. Try Qatari machboos, haree
 
 **Character:** Traditional 8/10 · Historic & Vintage 7/10 · Cultural 8/10 · Modern 6/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 5/10
+**Energy:** Lively 4/10 · Popular with Tourists 5/10
 
 Muscat is graceful and unhurried—a city of white-washed buildings tucked between rugged brown mountains and a deep blue sea. There are no glass megatowers here; instead, low-rise neighbourhoods, forts on the cliffs and a sweeping corniche give it a gentle, human scale. Omani hospitality is famous, and you feel it everywhere, from the coffee and dates offered on arrival to the warmth of the souq traders.
 
@@ -627,7 +627,7 @@ Food is hearty and fragrant. Look for shuwa (slow-roasted marinated meat), mashu
 
 **Character:** Traditional 8/10 · Historic & Vintage 6/10 · Cultural 6/10 · Modern 3/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 4/10
+**Energy:** Lively 2/10 · Popular with Tourists 4/10
 
 Salalah feels like a different country from the rest of Oman. Down in the far south, in the region of Dhofar, it is a land of coconut palms, banana groves and roadside fruit stalls, with a slower, almost tropical rhythm. It is also the ancient heart of the frankincense trade, and the scent of burning resin drifts through its souqs.
 
@@ -681,7 +681,7 @@ Food is simple and satisfying: grilled fish, mishkak skewers, fresh coconut wate
 
 **Character:** Traditional 6/10 · Historic & Vintage 6/10 · Cultural 7/10 · Modern 7/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 4/10
+**Energy:** Lively 6/10 · Popular with Tourists 4/10
 
 Manama is compact, friendly and full of surprises. Bahrain may be the smallest country in the Gulf, but it has some of its deepest history—this was the heart of the ancient Dilmun civilisation—and its capital mixes glassy towers and island resorts with old pearling houses, busy souqs and a lively café culture. It feels open and sociable, and getting around is easy.
 
@@ -735,7 +735,7 @@ Bahraini cuisine is a quiet star. Look for machboos, muhammar (sweet saffron ric
 
 **Character:** Traditional 5/10 · Historic & Vintage 4/10 · Cultural 6/10 · Modern 8/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Kuwait City is understated and quietly prosperous. It doesn't court tourists the way its neighbours do, which is part of its charm: what you find here is a genuine Gulf city, built around family, the diwaniya and long evenings by the sea. The skyline is anchored by the iconic Kuwait Towers, and the waterfront along Arabian Gulf Street is where the city comes to walk, jog and talk.
 
@@ -789,7 +789,7 @@ Kuwaitis love to eat, and the restaurant scene is huge. Try machboos, mutabbaq s
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 6/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 5/10
+**Energy:** Lively 8/10 · Popular with Tourists 5/10
 
 Amman is a city of hills, honey-coloured stone and stairs. Spread across many jabals, it tumbles down into a lively old downtown where Roman ruins sit beside falafel shops and the call to prayer echoes between the valleys. It feels lived-in rather than polished—warm, chatty and full of character.
 
@@ -843,7 +843,7 @@ The food is pure comfort. Jordan's national dish, mansaf—lamb cooked in fermen
 
 **Character:** Traditional 5/10 · Historic & Vintage 6/10 · Cultural 5/10 · Modern 5/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 6/10
+**Energy:** Lively 5/10 · Popular with Tourists 6/10
 
 Aqaba is Jordan's sunny breath of sea air. Squeezed onto a short stretch of the Red Sea coast, it is a laid-back port town with palm-lined beaches, coral reefs just offshore and the rose-pink mountains of the desert rising behind it. It feels light, relaxed and a world away from the bustle of Amman.
 
@@ -897,7 +897,7 @@ Seafood is the star here. Try sayadieh, Aqaba's signature dish of spiced fish ov
 
 **Character:** Traditional 6/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 9/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 6/10
+**Energy:** Lively 7/10 · Popular with Tourists 6/10
 
 **Heritage (old cities, palaces, monuments):** old city, Palace of the Shirvanshahs
 
@@ -953,7 +953,7 @@ Azerbaijani food is generous and fragrant. Try shah plov baked in a crisp lavash
 
 **Character:** Traditional 7/10 · Historic & Vintage 7/10 · Cultural 6/10 · Modern 4/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 1/10
+**Energy:** Lively 4/10 · Popular with Tourists 1/10
 
 Ganja is Azerbaijan's second city—and its quieter, gentler soul. Set at the foot of the Lesser Caucasus, it is a place of wide tree-lined avenues, Persian-era monuments and proud literary heritage, as the birthplace of the 12th-century poet Nizami Ganjavi. It has few crowds and a strong local character, making it feel refreshingly unpolished.
 
@@ -1007,7 +1007,7 @@ The food is classic Azerbaijani home cooking: plov, dolma, piti, tandir bread an
 
 **Character:** Traditional 7/10 · Historic & Vintage 10/10 · Cultural 10/10 · Modern 7/10
 
-**Energy:** Busy & Loud 10/10 · Too Much Tourism 10/10
+**Energy:** Lively 10/10 · Popular with Tourists 10/10
 
 **Heritage (old cities, palaces, monuments):** Topkapı Palace, old city
 
@@ -1063,7 +1063,7 @@ The food alone is worth the trip. Think lavish Turkish breakfasts, smoky kebabs,
 
 **Character:** Traditional 7/10 · Historic & Vintage 9/10 · Cultural 7/10 · Modern 2/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 8/10
+**Energy:** Lively 3/10 · Popular with Tourists 8/10
 
 Cappadocia feels like another planet. Soft volcanic rock has been carved by wind and time into fairy chimneys, honey-coloured valleys, and cliffs riddled with ancient cave homes and churches. Göreme, the little town at its heart, wakes before dawn as hundreds of hot air balloons drift silently into the pink sky—one of the most unforgettable sights anywhere.
 
@@ -1117,7 +1117,7 @@ Local food is hearty and rustic: testi kebab cooked in a sealed clay pot, mantı
 
 **Character:** Traditional 4/10 · Historic & Vintage 7/10 · Cultural 6/10 · Modern 7/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 9/10
+**Energy:** Lively 7/10 · Popular with Tourists 9/10
 
 Antalya is sunshine and sea—a bright, breezy Mediterranean city framed by the dramatic Taurus Mountains. Its heart is Kaleiçi, a walled old town of cobbled lanes, Ottoman houses, and a Roman harbour, while long beaches stretch out on either side. It is the gateway to the Turkish Riviera, and it feels relaxed, outdoorsy, and holiday-ready.
 
@@ -1171,7 +1171,7 @@ The food is fresh and simple: grilled fish, şiş köfte, and Antalya's own piya
 
 **Character:** Traditional 4/10 · Historic & Vintage 6/10 · Cultural 6/10 · Modern 6/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 9/10
+**Energy:** Lively 8/10 · Popular with Tourists 9/10
 
 Bodrum is the Aegean at its most stylish. Whitewashed houses with blue shutters tumble down to a harbour full of wooden gulets, and a crusader castle stands guard over the bay. Beyond the town, the peninsula unfolds into a string of distinct seaside villages—some sleepy and traditional, others glossy and glamorous.
 
@@ -1225,7 +1225,7 @@ The food is Aegean through and through: olive oil-soaked vegetables, wild herbs,
 
 **Character:** Traditional 5/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 8/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 5/10
+**Energy:** Lively 8/10 · Popular with Tourists 5/10
 
 Izmir is Türkiye's most laid-back big city. Spread around a wide, glittering bay, it has a relaxed, open-minded spirit, palm-lined waterfront promenades, and a strong café culture. Locals love nothing more than an evening stroll along the Kordon as the sun drops into the Aegean.
 
@@ -1279,7 +1279,7 @@ Izmir's food is distinctive. Breakfast means boyoz, a flaky pastry brought by th
 
 **Character:** Traditional 8/10 · Historic & Vintage 7/10 · Cultural 7/10 · Modern 5/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 5/10
+**Energy:** Lively 6/10 · Popular with Tourists 5/10
 
 Trabzon is green, misty, and mountainous—a Black Sea city with a character completely its own. Steep hills rise straight from the shore, covered in hazelnut groves and tea plantations, and cloud often hangs over the high valleys. It is proud, passionate, and deeply local, with a strong sense of tradition and some of the warmest hospitality in the country.
 
@@ -1333,7 +1333,7 @@ The food is famously hearty. Try Akçaabat köfte, buttery Trabzon pide, kuymak 
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 8/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 4/10
+**Energy:** Lively 7/10 · Popular with Tourists 4/10
 
 **Heritage (old cities, palaces, monuments):** first Ottoman capital
 
@@ -1389,7 +1389,7 @@ Bursa is the birthplace of İskender kebab: thin slices of döner over bread, dr
 
 **Character:** Traditional 3/10 · Historic & Vintage 4/10 · Cultural 4/10 · Modern 5/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 8/10
+**Energy:** Lively 8/10 · Popular with Tourists 8/10
 
 Marmaris sits in a deep, sheltered bay ringed by pine-covered hills, where the Aegean meets the Mediterranean. Its long seafront promenade, busy marina, and small castle-crowned old town give it a classic holiday feel, while the rugged peninsulas around it hide quiet coves and traditional villages.
 
@@ -1443,7 +1443,7 @@ Fresh seafood, grilled meats, and Aegean olive oil dishes fill the menus, but th
 
 **Character:** Traditional 9/10 · Historic & Vintage 9/10 · Cultural 8/10 · Modern 5/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 4/10
+**Energy:** Lively 5/10 · Popular with Tourists 4/10
 
 **Heritage (old cities, palaces, monuments):** Seljuk heritage
 
@@ -1499,7 +1499,7 @@ The food is generous and meat-focused. Try etli ekmek, a long, thin flatbread to
 
 **Character:** Traditional 5/10 · Historic & Vintage 6/10 · Cultural 7/10 · Modern 8/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Ankara is the capital—orderly, modern, and refreshingly unpretentious. Chosen by Atatürk as the seat of the new republic, it is a city of wide boulevards, government ministries, universities, and leafy parks, with a hilltop citadel and old Ottoman quarter at its historic core.
 
@@ -1553,7 +1553,7 @@ The food is classic Anatolian comfort cooking. Try Ankara tava, a baked rice and
 
 **Character:** Traditional 6/10 · Historic & Vintage 10/10 · Cultural 7/10 · Modern 2/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 9/10
+**Energy:** Lively 5/10 · Popular with Tourists 9/10
 
 Kotor is pure drama—a walled medieval town tucked into the deepest corner of a fjord-like bay, with mountains rising so steeply behind it that the fortifications seem to climb straight into the clouds. Inside the walls, marble lanes twist between Venetian palaces, Romanesque churches, and tiny squares where cats doze in the sun. Mornings are quiet and golden; summer afternoons can be crowded when cruise ships dock, so the early hours and evenings are when Kotor feels most magical.
 
@@ -1603,7 +1603,7 @@ It is noticeably cheaper than Croatia's Dalmatian coast or Western Europe, thoug
 
 **Character:** Traditional 4/10 · Historic & Vintage 6/10 · Cultural 4/10 · Modern 6/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 9/10
+**Energy:** Lively 9/10 · Popular with Tourists 9/10
 
 Budva is Montenegro's summer playground—sun-soaked, lively, and unashamedly built around the beach. A compact walled Old Town sits on a little peninsula, its stone streets glowing pale gold against the Adriatic, while a long seafront promenade stretches out beside it, buzzing with cafés, ice-cream stalls, and families strolling after dark. In July and August the energy is loud and late; in May, June, and September it softens into something far more relaxed.
 
@@ -1655,7 +1655,7 @@ Prices are moderate by European standards—cheaper than the French Riviera or I
 
 **Character:** Traditional 5/10 · Historic & Vintage 4/10 · Cultural 5/10 · Modern 6/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 1/10
+**Energy:** Lively 5/10 · Popular with Tourists 1/10
 
 Podgorica is the capital most visitors skip—and that is part of its charm. Low-key, green, and refreshingly unpolished, it is a city of wide boulevards, riverside parks, and busy café terraces where locals linger for hours over coffee. Two rivers, the Morača and the Ribnica, cut through town, and in summer people swim beneath the cliffs of the Morača just minutes from the centre. Life moves at an easy pace, especially in the scorching heat of July.
 
@@ -1707,7 +1707,7 @@ It is one of the more affordable capitals in Europe, far cheaper than Western Eu
 
 **Character:** Traditional 7/10 · Historic & Vintage 9/10 · Cultural 7/10 · Modern 2/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 8/10
+**Energy:** Lively 5/10 · Popular with Tourists 8/10
 
 **Heritage (old cities, palaces, monuments):** Old Bridge
 
@@ -1761,7 +1761,7 @@ Mostar is very affordable compared with Western Europe, and even cheaper once yo
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 9/10 · Modern 5/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 5/10
+**Energy:** Lively 5/10 · Popular with Tourists 5/10
 
 **Heritage (old cities, palaces, monuments):** Baščaršija old bazaar
 
@@ -1815,7 +1815,7 @@ The pace is unhurried, built around long coffees and evening strolls along Ferha
 
 **Character:** Traditional 5/10 · Historic & Vintage 5/10 · Cultural 7/10 · Modern 7/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 5/10
+**Energy:** Lively 8/10 · Popular with Tourists 5/10
 
 Tirana is colourful, chaotic, and bursting with energy. Once one of Europe's most isolated capitals, it has reinvented itself with painted apartment blocks, buzzing cafés, and a creative spirit that feels almost giddy with freedom. Communist-era bunkers have been turned into museums, the old Pyramid has become a public space, and the former elite district of Blloku is now packed with restaurants and terraces.
 
@@ -1867,7 +1867,7 @@ Life is lively, sociable, and lived outdoors—coffee culture here is close to a
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 8/10 · Modern 3/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 3/10
+**Energy:** Lively 4/10 · Popular with Tourists 3/10
 
 **Heritage (old cities, palaces, monuments):** Ottoman old town
 
@@ -1921,7 +1921,7 @@ The pace is slow and friendly, and the town is very affordable—among the cheap
 
 **Character:** Traditional 6/10 · Historic & Vintage 5/10 · Cultural 6/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Pristina is Europe's youngest capital—scrappy, spirited, and full of optimism. It isn't a conventionally pretty city, but its energy is infectious: the population is remarkably young, the cafés are always full, and the pedestrian Mother Teresa Boulevard hums from morning until late at night. Since the conflict of 1998–1999 and independence in 2008, the city has been finding its voice, and that sense of possibility is everywhere.
 
@@ -1975,7 +1975,7 @@ Pristina is one of the most affordable capitals on the continent, with prices fa
 
 **Character:** Traditional 9/10 · Historic & Vintage 9/10 · Cultural 10/10 · Modern 4/10
 
-**Energy:** Busy & Loud 10/10 · Too Much Tourism 10/10
+**Energy:** Lively 10/10 · Popular with Tourists 10/10
 
 **Heritage (old cities, palaces, monuments):** medina, palaces
 
@@ -2037,7 +2037,7 @@ The food is a joy: slow-cooked tanjia, fragrant tagines, Friday couscous, harira
 
 **Character:** Traditional 8/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 2/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 6/10
+**Energy:** Lively 4/10 · Popular with Tourists 6/10
 
 Essaouira is Marrakesh's breezy, barefoot cousin—a whitewashed fortified port on the Atlantic where the wind rarely stops and the gulls never stop talking. Its UNESCO-listed medina, laid out in the 18th century, is compact and easy to wander, with blue shutters, thuya-wood workshops, and art galleries tucked along calm lanes. Hassle is far milder than in Marrakesh, and the pace is gentle: long lunches, sea walks, and sunsets from the ramparts.
 
@@ -2096,7 +2096,7 @@ Seafood rules here. Pick sardines, sea bream, and calamari straight from the har
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 6/10
+**Energy:** Lively 7/10 · Popular with Tourists 6/10
 
 Tangier sits where Africa almost touches Europe—a hillside city gazing across the Strait of Gibraltar to Spain, layered with Moroccan, Andalusian, and international history. Once a free "International Zone" that drew writers, artists, and spies, it has reinvented itself with a polished marina, a smart seafront corniche, and the high-speed Al Boraq train linking it to Rabat and Casablanca. Yet the old Kasbah and medina remain gloriously atmospheric.
 
@@ -2156,7 +2156,7 @@ Food here blends Moroccan and Mediterranean: hearty bissara for breakfast, fried
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 7/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 4/10
+**Energy:** Lively 5/10 · Popular with Tourists 4/10
 
 **Heritage (old cities, palaces, monuments):** Kasbah of the Udayas
 
@@ -2212,7 +2212,7 @@ The food is classic Moroccan done well: chicken pastilla dusted with cinnamon, r
 
 **Character:** Traditional 5/10 · Historic & Vintage 5/10 · Cultural 6/10 · Modern 8/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 5/10
+**Energy:** Lively 9/10 · Popular with Tourists 5/10
 
 Casablanca is Morocco's economic engine—big, busy, and unapologetically modern. Forget the Hollywood romance: this is a working city of traffic, office towers, and Atlantic breezes, where trams glide past whitewashed art deco buildings from the early 20th century. It lacks the postcard charm of Fes or Marrakesh, but it has energy and a genuinely cosmopolitan edge.
 
@@ -2266,7 +2266,7 @@ The food scene is the country's most varied: seafood straight from the port, tra
 
 **Character:** Traditional 8/10 · Historic & Vintage 10/10 · Cultural 10/10 · Modern 5/10
 
-**Energy:** Busy & Loud 10/10 · Too Much Tourism 9/10
+**Energy:** Lively 10/10 · Popular with Tourists 9/10
 
 **Heritage (old cities, palaces, monuments):** Islamic Cairo
 
@@ -2322,7 +2322,7 @@ The food is hearty and humble: koshari, ful medames, crispy ta'ameya, molokhia, 
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 5/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 4/10
+**Energy:** Lively 8/10 · Popular with Tourists 4/10
 
 Alexandria feels like a different Egypt—breezy, Mediterranean, and quietly nostalgic. Founded by Alexander the Great and once home to the legendary library and lighthouse, it stretches for miles along a sweeping seafront Corniche lined with faded belle époque buildings, old-world cafés, and fishermen casting lines at dawn. Much of its ancient grandeur lies underground or underwater, but its layered past—Greek, Roman, Coptic, Islamic, and cosmopolitan—still hangs in the salty air.
 
@@ -2376,7 +2376,7 @@ Food is the city's great love: pick your fish by weight and have it grilled or f
 
 **Character:** Traditional 3/10 · Historic & Vintage 2/10 · Cultural 3/10 · Modern 7/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 8/10
+**Energy:** Lively 5/10 · Popular with Tourists 8/10
 
 Sharm El Sheikh is pure Red Sea escape—a resort town at the southern tip of the Sinai Peninsula, where rugged desert mountains run straight down to some of the most spectacular coral reefs on the planet. Life here revolves around the water: snorkelling off hotel jetties, boat trips to turquoise reefs, and diving among wrecks and walls bursting with colour.
 
@@ -2430,7 +2430,7 @@ Food leans toward fresh seafood, Egyptian grills, and Bedouin specialities such 
 
 **Character:** Traditional 3/10 · Historic & Vintage 2/10 · Cultural 3/10 · Modern 6/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 8/10
+**Energy:** Lively 6/10 · Popular with Tourists 8/10
 
 Hurghada is the Red Sea's big, sunny playground—a long ribbon of resorts, beaches, and marinas stretching along Egypt's mainland coast. What began as a small fishing village has grown into one of the country's busiest holiday hubs, popular with European sun-seekers and Egyptian families alike. It is less polished than Sharm in places, but it has a real town at its heart, where locals shop, eat, and pray in the old streets of El Dahar.
 
@@ -2484,7 +2484,7 @@ The food is simple and satisfying: fish grilled by the kilo, flaky feteer meshal
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 9/10 · Modern 5/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 4/10
+**Energy:** Lively 6/10 · Popular with Tourists 4/10
 
 **Heritage (old cities, palaces, monuments):** medina
 
@@ -2540,7 +2540,7 @@ The cuisine is bold and fiery, built on harissa, olive oil, and couscous. Try cr
 
 **Character:** Traditional 8/10 · Historic & Vintage 7/10 · Cultural 7/10 · Modern 3/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 6/10
+**Energy:** Lively 3/10 · Popular with Tourists 6/10
 
 Djerba is Tunisia's sun-washed island of legend—often said to be the land of the lotus-eaters from Homer's *Odyssey*. Flat, palm-dotted, and ringed by soft sandy beaches, it feels slower and more traditional than the mainland, with whitewashed houses, olive groves, and small fortress-like masjids scattered across the countryside. Its Ibadi Muslim heritage and ancient Jewish community give it a uniquely layered identity.
 
@@ -2594,7 +2594,7 @@ The food is a treat: riz djerbien, rice steamed with herbs, vegetables, and fish
 
 **Character:** Traditional 6/10 · Historic & Vintage 8/10 · Cultural 6/10 · Modern 5/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 7/10
+**Energy:** Lively 7/10 · Popular with Tourists 7/10
 
 **Heritage (old cities, palaces, monuments):** medina
 
@@ -2650,7 +2650,7 @@ The food is classic Sahel: fish couscous, grilled sea bream, smoky salata mechou
 
 **Character:** Traditional 7/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Algiers is "Alger la Blanche", a white city tumbling down green hills to the Mediterranean. At its heart is the Casbah, a UNESCO-listed maze of steep lanes, Ottoman palaces and old masjids; below it run broad French-era boulevards with arcades and grand balconies. Food here means couscous, rechta noodles in white sauce, chorba frik and syrupy qalb el louz from the Casbah bakeries.
 
@@ -2702,7 +2702,7 @@ Few foreign tourists come, so sights are quiet and people are curious and welcom
 
 **Character:** Traditional 6/10 · Historic & Vintage 7/10 · Cultural 7/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Oran is Algeria's second city: lively, sunny and proud, spread around a bay below Mount Murdjadjo. Spanish forts, Ottoman masjids and French boulevards all left their mark here. In the evening families fill the Front de Mer seafront; by day the city's own snack, karantika, is sold hot in bread from street stalls.
 
@@ -2754,7 +2754,7 @@ Halal food is everywhere, though some seafront restaurants serve alcohol, so ask
 
 **Character:** Traditional 8/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 4/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 1/10
+**Energy:** Lively 6/10 · Popular with Tourists 1/10
 
 Constantine is the "City of Bridges", built on a rock above the deep Rhumel gorge. Bridges and footbridges leap across the chasm, and the old town is full of Ottoman houses, old masjids and busy markets. The food is its own: chakhchoukha, trida and tlitli pasta dishes, and jawziya walnut nougat.
 
@@ -2807,7 +2807,7 @@ Constantine is one of Algeria's great centres of Islamic scholarship and Andalus
 
 **Character:** Traditional 8/10 · Historic & Vintage 10/10 · Cultural 10/10 · Modern 5/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 7/10
+**Energy:** Lively 5/10 · Popular with Tourists 7/10
 
 **Heritage (old cities, palaces, monuments):** Registan
 
@@ -2863,7 +2863,7 @@ The food is generous and comforting. Samarkand plov—rice, carrots, and tender 
 
 **Character:** Traditional 9/10 · Historic & Vintage 10/10 · Cultural 9/10 · Modern 3/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 6/10
+**Energy:** Lively 4/10 · Popular with Tourists 6/10
 
 **Heritage (old cities, palaces, monuments):** old city
 
@@ -2919,7 +2919,7 @@ The cuisine is rich and homely. Try Bukharan plov, slow-cooked shashlik, and fre
 
 **Character:** Traditional 7/10 · Historic & Vintage 7/10 · Cultural 8/10 · Modern 8/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 4/10
+**Energy:** Lively 7/10 · Popular with Tourists 4/10
 
 Tashkent is Central Asia's busiest, most modern metropolis—a city of broad boulevards, leafy parks, and grand Soviet-era buildings, rebuilt after a devastating earthquake in 1966. It does not have the storybook skyline of Samarkand, but it has energy: new cafés, shopping streets, and a confident, cosmopolitan feel that grows every year.
 
@@ -2973,7 +2973,7 @@ Food is everywhere and taken seriously. Tashkent's plov centres serve hundreds o
 
 **Character:** Traditional 9/10 · Historic & Vintage 10/10 · Cultural 8/10 · Modern 2/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 6/10
+**Energy:** Lively 2/10 · Popular with Tourists 6/10
 
 **Heritage (old cities, palaces, monuments):** Itchan Kala walled city
 
@@ -3029,7 +3029,7 @@ Khorezmian food has its own personality. Try shivit oshi—vivid green dill nood
 
 **Character:** Traditional 5/10 · Historic & Vintage 4/10 · Cultural 7/10 · Modern 8/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 4/10
+**Energy:** Lively 6/10 · Popular with Tourists 4/10
 
 Almaty is Kazakhstan's green, mountain-framed heart. Snow-capped peaks of the Trans-Ili Alatau rise right behind the city, and its long, tree-shaded avenues make it feel more like a garden than a former Soviet capital. It is the country's cultural and culinary centre—creative, stylish, and easy to love.
 
@@ -3082,7 +3082,7 @@ The food scene is varied and generous. Try beshbarmak, kazy horse sausage, baurs
 
 **Character:** Traditional 4/10 · Historic & Vintage 2/10 · Cultural 7/10 · Modern 10/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 2/10
+**Energy:** Lively 5/10 · Popular with Tourists 2/10
 
 Astana is a city of bold ideas rising from the open steppe. Since becoming Kazakhstan's capital in 1997, it has filled with futuristic landmarks—golden towers, a glass pyramid, a giant tent-shaped mall—built along a grand central axis. It can feel surreal at first, but there is real ambition and pride in its skyline.
 
@@ -3135,7 +3135,7 @@ Food leans traditional Kazakh—beshbarmak, kazy, kuyrdak, and baursak—alongsi
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 8/10 · Modern 5/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 4/10
+**Energy:** Lively 3/10 · Popular with Tourists 4/10
 
 **Heritage (old cities, palaces, monuments):** Mausoleum of Khoja Ahmed Yasawi
 
@@ -3190,7 +3190,7 @@ Food here reflects the south's warm climate and Uzbek influence: hearty plov, sa
 
 **Character:** Traditional 8/10 · Historic & Vintage 6/10 · Cultural 6/10 · Modern 5/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 1/10
+**Energy:** Lively 6/10 · Popular with Tourists 1/10
 
 Shymkent is Kazakhstan's sunny southern city—warm, bustling, and refreshingly down-to-earth. It is the country's third-largest city, with a strong Uzbek influence, busy bazaars, and a reputation for being friendly, outgoing, and food-obsessed. It feels more like Central Asia's south than the polished north.
 
@@ -3244,7 +3244,7 @@ The food is the star. Shymkent is famous for its shashlik, generous plov, samsa,
 
 **Character:** Traditional 6/10 · Historic & Vintage 4/10 · Cultural 6/10 · Modern 5/10
 
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 2/10
+**Energy:** Lively 5/10 · Popular with Tourists 2/10
 
 Bishkek is a green, easygoing capital where the mountains are never far from view. Wide Soviet-era boulevards are lined with tall trees, parks, and fountains, and on clear days the snowy peaks of the Kyrgyz Ala-Too seem to rise straight out of the city. It is a relaxed place to rest between mountain adventures.
 
@@ -3297,7 +3297,7 @@ Food is hearty and deeply rooted in nomadic tradition. Try beshbarmak, lagman, m
 
 **Character:** Traditional 8/10 · Historic & Vintage 5/10 · Cultural 6/10 · Modern 6/10
 
-**Energy:** Busy & Loud 4/10 · Too Much Tourism 1/10
+**Energy:** Lively 4/10 · Popular with Tourists 1/10
 
 Dushanbe is a calm, green city framed by mountains. Its name means "Monday" in Tajik—a nod to the weekly market that once stood here—and today it is a city of tree-lined avenues, fountains, grand public buildings, and Persian-speaking culture rooted in centuries of poetry and learning.
 
@@ -3353,7 +3353,7 @@ The food is simple, fresh, and delicious. Qurutob—flatbread layered with yoghu
 
 **Character:** Traditional 7/10 · Historic & Vintage 9/10 · Cultural 9/10 · Modern 8/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 5/10
+**Energy:** Lively 6/10 · Popular with Tourists 5/10
 
 **Heritage (old cities, palaces, monuments):** Kazan Kremlin
 
@@ -3410,7 +3410,7 @@ The food is the highlight for many visitors. Try echpochmak (triangular meat pie
 
 **Character:** Traditional 10/10 · Historic & Vintage 9/10 · Cultural 10/10 · Modern 4/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 6/10
+**Energy:** Lively 6/10 · Popular with Tourists 6/10
 
 **Heritage (old cities, palaces, monuments):** Kraton palace
 
@@ -3464,7 +3464,7 @@ It is also one of Indonesia's most affordable cities. A comfortable guesthouse, 
 
 **Character:** Traditional 5/10 · Historic & Vintage 6/10 · Cultural 7/10 · Modern 9/10
 
-**Energy:** Busy & Loud 10/10 · Too Much Tourism 4/10
+**Energy:** Lively 10/10 · Popular with Tourists 4/10
 
 Jakarta is big, loud and full of life: a sprawling capital of more than ten million people where glass towers, old Dutch warehouses and busy street markets sit side by side. Traffic is famous for the wrong reasons, so plan your days around one area at a time. The rewards are real: the grand Istiqlal Masjid, the colonial squares of Kota Tua, and a food scene built on Betawi dishes such as soto Betawi, nasi uduk and kerak telor.
 
@@ -3516,7 +3516,7 @@ Indonesia has the world's largest Muslim population, so halal food is the norm, 
 
 **Character:** Traditional 5/10 · Historic & Vintage 6/10 · Cultural 8/10 · Modern 10/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 7/10
+**Energy:** Lively 9/10 · Popular with Tourists 7/10
 
 Kuala Lumpur is bold, green, and wonderfully mixed. Gleaming towers rise above colonial arcades, Malay villages sit in the shadow of skyscrapers, and Malay, Chinese, and Indian cultures share every street corner. It is energetic without being overwhelming—a modern capital that still makes time for tea.
 
@@ -3568,7 +3568,7 @@ For a city of its polish, KL is remarkably affordable, far cheaper than Singapor
 
 **Character:** Traditional 8/10 · Historic & Vintage 9/10 · Cultural 9/10 · Modern 6/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 7/10
+**Energy:** Lively 7/10 · Popular with Tourists 7/10
 
 **Heritage (old cities, palaces, monuments):** George Town
 
@@ -3622,7 +3622,7 @@ Prices are friendly: heritage guesthouses and hawker meals cost a fraction of wh
 
 **Character:** Traditional 6/10 · Historic & Vintage 4/10 · Cultural 5/10 · Modern 5/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 6/10
+**Energy:** Lively 3/10 · Popular with Tourists 6/10
 
 Langkawi is soft, sleepy, and beautiful—an archipelago of 99 islands where rainforest tumbles into the Andaman Sea. It is the kind of place where days are measured in tides and sunsets: a swim at Pantai Cenang, a boat through the mangroves, eagles circling overhead. The whole island is a UNESCO Global Geopark, with ancient limestone and jungle-covered peaks.
 
@@ -3674,7 +3674,7 @@ It is also duty-free, which keeps prices pleasantly low for a beach destination�
 
 **Character:** Traditional 7/10 · Historic & Vintage 6/10 · Cultural 6/10 · Modern 6/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 3/10
+**Energy:** Lively 8/10 · Popular with Tourists 3/10
 
 Malé is a surprise. Most people only pass through on the way to a resort, but the Maldivian capital is a bustling, colourful island city—one of the most densely packed in the world. Scooters zip through narrow lanes, fishermen unload tuna at the harbour, and the call to prayer echoes from masjids old and new. It is compact enough to cross on foot in less than an hour.
 
@@ -3726,7 +3726,7 @@ The Maldives is fully Muslim, so Malé is entirely halal and no alcohol is serve
 
 **Character:** Traditional 6/10 · Historic & Vintage 2/10 · Cultural 4/10 · Modern 4/10
 
-**Energy:** Busy & Loud 1/10 · Too Much Tourism 2/10
+**Energy:** Lively 1/10 · Popular with Tourists 2/10
 
 Baa Atoll is the Maldives at its most wild and precious. A UNESCO Biosphere Reserve, it is ringed by reefs that teem with life, and it is famous for one of the ocean's great spectacles: hundreds of manta rays feeding together in Hanifaru Bay. Between the reefs lie quiet fishing islands, coconut groves, and lagoons so clear they barely look real.
 
@@ -3778,7 +3778,7 @@ The atoll has two sides. Its private-island resorts are among the most luxurious
 
 **Character:** Traditional 9/10 · Historic & Vintage 8/10 · Cultural 8/10 · Modern 2/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 4/10
+**Energy:** Lively 2/10 · Popular with Tourists 4/10
 
 Hunza is breathtaking—a green valley cradled by some of the highest mountains on Earth. Rakaposhi, Ultar, and Ladyfinger rise above terraced fields and poplar trees, apricot blossoms cover the valley in spring, and autumn turns it gold and crimson. The people are famously welcoming, the air is clean, and the pace is unhurried in the best possible way.
 
@@ -3830,7 +3830,7 @@ It is very affordable, with homely guesthouses and hearty meals at modest prices
 
 **Character:** Traditional 9/10 · Historic & Vintage 7/10 · Cultural 7/10 · Modern 2/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 3/10
+**Energy:** Lively 2/10 · Popular with Tourists 3/10
 
 Skardu feels like the edge of the world. Set where the Indus River widens into a vast valley of sand and stone, it is ringed by stark mountains and serves as the gateway to K2 and the great peaks of the Karakoram. Baltistan has its own language, its own Tibetan-influenced heritage, and a quieter, more rugged spirit than Hunza.
 
@@ -3884,7 +3884,7 @@ It is affordable, though hotels fill up and prices climb in the short summer sea
 
 **Character:** Traditional 9/10 · Historic & Vintage 5/10 · Cultural 7/10 · Modern 2/10
 
-**Energy:** Busy & Loud 2/10 · Too Much Tourism 2/10
+**Energy:** Lively 2/10 · Popular with Tourists 2/10
 
 Satun is Thailand's quiet corner—the southernmost province on the Andaman coast, tucked against the Malaysian border. Most of its people are Muslim, many speak Malay, and the provincial town is calm and friendly, with a slower rhythm than the tourist hubs further north. It is also the gateway to Koh Lipe and the wild islands of Tarutao National Park.
 
@@ -3936,7 +3936,7 @@ Satun is very affordable, and halal food is the norm rather than the exception. 
 
 **Character:** Traditional 7/10 · Historic & Vintage 4/10 · Cultural 6/10 · Modern 3/10
 
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 5/10
+**Energy:** Lively 3/10 · Popular with Tourists 5/10
 
 Koh Lanta is easygoing and unpretentious—a long island of quiet beaches, jungle hills, and sleepy fishing villages. There are no towering hotels or wild party scenes here, just hammocks, sunsets, and roads lined with rubber trees. It suits families, couples, and anyone who wants Thailand's beauty without its crowds.
 
@@ -3996,7 +3996,7 @@ It is noticeably cheaper than Phuket or Phi Phi, with beach bungalows and family
 
 **Character:** Traditional 9/10 · Historic & Vintage 8/10 · Cultural 9/10 · Modern 4/10
 
-**Energy:** Busy & Loud 7/10 · Too Much Tourism 2/10
+**Energy:** Lively 7/10 · Popular with Tourists 2/10
 
 Kozhikode—long known as Calicut—is a city of spices, sea breezes, and stories. For centuries, Arab, Persian, and Chinese traders came here for pepper, and Vasco da Gama landed on its shores in 1498. That long history has given it a warm, cosmopolitan soul, a strong Mappila Muslim heritage, and an easy, friendly rhythm. It is also India's first UNESCO City of Literature.
 
@@ -4048,7 +4048,7 @@ Kozhikode is very affordable, and it is one of India's great food cities for Mus
 
 **Character:** Traditional 9/10 · Historic & Vintage 4/10 · Cultural 7/10 · Modern 1/10
 
-**Energy:** Busy & Loud 1/10 · Too Much Tourism 1/10
+**Energy:** Lively 1/10 · Popular with Tourists 1/10
 
 Lakshadweep is India's secret paradise—a scattering of coral islands and turquoise lagoons in the Arabian Sea. Coconut palms lean over white sand, the water is impossibly clear, and village life is calm, simple, and deeply rooted. The islanders are almost entirely Muslim, and masjids sit at the heart of every community.
 
@@ -4100,7 +4100,7 @@ It is not a casual trip. All visitors need an entry permit from the Lakshadweep 
 
 **Character:** Traditional 9/10 · Historic & Vintage 10/10 · Cultural 10/10 · Modern 8/10
 
-**Energy:** Busy & Loud 9/10 · Too Much Tourism 5/10
+**Energy:** Lively 9/10 · Popular with Tourists 5/10
 
 **Heritage (old cities, palaces, monuments):** Charminar, Golconda Fort
 
@@ -4154,7 +4154,7 @@ It is very affordable, even compared with other major Indian cities. For Muslim 
 
 **Character:** Traditional 9/10 · Historic & Vintage 10/10 · Cultural 10/10 · Modern 5/10
 
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 3/10
+**Energy:** Lively 8/10 · Popular with Tourists 3/10
 
 **Heritage (old cities, palaces, monuments):** Bara Imambara
 
@@ -4210,7 +4210,7 @@ It is very affordable, and it is a dream for food lovers. Lucknow's Awadhi cuisi
 
 **Character:** Traditional 9/10 · Historic & Vintage 9/10 · Cultural 9/10 · Modern 2/10
 
-**Energy:** Busy & Loud 6/10 · Too Much Tourism 7/10
+**Energy:** Lively 6/10 · Popular with Tourists 7/10
 
 **Heritage (old cities, palaces, monuments):** Stone Town
 

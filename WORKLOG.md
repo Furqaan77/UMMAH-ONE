@@ -6,6 +6,9 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 10 Dec 2026 (Windows PC)
 
+**Vibe labels renamed (Bushra: "rename those"; from the 6 Dec review meeting)**
+- "Busy & Loud" → "Lively"; "Too Much Tourism" → "Popular with Tourists". All 78 cities in `ALL-81-CITIES.md` and the region ratings summary in `lib/rag/derive.ts`. Scores unchanged. Tests 107/107, eval 99/99.
+
 **Terms page shortened (Bushra: "yes do it")**
 - `app/terms/page.tsx`: 9 sections → 4 (Information only; Halal food, universities and chatbot answers; Your ratings and comments; Our responsibility). Same points, fewer words. Still a draft for a lawyer to check before public launch.
 - Places list (Bushra: "make sure that country and cities don't look similar"): each country is now a solid green bar with white bold capitals that stays at the top while you scroll its cities; cities are indented, normal weight, with a small grey dot. Works in Arabic too (logical padding).
