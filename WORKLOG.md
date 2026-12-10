@@ -6,6 +6,9 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 10 Dec 2026 (Windows PC)
 
+**Universities without a website: name only (Bushra: "just add the university name not any link")**
+- Hurghada University, ISET Djerba, ISSAT Sousse, Government Medical College Kozhikode and Government College of Education (Lakshadweep) now show just the name, without "website: to verify" (`universities.md`, `lib/guide-check/overview.ts`). Tests 107/107, eval 99/99.
+
 **Terms page: Bushra's own text (Bushra: "use these terms and disclaimer")**
 - `app/terms/page.tsx` now has her 5 points word for word: Information only; Accuracy and AI; Privacy and feedback; Limitation of liability ("to the extent permitted by law", statutory rights kept); Updates. Heading "Terms & Disclaimer". (A 3-point version came first; she replaced it with this one.) Still to be checked by a lawyer before public launch.
 

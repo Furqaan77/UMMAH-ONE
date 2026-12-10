@@ -31,7 +31,8 @@ export function cityOverview(g: CityGuide): string {
   if (g.food.length) parts.push([`## Food\n\n${list(g.food)}`, ...(g.foodNotes ?? []), HALAL_NOTE].join("\n\n"));
   if (g.buy.length) parts.push(`## Shopping\n\n${list(g.buy)}`);
   // Each university with its website (4 Dec 2026): the answer renderer turns "website: x" into a link.
-  const unis = (g.universities ?? []).map((u, i) => `${u} — website: ${g.uniSites?.[i] || "to verify"}`);
+  // No website found yet: the name only, no "to verify" link text (Bushra, 10 Dec 2026).
+  const unis = (g.universities ?? []).map((u, i) => (g.uniSites?.[i] ? `${u} — website: ${g.uniSites[i]}` : u));
   if (unis.length || g.uniNote) parts.push([`## Universities`, unis.length ? list(unis) : "", g.uniNote ?? ""].filter(Boolean).join("\n\n"));
   if (g.vibe.length) parts.push(`## Vibe\n\n${list(g.vibe)}`);
   parts.push("Open a heading to see more. Check official travel advice before you go.");
