@@ -3,7 +3,7 @@ import { findBlocked } from "../rag/blocked";
 import { JsonStore } from "../rag/store";
 import { isLabel, MAX_COMMENT, type EnjoymentLabel } from "./labels";
 
-/** The travel cities (81), from the index: the only places that can be rated. */
+/** The travel cities (78), from the index: the only places that can be rated. */
 export function travelCities(store?: JsonStore): string[] {
   const chunks = loadIndex(store).index.chunks;
   return [...new Set(chunks.filter((c) => c.category === "travel" && c.meta.city).map((c) => c.meta.city!))].sort();

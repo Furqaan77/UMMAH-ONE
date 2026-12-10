@@ -18,11 +18,11 @@ function tmpData(files: Record<string, string>): string {
   return dir;
 }
 
-test("city guides: all 81 cities (Bali and North Macedonia removed 25 Nov 2026; Jakarta, Algiers, Oran, Constantine added 27 Nov 2026), overview + things to do, with place meta", async () => {
+test("city guides: all 78 cities (Bali and North Macedonia removed 25 Nov 2026; Jakarta, Algiers, Oran, Constantine added 27 Nov 2026; Fethiye, Pamukkale, Alanya removed 10 Dec 2026), overview + things to do, with place meta", async () => {
   const { chunks } = (await chunkAll(DATA));
   const travel = chunks.filter((c) => c.file === "ALL-81-CITIES.md");
   const cities = new Set(travel.map((c) => c.meta.city).filter(Boolean));
-  assert.equal(cities.size, 81);
+  assert.equal(cities.size, 78);
   // The heritage list (24 places, user's list only) is one chunk with no single city.
   const heritage = travel.filter((c) => c.title.startsWith("Heritage Cities"));
   assert.equal(heritage.length, 1);

@@ -312,34 +312,6 @@ What to buy in Bodrum (shopping and craft ideas):
 
 Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here.
 
-## Pamukkale, Türkiye
-
-What to buy in Pamukkale (shopping and craft ideas):
-- Buldan woven textiles
-- Buldan towels
-- Denizli cotton goods
-- Handwoven carpets (regional)
-- Olive oil and soaps
-- Ceramics
-- Dried fruit
-- Turkish sweets
-
-Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here.
-
-## Fethiye, Türkiye
-
-What to buy in Fethiye (shopping and craft ideas):
-- Dastar woven cloth (nearby villages)
-- Handwoven kilims
-- Olive oil
-- Leather sandals
-- Turkish towels
-- Local honey
-- Ceramics
-- Dried figs
-
-Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here. Dastar is a regional woven cloth associated with villages around Fethiye. Treat it as a nearby-village craft, not necessarily a Fethiye-town product.
-
 ## Izmir, Türkiye
 
 What to buy in Izmir (shopping and craft ideas):
@@ -393,20 +365,6 @@ What to buy in Marmaris (shopping and craft ideas):
 - Ceramics
 - Dried herbs
 - Carpets (verify origin)
-
-Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here.
-
-## Alanya, Türkiye
-
-What to buy in Alanya (shopping and craft ideas):
-- Local bananas and produce
-- Silk scarves
-- Turkish towels
-- Leather goods
-- Olive oil
-- Ceramics
-- Regional carpets
-- Traditional sweets
 
 Where it comes from: Not confirmed by local buyers or makers yet: this is a shortlist of ideas, not proof the items are made here.
 

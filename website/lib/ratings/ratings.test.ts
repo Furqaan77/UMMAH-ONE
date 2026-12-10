@@ -10,7 +10,7 @@ import { adminToken, checkCookie, checkPassword, deny, ADMIN_COOKIE, SESSION_MS 
 import { detectPlaces, loadIndex } from "../rag/search";
 import { DEFAULT_INDEX_PATH } from "../rag/store";
 
-const CITIES = ["Konya", "Bodrum", "Fethiye", "Kuwait City"];
+const CITIES = ["Konya", "Bodrum", "Marmaris", "Kuwait City"];
 const ok = { deviceId: "abc123def456", city: "Konya", label: "enjoyable", visited: true };
 
 test("rate: a visitor rating is accepted", () => {
@@ -71,7 +71,7 @@ test("admin: no password set → 503; wrong password → 401; right cookie → o
 
 test("chat: box only for exactly one travel city", () => {
   assert.equal(ratableCity([{ kind: "city", value: "Konya" }], CITIES), "Konya");
-  assert.equal(ratableCity([{ kind: "city", value: "Bodrum" }, { kind: "city", value: "Fethiye" }], CITIES), null);
+  assert.equal(ratableCity([{ kind: "city", value: "Bodrum" }, { kind: "city", value: "Marmaris" }], CITIES), null);
   assert.equal(ratableCity([], CITIES), null);
   assert.equal(ratableCity([{ kind: "country", value: "Türkiye" }], CITIES), null);
   assert.equal(ratableCity([{ kind: "city", value: "Paris" }], CITIES), null);
@@ -90,12 +90,12 @@ test("chat: unrated cities are not labelled; approved labels are given to the mo
 
 const hasIndex = existsSync(DEFAULT_INDEX_PATH);
 
-test("real index: 81 travel cities; question detection", { skip: !hasIndex && "run npm run ingest first" }, () => {
+test("real index: 78 travel cities; question detection", { skip: !hasIndex && "run npm run ingest first" }, () => {
   const cities = travelCities();
-  assert.equal(cities.length, 81);
+  assert.equal(cities.length, 78);
   const names = loadIndex().names;
   assert.equal(ratableCity(detectPlaces("Tell me about Konya", names), cities), "Konya");
-  assert.equal(ratableCity(detectPlaces("Compare Bodrum and Fethiye", names), cities), null);
+  assert.equal(ratableCity(detectPlaces("Compare Bodrum and Marmaris", names), cities), null);
   assert.equal(ratableCity(detectPlaces("Which places are most enjoyable?", names), cities), null);
   assert.equal(ratableCity(detectPlaces("Tell me about Stone Town", names), cities), "Zanzibar City");
 });

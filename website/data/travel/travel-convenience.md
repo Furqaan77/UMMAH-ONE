@@ -549,56 +549,6 @@ Some scores in this list were updated by an Ummah One reviewer in December 2026 
 17. Gümbet Beach: 7.5/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
 18. Pedasa Ancient City: 7.3/10, fairly easy.
 
-## Pamukkale, Türkiye
-
-How easy it is to visit places in Pamukkale (ease-of-visit score out of 10, easiest first):
-
-1. Pamukkale Travertines: 8/10, easy.
-2. Hierapolis Ancient City: 7.8/10, fairly easy.
-3. Cleopatra Antique Pool: 7.7/10, fairly easy.
-4. Hierapolis Theatre: 7.6/10, fairly easy.
-5. Necropolis: 7.5/10, fairly easy.
-6. Plutonium: 7.4/10, fairly easy.
-7. Laodicea Ancient City: 7.3/10, fairly easy.
-8. Karahaynt red springs: 7.2/10, fairly easy.
-9. Tripolis Ancient City: 7/10, fairly easy.
-10. Buldan old town: 7/10, fairly easy.
-11. Denizli Cable Car: 6.6/10, needs planning.
-12. Denizli Atatürk Ethnography Museum: 6.6/10, needs planning.
-13. Banbann Plateau: 6.5/10, needs planning.
-14. Kaklnk Cave: 6.3/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-15. Pamukkale village: 6.3/10, needs planning.
-16. Honaz National Park: 6.1/10, needs planning.
-17. Sarayköy thermal springs: 6/10, needs planning.
-18. Aphrodisias day trip: 5.4/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-19. Colossae ruins: 5.3/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-20. Çardak Lake: 5.1/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-
-## Fethiye, Türkiye
-
-How easy it is to visit places in Fethiye (ease-of-visit score out of 10, easiest first):
-
-1. Ölüdeniz Blue Lagoon: 8.2/10, easy.
-2. Fethiye Old Town: 8/10, easy.
-3. Kayaköy Ghost Village: 7.9/10, fairly easy.
-4. Fethiye Marina: 7.7/10, fairly easy.
-5. Amyntas Rock Tombs: 7.6/10, fairly easy.
-6. Tlos Ancient City: 7.4/10, fairly easy.
-7. Belceknz Beach: 7.3/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-8. Butterfly Valley: 7.2/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-9. Letoon: 7/10, fairly easy.
-10. Xanthos: 6.9/10, needs planning.
-11. Kabak Bay: 6.8/10, needs planning.
-12. Saklnkent Gorge: 6.7/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-13. Faralya viewpoints: 6.7/10, needs planning.
-14. Patara Beach: 6.5/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-15. Patara ruins: 6.4/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-16. Babadan cable car: 6.3/10, needs planning.
-17. Katrancn Bay: 6.2/10, needs planning.
-18. Gemiler Island: 5.8/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-19. 12 Islands boat tour: 5.7/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-20. Çalnn Beach: 5.6/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
-
 ## Izmir, Türkiye
 
 How easy it is to visit places in Izmir (ease-of-visit score out of 10, easiest first):
@@ -698,31 +648,6 @@ How easy it is to visit places in Marmaris (ease-of-visit score out of 10, easie
 18. Datça day trip: 5.9/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
 19. Nimara Cave: 5.8/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
 20. Marmaris National Park: 5.8/10, hard or remote.
-
-## Alanya, Türkiye
-
-How easy it is to visit places in Alanya (ease-of-visit score out of 10, easiest first):
-
-1. Alanya Castle: 8.8/10, easy.
-2. Red Tower: 8.8/10, easy.
-3. Alanya Cable Car: 8.3/10, easy.
-4. Alanya Archaeological Museum: 8.3/10, easy.
-5. Dim River: 8/10, easy.
-6. Alanya Shipyard: 7.8/10, fairly easy.
-7. Damlatan Cave: 7.7/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-8. Alanya Harbour: 7.7/10, fairly easy.
-9. Cleopatra Beach: 7.6/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-10. Syedra Ancient City: 7.4/10, fairly easy.
-11. Dim Cave: 7.3/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-12. Alara Castle: 7.3/10, fairly easy.
-13. Alara Han: 7.2/10, fairly easy.
-14. Sapadere Canyon: 7.1/10, fairly easy. Needs its own transfer or extra time; check road, boat or trail conditions first.
-15. Mahmutlar coast: 7.1/10, fairly easy.
-16. Kleopatra Beach promenade: 6.9/10, needs planning.
-17. Sealanya: 6.9/10, needs planning.
-18. Gazipana Delik Deniz: 6.8/10, needs planning.
-19. Incekum Beach: 6.2/10, needs planning. Needs its own transfer or extra time; check road, boat or trail conditions first.
-20. Manavgat day trip: 5.9/10, hard or remote. Needs its own transfer or extra time; check road, boat or trail conditions first.
 
 ## Konya, Türkiye
 

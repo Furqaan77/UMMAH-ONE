@@ -108,16 +108,20 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   // Universities under each city (University Directory PDF, 2 Dec 2026). Khiva has none: a note instead of a list.
   assert.match(ov("Konya"), /## Universities\n\n- Selçuk University[\s\S]*## Vibe/);
   assert.match(ov("Khiva"), /## Universities\n\nThere is no major university in Khiva itself/);
-  assert.equal(cityGuides().filter((g) => g.universities.length).length, 78);
+  assert.equal(cityGuides().filter((g) => g.universities.length).length, 75);
   assert.match(ov("Jakarta"), /## Universities\n\n- Universitas Indonesia/);
+  // Masjids (10 Dec 2026): a section after Places to visit, only where the guide lists masjids.
+  assert.match(ov("Tangier"), /## Places to visit[\s\S]*## Masjids\n\n- Grand Masjid of Tangier[\s\S]*## Food/);
+  assert.match(ov("Marrakesh"), /Mosquée Aïcha/);
+  assert.doesNotMatch(ov("Dubai"), /## Masjids/);
   // University websites (Website Directory PDF, 4 Dec 2026): every university has a site or "to verify".
   assert.match(ov("Dubai"), /- American University in Dubai — website: aud\.edu\n/);
   assert.match(ov("Jakarta"), /BINUS University — website: binus\.ac\.id/);
   assert.match(ov("Tunis"), /Ez-Zitouna University — website: uz\.rnu\.tn/);
   assert.match(ov("Hurghada"), /Hurghada University \(developing public university\) — website: to verify/);
   const all = cityGuides().flatMap((g) => g.universities.map((u, i) => [u, g.uniSites[i]]));
-  assert.equal(all.length, 387);
-  assert.equal(all.filter(([, s]) => s).length, 382);
+  assert.equal(all.length, 383);
+  assert.equal(all.filter(([, s]) => s).length, 378);
   // Review meetings (Dec 2026): halal note under every Food section; Doha additions; two Dubai universities.
   assert.match(ov("Dubai"), /\*\*Halal note:\*\* We list halal options/);
   assert.match(ov("Doha"), /Crystal Walk on Gewan Island[\s\S]*Lusail International Circuit/);
@@ -135,6 +139,6 @@ test("chat route: place event only for one travel city", { skip: !hasIndex && "r
   const one = (await events(await ask("Tell me about Konya"))).filter((e) => e.type === "place");
   assert.equal(one.length, 1);
   assert.equal(one[0].city, "Konya");
-  assert.equal((await events(await ask("Compare Bodrum and Fethiye"))).filter((e) => e.type === "place").length, 0);
+  assert.equal((await events(await ask("Compare Bodrum and Marmaris"))).filter((e) => e.type === "place").length, 0);
   assert.equal((await events(await ask("Which places are most enjoyable?"))).filter((e) => e.type === "place").length, 0);
 });

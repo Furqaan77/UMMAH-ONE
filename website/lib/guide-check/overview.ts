@@ -6,7 +6,7 @@ import type { CityGuide } from "./content";
 // Under every Food section (review meeting, Dec 2026): we recommend, we don't certify.
 export const HALAL_NOTE = "**Halal note:** We list halal options as checked when we published them. Please confirm the menu and halal status with each restaurant before you order.";
 
-export const OVERVIEW_HEADINGS = ["Places to visit", "Food", "Shopping", "Universities", "Vibe"] as const;
+export const OVERVIEW_HEADINGS = ["Places to visit", "Masjids", "Food", "Shopping", "Universities", "Vibe"] as const;
 
 // Words that may surround a city name in a plain "tell me about X" question.
 const FILLER = /\b(please|pls|can|could|you|tell|me|more|about|what|whats|is|show|info|information|on|the|city|of|i|want|to|know|give|overview|guide)\b/g;
@@ -26,6 +26,8 @@ export function cityOverview(g: CityGuide): string {
   const parts: string[] = [];
   if (g.intro) parts.push(g.intro);
   if (g.things.length) parts.push(`## Places to visit\n\n${list(g.things)}`);
+  // Masjids (Bushra, 10 Dec 2026): only for cities with a "### Masjids in X" list.
+  if (g.masjids?.length) parts.push(`## Masjids\n\n${list(g.masjids)}`);
   if (g.food.length) parts.push([`## Food\n\n${list(g.food)}`, ...(g.foodNotes ?? []), HALAL_NOTE].join("\n\n"));
   if (g.buy.length) parts.push(`## Shopping\n\n${list(g.buy)}`);
   // Each university with its website (4 Dec 2026): the answer renderer turns "website: x" into a link.

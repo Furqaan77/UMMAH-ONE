@@ -8,7 +8,7 @@ export type EaseItem = { name: string; score: number; band: string };
 /** intro: first paragraph of the city text. food: "### Food in X" list; foodNotes: its "Where to eat" / "Tip" lines. vibe: the Calm / Character / Energy lines.
  * universities / uniNote: from data/education/universities.md (Bushra's University Directory PDF, 2 Dec 2026).
  * uniSites: each university's website, same order (University Website Directory PDF, 4 Dec 2026); "" when it is still to verify. */
-export type CityGuide = { city: string; country: string; things: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[]; universities: string[]; uniSites: string[]; uniNote: string };
+export type CityGuide = { city: string; country: string; things: string[]; masjids?: string[]; buy: string[]; ease: EaseItem[]; intro: string; food: string[]; foodNotes: string[]; vibe: string[]; universities: string[]; uniSites: string[]; uniNote: string };
 
 const DATA = () => path.join(process.cwd(), "data");
 const read = (rel: string) => readFileSync(path.join(DATA(), rel), "utf8").replace(/\r/g, "");
@@ -53,6 +53,8 @@ export function cityGuides(): CityGuide[] {
     // "### 20 Things to Do in X" (or "### Places to Visit in X", Dubai from 25 Nov 2026) sits inside the city section.
     const things = clean(subList(lines, /^### (20 Things to Do|Places to Visit)/));
     const food = clean(subList(lines, /^### Food in/));
+    // "### Masjids in X" (Bushra, 10 Dec 2026): only some cities have one so far.
+    const masjids = clean(subList(lines, /^### Masjids in/));
     // "**Where to eat:**" and "**Tip:**" lines under the food list (food guide, 26 Nov 2026). Warnings stay; haram dish sentences go.
     const foodNotes = subBlock(lines, /^### Food in/).filter((l) => /^\*\*(Where to eat|Tip):\*\*/.test(l)).map((l) => removeHaramItems(l).text.trim()).filter((l) => !/^\*\*[^*]+:\*\*$/.test(l));
     const vibe = lines.filter((l) => /^\*\*(Calm|Character|Energy):\*\*/.test(l)).map((l) => l.replace(/\*\*/g, "").trim());
@@ -73,7 +75,7 @@ export function cityGuides(): CityGuide[] {
     const uniNote = uniLines.filter((l) => !l.startsWith("- ") && !/^Universities in /.test(l)).join(" ");
     let e = parseEase(ease.get(city)?.lines ?? []);
     if (!e.length) e = (countryEase.get(country) ?? []).filter((it) => it.name.toLowerCase().includes(city.toLowerCase()));
-    cities.push({ city, country, things, intro, food, foodNotes, vibe, universities, uniSites, uniNote, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
+    cities.push({ city, country, things, masjids, intro, food, foodNotes, vibe, universities, uniSites, uniNote, buy: removeHaramItems(buy.map((b) => `- ${b}`).join("\n")).text.split("\n").filter(Boolean).map((b) => b.slice(2)), ease: e });
   }
   cache = { at: Date.now(), cities };
   return cities;
