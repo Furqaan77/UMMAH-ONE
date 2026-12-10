@@ -2012,7 +2012,7 @@ The food is a joy: slow-cooked tanjia, fragrant tagines, Friday couscous, harira
 
 1. Koutoubia Masjid: the 12th-century masjid with the city's most famous minaret. It reopened after repairs following the September 2023 earthquake.
 2. Ben Youssef Masjid: a historic masjid in the north of the medina, next to the Ben Youssef Madrasa.
-3. Mosquée Aïcha (Aisha Masjid): a new masjid in Marrakesh. Location and opening details to verify.
+3. Masjid Aicha: a new masjid in Marrakesh. Location and opening details to verify.
 
 ### Food in Marrakesh
 

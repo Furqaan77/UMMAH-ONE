@@ -6,6 +6,14 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 10 Dec 2026 (Windows PC)
 
+**Jeddah tips published; Masjid Aicha (Bushra: "jeddah is done", "use masjid aicha")**
+- All 51 Jeddah review items are approved. 10 tips added to `traveller-tips.md`: the 7 held back on 7 Dec (Al-Balad, Souq Al Alawi, Floating Mosque, King Fahd Fountain, Yacht Club, Red Sea Mall, Al Shallal) and 3 new ones (Al Tayebat, Silver Sands Beach, Durrat Al-Arus).
+- Reviewer scores applied, as decided on 7 Dec: Al Tayebat 8.2 → 8.8, Silver Sands 7.3 → 8.3 (both "easy"). Durrat Al-Arus stays 6.2 (the reviewer said it is fair for sightseeing; 8.0 was for a resort stay).
+- Not used: a tester note "Loved that place lives in the heart" (no tip in it).
+- Marrakesh: "Mosquée Aïcha (Aisha Masjid)" renamed to "Masjid Aicha".
+- Bushra: Hyderabad approvals stay as they are; ngrok setup unchanged.
+- Checks: tests 107/107, eval 99/99, 894 chunks.
+
 **Cities, masjids and screen changes (Bushra, 10 Dec 2026)**
 - **Removed Fethiye, Pamukkale and Alanya** from all chatbot data (Bushra: "remove these places from the chatbot"). 81 → 78 cities, 387 → 383 universities. Their eval questions, Arabic names and test uses were removed or replaced (Marmaris). The data file keeps its name `ALL-81-CITIES.md` (renaming would change chunk ids); its heading now says 78 Cities.
 - **Masjids:** new "### Masjids in X" lists for Marrakesh, Essaouira, Tangier and Koh Lanta. City overviews show a "Masjids" section after Places to visit, only where a list exists (`lib/guide-check/content.ts`, `overview.ts`).
