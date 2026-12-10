@@ -6,6 +6,11 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 10 Dec 2026 (Windows PC)
 
+**Terms page shortened (Bushra: "yes do it")**
+- `app/terms/page.tsx`: 9 sections → 4 (Information only; Halal food, universities and chatbot answers; Your ratings and comments; Our responsibility). Same points, fewer words. Still a draft for a lawyer to check before public launch.
+- Places list (Bushra: "make sure that country and cities don't look similar"): each country is now a solid green bar with white bold capitals that stays at the top while you scroll its cities; cities are indented, normal weight, with a small grey dot. Works in Arabic too (logical padding).
+- Fix: picking a city still ended at the bottom of the answer (Bushra's screenshot, Konya). Cause: the city overview arrives at once, so the one-time scroll to the top was undone when the answer finished. Now the question stays pinned under the header until the visitor scrolls, taps ↓ or asks again. Checked in headless Chrome (wide and phone; Konya, Bodrum, Tangier): the question sits at the top each time.
+
 **Jeddah tips published; Masjid Aicha (Bushra: "jeddah is done", "use masjid aicha")**
 - All 51 Jeddah review items are approved. 10 tips added to `traveller-tips.md`: the 7 held back on 7 Dec (Al-Balad, Souq Al Alawi, Floating Mosque, King Fahd Fountain, Yacht Club, Red Sea Mall, Al Shallal) and 3 new ones (Al Tayebat, Silver Sands Beach, Durrat Al-Arus).
 - Reviewer scores applied, as decided on 7 Dec: Al Tayebat 8.2 → 8.8, Silver Sands 7.3 → 8.3 (both "easy"). Durrat Al-Arus stays 6.2 (the reviewer said it is fair for sightseeing; 8.0 was for a resort stay).
