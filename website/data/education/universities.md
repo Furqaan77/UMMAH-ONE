@@ -1,6 +1,6 @@
 # Universities in the Ummah One cities
 
-Universities, colleges and specialist schools in or near each of our cities, from the Ummah One University Directory (December 2026). Each university has its official website (from the Ummah One University Website Directory, December 2026); "website: to verify" means no reliable address was found yet. This is a curated list, not a ranking. Check the campus, the programmes and the accreditation on the university's own website before you apply.
+Universities, colleges and specialist schools in or near each of our cities, from the Ummah One University Directory (December 2026). Each university has its official website (from the Ummah One University Website Directory, December 2026); a few have no website listed because no reliable address was found yet. This is a curated list, not a ranking. Check the campus, the programmes and the accreditation on the university's own website before you apply.
 
 ## Dubai, UAE
 
@@ -399,7 +399,7 @@ Universities in Sharm El Sheikh:
 ## Hurghada, Egypt
 
 Universities in Hurghada:
-- Hurghada University (developing public university) — website: to verify
+- Hurghada University (developing public university)
 
 ## Tunis, Tunisia
 
@@ -416,13 +416,13 @@ Universities in Tunis:
 ## Djerba, Tunisia
 
 Universities in Djerba:
-- Higher Institute of Technological Studies of Djerba (ISET Djerba; specialist) — website: to verify
+- Higher Institute of Technological Studies of Djerba (ISET Djerba; specialist)
 
 ## Sousse, Tunisia
 
 Universities in Sousse:
 - University of Sousse — website: uc.rnu.tn
-- Higher Institute of Applied Science and Technology of Sousse (constituent institute) — website: to verify
+- Higher Institute of Applied Science and Technology of Sousse (constituent institute)
 
 ## Algiers, Algeria
 
@@ -656,13 +656,13 @@ Universities in Kozhikode:
 - Indian Institute of Management Kozhikode — website: iimk.ac.in
 - National Institute of Technology Calicut — website: nitc.ac.in
 - University of Calicut (Tenhipalam, Malappuram district) — website: uoc.ac.in
-- Government Medical College Kozhikode — website: to verify
+- Government Medical College Kozhikode
 
 ## Lakshadweep, India
 
 Universities in Lakshadweep:
 - Government College of Arts and Science - Andrott — website: lakshadweep.gov.in
-- Government College of Education (regional teacher-training college; to verify: campus and current operation) — website: to verify
+- Government College of Education (regional teacher-training college; to verify: campus and current operation)
 
 ## Hyderabad, India
 

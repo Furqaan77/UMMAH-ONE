@@ -114,11 +114,12 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   assert.match(ov("Tangier"), /## Places to visit[\s\S]*## Masjids\n\n- Grand Masjid of Tangier[\s\S]*## Food/);
   assert.match(ov("Marrakesh"), /- Masjid Aicha: a new masjid/);
   assert.doesNotMatch(ov("Dubai"), /## Masjids/);
-  // University websites (Website Directory PDF, 4 Dec 2026): every university has a site or "to verify".
+  // University websites (Website Directory PDF, 4 Dec 2026). Without a site: the name only (10 Dec 2026).
   assert.match(ov("Dubai"), /- American University in Dubai — website: aud\.edu\n/);
   assert.match(ov("Jakarta"), /BINUS University — website: binus\.ac\.id/);
   assert.match(ov("Tunis"), /Ez-Zitouna University — website: uz\.rnu\.tn/);
-  assert.match(ov("Hurghada"), /Hurghada University \(developing public university\) — website: to verify/);
+  assert.match(ov("Hurghada"), /- Hurghada University \(developing public university\)\n/);
+  assert.doesNotMatch(ov("Hurghada"), /website: to verify/);
   const all = cityGuides().flatMap((g) => g.universities.map((u, i) => [u, g.uniSites[i]]));
   assert.equal(all.length, 383);
   assert.equal(all.filter(([, s]) => s).length, 378);
