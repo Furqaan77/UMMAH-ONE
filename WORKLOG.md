@@ -4,6 +4,20 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ---
 
+## 10 Dec 2026 (Windows PC)
+
+**Cities, masjids and screen changes (Bushra, 10 Dec 2026)**
+- **Removed Fethiye, Pamukkale and Alanya** from all chatbot data (Bushra: "remove these places from the chatbot"). 81 → 78 cities, 387 → 383 universities. Their eval questions, Arabic names and test uses were removed or replaced (Marmaris). The data file keeps its name `ALL-81-CITIES.md` (renaming would change chunk ids); its heading now says 78 Cities.
+- **Masjids:** new "### Masjids in X" lists for Marrakesh, Essaouira, Tangier and Koh Lanta. City overviews show a "Masjids" section after Places to visit, only where a list exists (`lib/guide-check/content.ts`, `overview.ts`).
+  - Marrakesh: Mosquée Aïcha was named by Bushra as a new masjid. Found online only on a hotel-booking page: location to verify.
+  - Koh Lanta sources are thin (travel listings): marked to verify. Tangier's Mohammed V Masjid date (1983) conflicts with one source (1969): to verify.
+- **Baku:** the Heydar Aliyev Center item now starts with "Zaha Hadid…" to catch attention.
+- **Places list:** country names are green (#1a7f37) and bold, so they stand out from cities.
+- **Terms note:** shortened to "Information only. Check before you go." and shown as a highlighted pill like "Help check the guide". The terms page itself is unchanged.
+- **Scrolling:** picking a city or university shows the top of the answer (the question under the header) and stays there while the answer arrives, instead of following it to the end. The ↓ button still jumps to the end.
+- Checks: `npm test` 107/107, `npm run eval` 99/99 (2 questions about removed cities dropped), 892 chunks.
+- Also: the PC had restarted; the dev server and ngrok were started again. A tester raised security concerns about running through ngrok at home; plan is to run the tunnel only for tests and demos, and move to a cloud host before launch.
+
 ## 7 Dec 2026 (Windows PC)
 
 **Fix: read aloud silent on phones (Bushra: "why am I not able to hear in mobile read aloud")**

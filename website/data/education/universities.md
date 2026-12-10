@@ -220,16 +220,6 @@ Universities in Antalya:
 Universities in Bodrum:
 - Muğla Sıtkı Koçman University - Bodrum Faculty of Fine Arts and local educational units (branch facilities) — website: mu.edu.tr
 
-## Pamukkale, Türkiye
-
-Universities in Pamukkale:
-- Pamukkale University (Denizli) — website: pau.edu.tr
-
-## Fethiye, Türkiye
-
-Universities in Fethiye:
-- Muğla Sıtkı Koçman University - Fethiye Faculty of Business and local academic units — website: mu.edu.tr
-
 ## Izmir, Türkiye
 
 Universities in Izmir:
@@ -258,12 +248,6 @@ Universities in Bursa:
 
 Universities in Marmaris:
 - Muğla Sıtkı Koçman University - Marmaris Tourism Vocational School (specialist college) — website: mu.edu.tr
-
-## Alanya, Türkiye
-
-Universities in Alanya:
-- Alanya Alaaddin Keykubat University — website: alanya.edu.tr
-- Alanya University — website: alanyauniversity.edu.tr
 
 ## Konya, Türkiye
 

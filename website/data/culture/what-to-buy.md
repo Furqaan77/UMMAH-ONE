@@ -129,16 +129,6 @@ Where to buy: Avanos *(to verify)*.
 What to buy in Bodrum: Spices, textiles; boutique shopping.
 Where to buy: Weekly bazaar in Bodrum town, Yalıkavak Marina.
 
-## Pamukkale, Türkiye
-
-What to buy in Pamukkale: Handwoven cotton textiles.
-Where to buy: Buldan (weaving town).
-
-## Fethiye, Türkiye
-
-What to buy in Fethiye: Spices, textiles, village honey.
-Where to buy: Tuesday market, Paspatur bazaar.
-
 ## Izmir, Türkiye
 
 What to buy in Izmir: General bazaar shopping.
@@ -368,11 +358,6 @@ Where to buy: Spice farms, Darajani Market.
 
 What to buy in Antalya: crafts: handwoven carpets and kilims; copperware (coppersmiths' street beside the Old Bazaar); hand-painted ceramics; nazar (evil-eye) beads; leather goods; silver jewellery; textiles: scarves, throws, peshtemal (cotton hammam towels); food: loose Turkish delight (lokum); spices — sumac, saffron, pul biber; dried figs and apricots; Turkish tea; citrus jams and candied citrus; care: olive-oil soap and cosmetics.
 Where to buy: Kaleiçi Old Town and the Antalya Old Bazaar; Tek Kapılı Han and İki Kapılı Han (carpets, leather); weekly neighbourhood markets in Konyaaltı and Lara.
-
-## Alanya, Türkiye
-
-What to buy in Alanya: crafts: locally woven Alanya silk (scarves, shawls); peshtemal; madder-dyed carpets; gourd (pumpkin) lamps and candle holders; mosaic lamps; handmade ceramics and tiles; handmade jewellery; food: village jams (including aubergine and watermelon); Turkish delight; pomegranate-flower tea and apple tea; Anatolian spices; Alanya bananas (to verify).
-Where to buy: The Bedesten in the castle area; the municipality's art streets (İskele, Damlataş, Mahmutlar, Oba Sanat Sokağı) and Kale Sanat Tezgâhları; Alanya Bazaar; weekly markets — Friday in the centre, Tuesday in Tosmur (days to verify).
 
 ## Budva, Montenegro
 

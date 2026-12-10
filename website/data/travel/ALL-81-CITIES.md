@@ -1,4 +1,4 @@
-# One Ummah City Guides — 81 Cities
+# One Ummah City Guides — 78 Cities
 
 # Middle East and Gulf — UAE and Saudi Arabia
 
@@ -913,7 +913,7 @@ Azerbaijani food is generous and fragrant. Try shah plov baked in a crisp lavash
 2. Climb the Maiden Tower for views over the Old City and the Caspian.
 3. Explore the Palace of the Shirvanshahs, a 15th-century royal complex with its own masjid and bathhouse.
 4. Dine in a historic caravanserai in the Old City, such as Multani or Bukhara.
-5. Admire the flowing white curves of the Heydar Aliyev Center.
+5. Zaha Hadid, the world-famous architect, designed the Heydar Aliyev Center (opened 2012): admire its flowing white curves, with almost no straight lines.
 6. Ride the funicular up to Highland Park for the city's best panorama.
 7. Watch the Flame Towers glow and flicker with LED fire after dark.
 8. Stroll the long seaside promenade of Baku Boulevard at sunset.
@@ -1217,114 +1217,6 @@ The food is Aegean through and through: olive oil-soaked vegetables, wild herbs,
 
 ---
 
-## Pamukkale, Türkiye
-
-**Halal food and Islamic culture:** Halal food is standard here, and Islamic culture is part of everyday village life, with masjids in Pamukkale village and nearby Denizli.
-
-**Calm:** Tranquility & Peace 7/10 · Healing 9/10
-
-**Character:** Traditional 5/10 · Historic & Vintage 9/10 · Cultural 5/10 · Modern 2/10
-
-**Energy:** Busy & Loud 3/10 · Too Much Tourism 8/10
-
-Pamukkale—"cotton castle" in Turkish—is one of nature's strangest and most beautiful creations. Mineral-rich hot springs have spilled down the hillside for thousands of years, leaving brilliant white travertine terraces filled with pale blue pools. Above them sits Hierapolis, a Roman spa city whose theatre, tombs, and colonnaded streets still crown the ridge.
-
-Pamukkale village itself is small, quiet, and simple—a handful of guesthouses, family-run restaurants, and fields at the foot of the terraces. Most visitors come on a rushed day trip, but staying overnight lets you see the terraces glow at sunset when the crowds have gone. It is very affordable, far cheaper than Istanbul or the coastal resorts. Summer is hot and the white rock is dazzling, so arrive early.
-
-Food is honest and homely: gözleme, village breakfasts, and in nearby Denizli, its famous oven-cooked Denizli kebabı.
-
-### 20 Things to Do in Pamukkale
-
-1. Walk barefoot across the white travertine terraces and dip your feet in the warm pools.
-2. Explore the ruins of Hierapolis, the ancient spa city above the terraces.
-3. Swim among submerged Roman columns in the Antique Pool (Cleopatra's Pool).
-4. Climb to the top rows of the restored Hierapolis Theatre.
-5. Walk down Frontinus Street and through the Domitian Gate.
-6. Wander the vast Necropolis, one of the largest ancient cemeteries in Anatolia.
-7. Hike up to the Martyrium of St Philip on the hillside.
-8. Visit the Hierapolis Archaeology Museum, housed in the old Roman baths.
-9. Watch the sunset turn the terraces gold and pink.
-10. Paraglide over the travertines for a bird's-eye view.
-11. Take an early-morning hot air balloon flight over the terraces.
-12. Rent a pedal boat on the small lake in Pamukkale Natural Park at the foot of the terraces.
-13. Soak in the iron-rich red springs of nearby Karahayıt.
-14. Take a day trip to Laodicea, one of the Seven Churches of Asia Minor.
-15. Take a day trip to Aphrodisias, a UNESCO-listed city famous for its marble sculpture.
-16. Visit Kaklık Cave, a travertine-lined cave sometimes called "underground Pamukkale."
-17. Take a longer day trip to Lake Salda, with its white shores and turquoise water.
-18. Browse handwoven cotton textiles in the weaving town of Buldan.
-19. Try Denizli kebabı, slow-cooked lamb served on thin bread, in nearby Denizli.
-20. Eat freshly made gözleme and drink cold ayran at a family restaurant in the village.
-
-### Food in Pamukkale
-
-1. Denizli tandır kebab — pit-roasted lamb, famous across Türkiye.
-2. Keşkek — ceremonial wheat-and-meat paste, UNESCO-listed heritage.
-3. Çöp şiş — tiny grilled skewers from the region's barbecue houses.
-4. Bazlama — fluffy village flatbread with butter and cheese.
-5. Village breakfast — farmhouse spreads in the valleys around the travertines.
-6. Also try: Denizli kebabı; local grapes; tahini pide.
-
-**Where to eat:** Kebapçı Enver (Denizli) (Denizli lamb kebab); Denizli Bayramyeri kebab shops (lamb); village breakfast kitchens (breads). Check the dish, opening times and halal status before you go.
-
-**Tip:** Go into Denizli for kebab rather than relying on travertine tourist menus.
-
----
-
-## Fethiye, Türkiye
-
-**Halal food and Islamic culture:** Halal food is standard and easy to find, and Fethiye's town masjids keep the rhythm of prayer alongside the harbour.
-
-**Calm:** Tranquility & Peace 8/10 · Healing 8/10
-
-**Character:** Traditional 5/10 · Historic & Vintage 6/10 · Cultural 5/10 · Modern 4/10
-
-**Energy:** Busy & Loud 5/10 · Too Much Tourism 7/10
-
-Fethiye is where the mountains meet the sea in perfect harmony. Pine-covered slopes run straight down to sheltered bays, Lycian rock tombs are carved into the cliffs above town, and the harbour is lined with boats waiting to take you island-hopping. It is outdoorsy and adventurous, yet still a real working town with a lively market and local life.
-
-The pace is easy, with days spent swimming, hiking, and boating. Fethiye offers excellent value—cheaper than Bodrum and generally more affordable than Antalya's big resorts, especially if you eat where locals do. Peak summer is hot and crowded around Ölüdeniz; May, June, September, and October are glorious.
-
-The signature food experience is the fish market: choose your catch at the central stalls, then have it grilled at one of the surrounding restaurants with salads and mezes. Gözleme, fresh herbs, and village honey round it out.
-
-### 20 Things to Do in Fethiye
-
-1. Swim in the calm, turquoise Blue Lagoon at Ölüdeniz.
-2. Paraglide from Babadağ mountain and land on the beach at Ölüdeniz.
-3. Ride the Babadağ cable car for staggering views over the coast.
-4. Take a boat to Butterfly Valley, a secluded beach beneath steep cliffs.
-5. Explore Kayaköy, an abandoned stone village on the hillside.
-6. Climb up to the Tomb of Amyntas, a Lycian temple tomb carved into the rock.
-7. Join a Twelve Islands boat tour around the Gulf of Fethiye.
-8. Choose your fish at the Fethiye fish market and have it cooked at a neighbouring restaurant.
-9. Shop for spices, fruit, and textiles at the big Tuesday market.
-10. Hike a section of the Lycian Way, one of the world's great long-distance trails.
-11. Wade through the icy waters of Saklıkent Gorge.
-12. Visit Gemiler Island and its Byzantine church ruins.
-13. Take a day trip to the UNESCO-listed ruins of Xanthos and Letoon.
-14. Walk the vast, wild sands of Patara Beach.
-15. Explore the hilltop ruins of ancient Tlos.
-16. Escape to Kabak Bay, a remote valley beach reached by a steep path.
-17. Watch the sunset from Çalış Beach.
-18. Browse the old Paspatur bazaar quarter in the town centre.
-19. Sail the green, sheltered bays around Göcek.
-20. Embark on a multi-day "Blue Voyage" gulet cruise along the Lycian coast.
-
-### Food in Fethiye
-
-1. Fish market dinner — pick your fish, the surrounding restaurants grill it.
-2. Grilled calamari — Fethiye's kalamar is famous.
-3. Pide — canoe-shaped Turkish pizza from wood ovens.
-4. Gözleme — made by village women at roadside stands.
-5. Fresh mezes — olive-oil vegetables and yoghurt dips of the Lycian coast.
-6. Also try: Çıntar mushrooms (seasonal); stuffed squash blossoms; tahini pide.
-
-**Where to eat:** Fethiye Fish Market (select fish and cooking restaurant); Mozaik Bahçe (southeastern Turkish plates); village gözleme stalls (flatbread). Check the dish, opening times and halal status before you go.
-
-**Tip:** Agree fish price and separate cooking charge; market is more interesting than international resort meals.
-
----
-
 ## Izmir, Türkiye
 
 **Halal food and Islamic culture:** Halal food is standard, and Islamic culture lives on in the Kemeraltı bazaar, home to the Ottoman-era Hisar Masjid.
@@ -1540,60 +1432,6 @@ Fresh seafood, grilled meats, and Aegean olive oil dishes fill the menus, but th
 **Where to eat:** Marmaris covered bazaar and local lokantas (köfte, pide); local honey producers (pine honey); waterfront fish kitchens (fish). Check the dish, opening times and halal status before you go.
 
 **Tip:** Buy honey from traceable producers; marina meals are often about location rather than local food.
-
----
-
-## Alanya, Türkiye
-
-**Halal food and Islamic culture:** Halal food is standard, and Islamic culture spans Seljuk and Ottoman history, including the Süleymaniye Masjid inside Alanya Castle.
-
-**Calm:** Tranquility & Peace 5/10 · Healing 6/10
-
-**Character:** Traditional 4/10 · Historic & Vintage 6/10 · Cultural 5/10 · Modern 6/10
-
-**Energy:** Busy & Loud 8/10 · Too Much Tourism 8/10
-
-Alanya is a sun-soaked resort town crowned by a mighty Seljuk fortress. A rocky peninsula juts into the sea, its castle walls snaking up the hillside, while sandy beaches stretch out on both sides beneath the Taurus Mountains. It is bright, cheerful, and built for long, warm days by the water.
-
-The atmosphere is relaxed and family-friendly, with a large international community and plenty of activity in summer. Alanya is one of the most affordable resort towns on the Turkish coast—cheaper than Antalya city and far cheaper than Bodrum—with good-value hotels and restaurants. The season is long, with swimmable seas from April to November, and winters are mild.
-
-Alanya's Seljuk heritage gives it real depth: the Red Tower and the medieval shipyard are rare survivals. The food is simple Mediterranean fare—grilled fish, gözleme, köfte—and the town is famous for its small, sweet locally grown bananas.
-
-### 20 Things to Do in Alanya
-
-1. Explore Alanya Castle and walk its walls high above the sea.
-2. Visit the Süleymaniye Masjid inside the castle grounds.
-3. Ride the Alanya cable car from Damlataş up to the castle.
-4. Climb the Red Tower (Kızıl Kule), the octagonal Seljuk tower guarding the harbour.
-5. See the Tersane, the 13th-century Seljuk shipyard carved into the rocks.
-6. Swim at Cleopatra Beach, Alanya's most famous stretch of sand.
-7. Relax on Keykubat Beach on the eastern side of town.
-8. Step inside Damlataş Cave, known for its humid, mineral-rich air.
-9. Take a boat trip around the peninsula to the Pirates' Cave, Lovers' Cave, and Phosphorus Cave.
-10. Paraglide from the castle hill and land on the beach.
-11. Visit the Alanya Archaeological Museum.
-12. Explore the stalactites of Dim Cave in the hills above town.
-13. Eat trout on wooden platforms over the cool waters of the Dim River.
-14. Hike through the narrow Sapadere Canyon in the Taurus foothills.
-15. Visit Alara Han, a beautifully restored Seljuk caravanserai.
-16. Take a jeep safari up into the cool Taurus Mountain highland villages.
-17. Go scuba diving among the reefs and caves along the coast.
-18. Take a day trip to the Manavgat Waterfall and its local market.
-19. Stroll the harbour in the evening as the castle lights up.
-20. Taste Alanya's small, sweet local bananas from a roadside stall.
-
-### Food in Alanya
-
-1. Grilled fish — straight off the harbour boats.
-2. Gözleme — cheese-and-potato flatbreads of the Taurus villages.
-3. Alanya köfte — local grilled meatballs with mountain herbs.
-4. Fresh pomegranate and orange juice — from the region's orchards.
-5. Baklava — pistachio layers at the harbour patisseries.
-6. Also try: Gülüklü soup (chicken and meatball soup); Alanya bohçası; avocado and tropical fruit.
-
-**Where to eat:** Alanya municipal markets (fruit); local ev yemekleri kitchens (gülüklü soup by request); local gözleme stalls (flatbread). Check the dish, opening times and halal status before you go.
-
-**Tip:** Ask for gülüklü soup rather than generic resort food; local specialties can require advance notice.
 
 ---
 
@@ -2170,6 +2008,12 @@ The food is a joy: slow-cooked tanjia, fragrant tagines, Friday couscous, harira
 19. Take a day trip to the Ouzoud Waterfalls, Morocco's highest falls, home to wild Barbary macaques.
 20. Join a cooking class to learn tagine, Moroccan salads, and fresh khobz bread from local cooks.
 
+### Masjids in Marrakesh
+
+1. Koutoubia Masjid: the 12th-century masjid with the city's most famous minaret. It reopened after repairs following the September 2023 earthquake.
+2. Ben Youssef Masjid: a historic masjid in the north of the medina, next to the Ben Youssef Madrasa.
+3. Mosquée Aïcha (Aisha Masjid): a new masjid in Marrakesh. Location and opening details to verify.
+
 ### Food in Marrakesh
 
 1. Lamb tagine — slow-cooked with apricots and almonds under the conical lid.
@@ -2224,6 +2068,11 @@ Seafood rules here. Pick sardines, sea bream, and calamari straight from the har
 19. Take a day trip to Imsouane, a tiny fishing village famous for its long, gentle surf waves.
 20. Join a cooking class to learn tagine, Moroccan salads, and the art of mint tea.
 
+### Masjids in Essaouira
+
+1. Ben Youssef Masjid (Sidi Youssef Ben Ali): the largest masjid in Essaouira, in the southeast of the medina, with a tall minaret (to verify).
+2. Kasbah Masjid: in the old kasbah quarter, named by UNESCO as one of the medina's notable masjids.
+
 ### Food in Essaouira
 
 1. Grilled sardines — port-side, charcoal-fresh, unforgettable.
@@ -2277,6 +2126,12 @@ Food here blends Moroccan and Mediterranean: hearty bissara for breakfast, fried
 18. Take a day trip to Chefchaouen, the famous blue-washed town in the Rif Mountains.
 19. Take a day trip to Asilah, a whitewashed seaside town known for its murals and ramparts.
 20. Explore the UNESCO-listed medina of Tetouan, with its distinctly Andalusian character.
+
+### Masjids in Tangier
+
+1. Grand Masjid of Tangier: the historic Friday masjid of the medina near the Petit Socco, with white walls and green tilework. Rebuilt under Sultan Moulay Ismail.
+2. Kasbah Masjid: the main masjid of the kasbah (citadel), built in the late 17th century under Sultan Moulay Ismail.
+3. Mohammed V Masjid: a large modern masjid funded by Kuwait (the square in front is Place du Koweït), with the tallest minaret in Tangier. Completed in 1983 (to verify).
 
 ### Food in Tangier
 
@@ -4109,6 +3964,12 @@ It is noticeably cheaper than Phuket or Phi Phi, with beach bungalows and family
 18. Browse the stalls and seafood restaurants of Saladan, the island's main village.
 19. Eat a fragrant massaman curry and fresh grilled fish at a halal beachfront restaurant.
 20. Start the day with roti and sweet tea from a local Muslim stall.
+
+### Masjids in Koh Lanta
+
+1. Saladan Central Masjid: one of the larger masjids on the island, in Saladan, the main village near the pier (to verify).
+2. Ban Loh Ba Ra Masjid: a village masjid in Saladan subdistrict (to verify).
+3. Koh Lanta has a large Muslim community, with a masjid in most villages. Ask locally for the nearest one and Jumu'ah times.
 
 ### Food in Koh Lanta
 

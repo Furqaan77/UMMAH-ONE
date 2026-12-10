@@ -114,6 +114,8 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     if (opening && window.matchMedia("(max-width: 999px)").matches) requestAnimationFrame(() => scrollRef.current?.scrollTo({ top: 0, behavior: "smooth" }));
   };
   const pick = (prompt: string) => {
+    if (streaming) return;
+    pinTopRef.current = "next";
     send(prompt);
     // Phones: close the list so the answer is in view. Wide screens keep it open.
     if (window.matchMedia("(max-width: 999px)").matches) setListOpen(null);
@@ -133,6 +135,8 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const abortRef = useRef<AbortController | null>(null);
+  // A city or university picked from the list: show the top of its answer instead of following it down (Bushra, 10 Dec 2026).
+  const pinTopRef = useRef<"next" | { id: string; done: boolean } | null>(null);
   const recRef = useRef<SpeechRec | null>(null);
 
   const uiLang: Lang = langSetting === "auto" ? browserLang : langSetting;
@@ -199,6 +203,17 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   };
 
   useEffect(() => {
+    const pin = pinTopRef.current;
+    if (pin && pin !== "next") {
+      // Scroll once so the question sits at the top, under the header; then stay there while the answer streams.
+      const box = scrollRef.current;
+      const row = box?.querySelector<HTMLElement>(`[data-mid="${pin.id}"]`);
+      if (!pin.done && box && row) {
+        pin.done = true;
+        box.scrollTo({ top: box.scrollTop + row.getBoundingClientRect().top - box.getBoundingClientRect().top - 84, behavior: "smooth" });
+      }
+      return;
+    }
     if (atBottom) scrollToBottom(false);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [messages]);
@@ -206,7 +221,8 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   const onScroll = () => {
     const el = scrollRef.current;
     if (!el) return;
-    setAtBottom(el.scrollHeight - el.scrollTop - el.clientHeight < 80);
+    // While a picked place's answer is pinned at the top, don't start following it down.
+    if (!pinTopRef.current) setAtBottom(el.scrollHeight - el.scrollTop - el.clientHeight < 80);
     if (menu?.kind === "more") setMenu(null);
   };
 
@@ -288,7 +304,9 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     const aId = uid();
     updateChat(chatId, (c) => ({ ...c, messages: [...history, { id: aId, role: "assistant", content: "", at: Date.now() }] }));
     setStreaming(true);
-    setAtBottom(true);
+    const asked = history[history.length - 1];
+    pinTopRef.current = pinTopRef.current === "next" && asked?.role === "user" ? { id: asked.id, done: false } : null;
+    setAtBottom(!pinTopRef.current);
     const ctrl = new AbortController();
     abortRef.current = ctrl;
     let full = "";
@@ -348,6 +366,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
       failed = true;
       if ((e as Error).name !== "AbortError") patchMsg(chatId, aId, (m) => ({ ...m, error: true, content: t.genericError }));
     } finally {
+      pinTopRef.current = null;
       setStreaming(false);
       abortRef.current = null;
       if (opts.speakAfter && !failed && full) speak(aId, full);
@@ -672,7 +691,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
 
           {messages.map((m) =>
             m.role === "user" ? (
-              <div key={m.id} className="user-row">
+              <div key={m.id} className="user-row" data-mid={m.id}>
                 <div className="user-bubble" dir="auto">
                   {m.image && m.image !== "attached" && <img className="user-img" src={m.image} alt="" />}
                   {m.content}

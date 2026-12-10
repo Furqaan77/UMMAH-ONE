@@ -1,6 +1,6 @@
 # Art and Culture — culture, art, music, clothes, fashion, markets and handicrafts
 
-Ummah One's art and culture guide for all 81 cities: culture, art and music; clothes, fashion and markets; and handicraft places (carpets, calligraphy, crafts, perfume). Source: Ummah One Art and Culture Guide 2026 and Ummah One team lists, November 2026. Venues, market days and workshops change: confirm locally before travelling.
+Ummah One's art and culture guide for all 78 cities: culture, art and music; clothes, fashion and markets; and handicraft places (carpets, calligraphy, crafts, perfume). Source: Ummah One Art and Culture Guide 2026 and Ummah One team lists, November 2026. Venues, market days and workshops change: confirm locally before travelling.
 
 ## Culture art and music — 13 cities
 
@@ -230,22 +230,6 @@ Art and culture in Bodrum:
 - Clothes, fashion and markets: Bodrum Tuesday clothing market; Yalıkavak market; Turgutreis market.
 - Handicraft places: Bodrum bazaar and shops between Iskele Square and the old harbour for Milas cloth, embroidery, leather goods, silver jewellery and decorative items.
 
-## Pamukkale, Türkiye
-
-Art and culture in Pamukkale:
-
-- Culture, art and music: Hierapolis Archaeology Museum.
-- Clothes, fashion and markets: Buldan town textile shops and local markets (day trip from Pamukkale).
-- Handicraft places: Buldan's traditional textile shops and workshops for handwoven cotton towels, scarves and fabrics.
-
-## Fethiye, Türkiye
-
-Art and culture in Fethiye:
-
-- Culture, art and music: Fethiye Museum; Lycian heritage and local cultural events.
-- Clothes, fashion and markets: Fethiye Tuesday Market; Paspatur Old Town Bazaar.
-- Handicraft places: Paspatur shops and Fethiye market stalls for carpets, kilims, textiles and local handmade souvenirs; check workshops before visiting.
-
 ## Izmir, Türkiye
 
 Art and culture in Izmir:
@@ -277,14 +261,6 @@ Art and culture in Marmaris:
 - Culture, art and music: Marmaris Castle Museum.
 - Clothes, fashion and markets: Marmaris Grand Bazaar; Thursday market; shops around the marina.
 - Handicraft places: Grand Bazaar and the weekly market for leather goods, textiles and souvenirs; check individual makers for handmade work.
-
-## Alanya, Türkiye
-
-Art and culture in Alanya:
-
-- Culture, art and music: Alanya Archaeological Museum.
-- Clothes, fashion and markets: Alanya Bazaar; Cuma Pazarı (Friday market); shops in the harbour and Kaleiçi area.
-- Handicraft places: Alanya Municipality's art streets (İskele Sanat Sokağı, Damlataş Sanat Sokağı, Mahmutlar Sanat Sokağı, Oba Sanat Sokağı) and Kale Sanat Tezgâhları for local handmade products, jewellery and crafts.
 
 ## Konya, Türkiye
 

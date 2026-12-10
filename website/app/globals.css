@@ -124,7 +124,8 @@ img { max-width: 100%; }
 .cities-btn .chev { transition: transform .2s; }
 .cities-btn.on .chev { transform: rotate(180deg); }
 .cities-list { margin-top: 10px; max-height: 55vh; overflow-y: auto; background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); padding: 6px 8px 10px; }
-.cities-country { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; padding: 12px 10px 4px; }
+/* Country names in green and bold, so they stand out from the cities (Bushra, 10 Dec 2026). */
+.cities-country { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #1a7f37; font-weight: 800; padding: 12px 10px 4px; }
 .cities-item { display: block; width: 100%; text-align: start; padding: 8px 12px; border-radius: 999px; font-size: 15px; color: var(--text); }
 .cities-item:hover:not(:disabled) { background: var(--soft); }
 .cities-item:disabled { opacity: .5; }
@@ -212,8 +213,9 @@ html[dir="rtl"] .sources { padding: 14px 38px 14px 18px; }
 .answer h3 { font-size: 20px; margin: 4px 0 10px; }
 .answer strong { font-weight: 700; }
 .answer a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
-.terms-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
-.terms-note a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
+/* Short terms note, highlighted like the "Help check the guide" link (Bushra, 10 Dec 2026). */
+.terms-note { display: inline-block; margin: 0; padding: 8px 16px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 14px; font-weight: 600; }
+.terms-note a { color: var(--accent-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 .answer.error { color: var(--danger); }
 .caret { display: inline-block; width: 9px; height: 1.1em; vertical-align: -3px; background: var(--text); border-radius: 3px; animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
