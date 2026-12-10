@@ -120,13 +120,13 @@ Some scores in this list were updated by an Ummah One reviewer in December 2026 
 9. Historic Naseef House: 9/10, very easy. Inside Al-Balad; walking on old-town paving required.
 10. Fakieh Aquarium: 8.9/10, easy. Corniche-side venue with straightforward road access.
 11. Hayy Jameel: 8.8/10, easy. Cultural venue in north Jeddah; easiest by taxi.
-12. King Fahd Fountain viewpoint: 8.7/10, easy. Accessible waterfront viewing areas; visibility varies.
-13. TeamLab Borderless Jeddah: 8.7/10, easy. Check current operating status and ticketing; road access is straightforward.
-14. Jeddah Regional Museum: 8.5/10, easy. Check opening status; easiest by car/taxi.
-15. Al Tayebat International City: 8.2/10, easy. Taxi-accessible museum complex; verify opening schedule.
-16. Al Shallal Theme Park: 8/10, easy. Road-accessible family attraction; substantial walking.
-17. Obhur waterfront: 7.8/10, fairly easy. Northern coastal district; car or taxi is needed.
-18. Silver Sands Beach: 7.3/10, fairly easy. Private beach access and booking rules can apply.
+12. Al Tayebat International City: 8.8/10, easy. Taxi-accessible museum complex; verify opening schedule.
+13. King Fahd Fountain viewpoint: 8.7/10, easy. Accessible waterfront viewing areas; visibility varies.
+14. TeamLab Borderless Jeddah: 8.7/10, easy. Check current operating status and ticketing; road access is straightforward.
+15. Jeddah Regional Museum: 8.5/10, easy. Check opening status; easiest by car/taxi.
+16. Silver Sands Beach: 8.3/10, easy. Private beach access and booking rules can apply.
+17. Al Shallal Theme Park: 8/10, easy. Road-accessible family attraction; substantial walking.
+18. Obhur waterfront: 7.8/10, fairly easy. Northern coastal district; car or taxi is needed.
 19. Durrat Al-Arus: 6.2/10, needs planning. Resort area well outside central Jeddah; car transfer needed.
 
 ## Riyadh, Saudi Arabia

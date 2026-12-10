@@ -112,7 +112,7 @@ test("chat route: \"Tell me about Dubai\" gets the folded city overview from the
   assert.match(ov("Jakarta"), /## Universities\n\n- Universitas Indonesia/);
   // Masjids (10 Dec 2026): a section after Places to visit, only where the guide lists masjids.
   assert.match(ov("Tangier"), /## Places to visit[\s\S]*## Masjids\n\n- Grand Masjid of Tangier[\s\S]*## Food/);
-  assert.match(ov("Marrakesh"), /Mosquée Aïcha/);
+  assert.match(ov("Marrakesh"), /- Masjid Aicha: a new masjid/);
   assert.doesNotMatch(ov("Dubai"), /## Masjids/);
   // University websites (Website Directory PDF, 4 Dec 2026): every university has a site or "to verify".
   assert.match(ov("Dubai"), /- American University in Dubai — website: aud\.edu\n/);

@@ -55,6 +55,16 @@ Tips written by travellers who visited these cities, in the "Help check the guid
 ## Jeddah, Saudi Arabia
 
 - A traveller described Jeddah, the "Bride of the Red Sea", as one of Saudi Arabia's most beautiful and culturally mixed cities: Saudi traditions, Islamic heritage, international cultures and seaside attractions together. For centuries it has been the gateway for pilgrims travelling to Makkah and a Red Sea trading port linking Asia, Africa and the Middle East. Its historic centre, Al-Balad, became a UNESCO World Heritage Site in 2014.
+- Al-Balad Historic District: a must-visit. Allow 3–4 hours and go from late afternoon into the evening. Some old buildings are closed to visitors, and walking is hard in the summer heat.
+- Souq Al Alawi, inside Al-Balad: look for oud, bakhoor and Arabian perfumes, spices, dates, Saudi coffee, traditional clothing and textiles, and the coral-stone houses with wooden balconies. Try Hijazi snacks and sweets in the lanes around it. Allow 1–2 hours in the late afternoon or evening. The lanes get crowded and hot.
+- Floating Mosque (Al Rahma Mosque): best at Maghrib, ideally at high tide. Allow 30–45 minutes. Highly recommended for Muslim travellers.
+- King Fahd Fountain: free to watch from the coast. Go after sunset, when it is running, and allow 20–30 minutes. How well you can see it depends on the weather.
+- Jeddah Yacht Club & Marina: a waterfront for sunset and the evening. Allow 1–2 hours, plus time for a meal. The restaurants are expensive, and there is little culture to see.
+- Red Sea Mall: shops, restaurants, cinemas and bowling. Allow 2–3 hours. It is optional: you can find similar malls in many countries.
+- Al Shallal Theme Park: a roller coaster, the Star Flyer over the Red Sea, an ice rink, bumper cars, lake boat rides, bowling and arcade games. Reported prices: entry SAR 35, rides wristband SAR 79. Check the prices and what the wristband includes before you buy. Allow 3–4 hours in the evening. Best for families with children.
+- Al Tayebat International City, in Al-Faisaliyah: Islamic and Saudi heritage collections in traditional Hijazi-style buildings. The buildings are a modern recreation, not an ancient site. Allow 2–3 hours; a guided tour helps you understand the collections. Some displays feel crowded or dated. Check opening hours and prices before you go.
+- Silver Sands Beach: clear Red Sea water, a sandy beach, swimming and snorkelling in a quiet private-beach setting. Entry is for members and eligible guests only, with no public day passes (to verify), and swimming is mixed. Allow 3–5 hours.
+- Durrat Al-Arus: a gated resort community north of Jeddah, with Red Sea beaches, villas and water sports. It is better for a family break (half a day to two nights) than for sightseeing. It is far from central Jeddah, and villas can be expensive. For Muslim families: confirm pool and beach privacy and the guest rules before booking.
 
 ## Doha, Qatar
 
