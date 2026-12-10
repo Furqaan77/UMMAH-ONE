@@ -136,7 +136,11 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   const fileRef = useRef<HTMLInputElement>(null);
   const abortRef = useRef<AbortController | null>(null);
   // A city or university picked from the list: show the top of its answer instead of following it down (Bushra, 10 Dec 2026).
-  const pinTopRef = useRef<"next" | { id: string; done: boolean } | null>(null);
+  // It stays pinned until the visitor scrolls, taps the ↓ button or asks again (fix 10 Dec 2026: the overview arrives at once, so a one-time scroll was undone).
+  const pinTopRef = useRef<"next" | { id: string } | null>(null);
+  const releasePin = () => {
+    if (pinTopRef.current && pinTopRef.current !== "next") pinTopRef.current = null;
+  };
   const recRef = useRef<SpeechRec | null>(null);
 
   const uiLang: Lang = langSetting === "auto" ? browserLang : langSetting;
@@ -198,6 +202,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   }, []);
 
   const scrollToBottom = (smooth = true) => {
+    releasePin();
     const el = scrollRef.current;
     if (el) el.scrollTo({ top: el.scrollHeight, behavior: smooth ? "smooth" : "auto" });
   };
@@ -205,14 +210,15 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
   useEffect(() => {
     const pin = pinTopRef.current;
     if (pin && pin !== "next") {
-      // Scroll once so the question sits at the top, under the header; then stay there while the answer streams.
+      // Keep the question at the top, under the header, each time the answer grows.
       const box = scrollRef.current;
       const row = box?.querySelector<HTMLElement>(`[data-mid="${pin.id}"]`);
-      if (!pin.done && box && row) {
-        pin.done = true;
-        box.scrollTo({ top: box.scrollTop + row.getBoundingClientRect().top - box.getBoundingClientRect().top - 84, behavior: "smooth" });
+      if (box && row) {
+        const top = box.scrollTop + row.getBoundingClientRect().top - box.getBoundingClientRect().top - 84;
+        if (Math.abs(top - box.scrollTop) > 2) box.scrollTo({ top });
+        return;
       }
-      return;
+      pinTopRef.current = null; // another chat is open: the pinned question is not on screen
     }
     if (atBottom) scrollToBottom(false);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -305,7 +311,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
     updateChat(chatId, (c) => ({ ...c, messages: [...history, { id: aId, role: "assistant", content: "", at: Date.now() }] }));
     setStreaming(true);
     const asked = history[history.length - 1];
-    pinTopRef.current = pinTopRef.current === "next" && asked?.role === "user" ? { id: asked.id, done: false } : null;
+    pinTopRef.current = pinTopRef.current === "next" && asked?.role === "user" ? { id: asked.id } : null;
     setAtBottom(!pinTopRef.current);
     const ctrl = new AbortController();
     abortRef.current = ctrl;
@@ -366,7 +372,6 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
       failed = true;
       if ((e as Error).name !== "AbortError") patchMsg(chatId, aId, (m) => ({ ...m, error: true, content: t.genericError }));
     } finally {
-      pinTopRef.current = null;
       setStreaming(false);
       abortRef.current = null;
       if (opts.speakAfter && !failed && full) speak(aId, full);
@@ -612,7 +617,7 @@ export default function Chat({ cities = [], universities = [] }: { cities?: City
       </header>
 
       {/* Messages */}
-      <main className="scroll" ref={scrollRef} onScroll={onScroll}>
+      <main className="scroll" ref={scrollRef} onScroll={onScroll} onWheel={releasePin} onTouchStart={releasePin} onKeyDown={releasePin}>
         <div className="thread">
           {cityCount > 0 && (
             <nav className={`cities ${citiesOpen ? "open" : ""}`} aria-label={t.viewCities(cityCount)}>
