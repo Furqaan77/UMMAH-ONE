@@ -43,7 +43,7 @@ export function deriveChunks(chunks: Chunk[]): Chunk[] {
         make(
           `ratings ${region}`,
           `${region}: city ratings`,
-          `Ratings out of 10 for ${region} cities (Tranquility & Peace and Healing = calm; Traditional, Historic & Vintage, Cultural, Modern = character; Busy & Loud, Too Much Tourism = energy):\n${lines.join("\n")}`,
+          `Ratings out of 10 for ${region} cities (Tranquility & Peace and Healing = calm; Traditional, Historic & Vintage, Cultural, Modern = character; Lively, Popular with Tourists = energy):\n${lines.join("\n")}`,
           { region },
         ),
       );
