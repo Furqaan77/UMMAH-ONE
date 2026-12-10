@@ -6,6 +6,9 @@ Newest first. Each entry: what was done, the decisions taken (and by whom), and 
 
 ## 10 Dec 2026 (Windows PC)
 
+**Terms page: Bushra's own text (Bushra: "use these terms and disclaimer")**
+- `app/terms/page.tsx` now has her 5 points word for word: Information only; Accuracy and AI; Privacy and feedback; Limitation of liability ("to the extent permitted by law", statutory rights kept); Updates. Heading "Terms & Disclaimer". (A 3-point version came first; she replaced it with this one.) Still to be checked by a lawyer before public launch.
+
 **Vibe labels renamed (Bushra: "rename those"; from the 6 Dec review meeting)**
 - "Busy & Loud" → "Lively"; "Too Much Tourism" → "Popular with Tourists". All 78 cities in `ALL-81-CITIES.md` and the region ratings summary in `lib/rag/derive.ts`. Scores unchanged. Tests 107/107, eval 99/99.
 
